@@ -1,0 +1,469 @@
+{
+  "studies": {
+    "biomaterials": [
+      {
+        "src": "biomaterials-01.webp",
+        "width": 1220,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-02.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-03.webp",
+        "width": 1220,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-04.webp",
+        "width": 1220,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-05.webp",
+        "width": 1220,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-06.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-07.webp",
+        "width": 1054,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-08.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "biomaterials-09.webp",
+        "width": 686,
+        "height": 915
+      }
+    ],
+    "packaging": [
+      {
+        "src": "packaging-01.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "packaging-02.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "packaging-03.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "packaging-04.webp",
+        "width": 1350,
+        "height": 1800
+      }
+    ],
+    "maquetes": [
+      {
+        "src": "maquetes-01.webp",
+        "width": 469,
+        "height": 619
+      },
+      {
+        "src": "maquetes-02.webp",
+        "width": 629,
+        "height": 838
+      },
+      {
+        "src": "maquetes-03.webp",
+        "width": 560,
+        "height": 747
+      },
+      {
+        "src": "maquetes-04.webp",
+        "width": 956,
+        "height": 1102
+      }
+    ],
+    "textures": [
+      {
+        "src": "textures-01.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-02.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-03.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-04.webp",
+        "width": 1220,
+        "height": 915
+      },
+      {
+        "src": "textures-05.webp",
+        "width": 915,
+        "height": 915
+      },
+      {
+        "src": "textures-06.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-07.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-08.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-09.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-10.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-11.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-12.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-13.webp",
+        "width": 686,
+        "height": 915
+      },
+      {
+        "src": "textures-14.webp",
+        "width": 686,
+        "height": 915
+      }
+    ],
+    "aixetes": [
+      {
+        "src": "aixetes.webp",
+        "width": 1280,
+        "height": 989
+      }
+    ],
+    "textil": []
+  },
+  "projects": {
+    "essentials": [
+      {
+        "src": "interiors/rev-78f402609ce615dc.webp",
+        "width": 2200,
+        "height": 1650,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-9e5237dab81f6da0.webp",
+        "width": 2200,
+        "height": 1650,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-1df3624aec7c005f.webp",
+        "width": 2200,
+        "height": 1650,
+        "caption": ""
+      }
+    ],
+    "audi": [
+      {
+        "src": "interiors/rev-649466a32bebf372.webp",
+        "width": 800,
+        "height": 600,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-7e574aa21680e64b.webp",
+        "width": 800,
+        "height": 600,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-d952738d448d354e.webp",
+        "width": 800,
+        "height": 600,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-417cf1067adfc102.webp",
+        "width": 800,
+        "height": 597,
+        "caption": ""
+      }
+    ],
+    "brut": [
+      {
+        "src": "interiors/344578319984433882.webp",
+        "width": 1333,
+        "height": 2000,
+        "caption": ""
+      },
+      {
+        "src": "interiors/correction-brut-scene-4.webp",
+        "width": 953,
+        "height": 1428,
+        "caption": ""
+      },
+      {
+        "src": "interiors/0d50edb170e2cfcb68.webp",
+        "width": 1333,
+        "height": 2000,
+        "caption": ""
+      },
+      {
+        "src": "interiors/correction-brut-scene-3.webp",
+        "width": 976,
+        "height": 1428,
+        "caption": ""
+      }
+    ],
+    "messy": [
+      {
+        "src": "interiors/rev-5621936df68ee5f5.webp",
+        "width": 1650,
+        "height": 2200,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-1cc493aea7948959.webp",
+        "width": 1650,
+        "height": 2200,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-31f1f95499df587e.webp",
+        "width": 1650,
+        "height": 2200,
+        "caption": ""
+      },
+      {
+        "src": "interiors/rev-43f3b2453fe7200f.webp",
+        "width": 1650,
+        "height": 2200,
+        "caption": ""
+      }
+    ]
+  },
+  "about": [
+    {
+      "src": "interiors/rev-545bae5e5bbaaafc.webp",
+      "width": 626,
+      "height": 915,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-8ed72ba6ff3a9fb8.webp",
+      "width": 686,
+      "height": 915,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-7dff41c1b779f3ab.webp",
+      "width": 686,
+      "height": 915,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-da8bacd9ed806cbc.webp",
+      "width": 686,
+      "height": 915,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-de77beaa97228ad7.webp",
+      "width": 1220,
+      "height": 915,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-f3e46d54651dc06b.webp",
+      "width": 1651,
+      "height": 2200,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-1b3d26cb63ca62df.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-9bdf5f25ceaadf8b.webp",
+      "width": 1650,
+      "height": 2200,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-44c0d96c8dc00275.webp",
+      "width": 2200,
+      "height": 1638,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-1f0128eb811ca0dd.webp",
+      "width": 1492,
+      "height": 2200,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-38d231ea42dc6c7d.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-2e9e4f4c0cb6690f.webp",
+      "width": 1650,
+      "height": 2200,
+      "caption": ""
+    },
+    {
+      "src": "interiors/rev-cd478244034f64f6.webp",
+      "width": 1548,
+      "height": 2200,
+      "caption": ""
+    }
+  ],
+  "home": [
+    {
+      "src": "interiors/essentials-selected-37f620803d9741.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": "",
+      "project": "essentials"
+    },
+    {
+      "src": "interiors/rev-4621abf7f545f8a5.webp",
+      "width": 800,
+      "height": 600,
+      "caption": "",
+      "project": "audi"
+    },
+    {
+      "src": "interiors/344578319984433882.webp",
+      "width": 1333,
+      "height": 2000,
+      "caption": "",
+      "project": "brut"
+    },
+    {
+      "src": "interiors/rev-5621936df68ee5f5.webp",
+      "width": 1650,
+      "height": 2200,
+      "caption": "",
+      "project": "messy"
+    },
+    {
+      "src": "interiors/essentials-selected-c47143c22cae63.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": "",
+      "project": "essentials"
+    },
+    {
+      "src": "interiors/56e34ee7ed4dfa2a99.webp",
+      "width": 1801,
+      "height": 1351,
+      "caption": "",
+      "project": "audi"
+    },
+    {
+      "src": "interiors/correction-brut-scene-4.webp",
+      "width": 953,
+      "height": 1428,
+      "caption": "",
+      "project": "brut"
+    },
+    {
+      "src": "interiors/rev-1cc493aea7948959.webp",
+      "width": 1650,
+      "height": 2200,
+      "caption": "",
+      "project": "messy"
+    },
+    {
+      "src": "interiors/essentials-separador-ranura.png",
+      "width": 1487,
+      "height": 1058,
+      "caption": "Encaix del separador al centre del marc",
+      "project": "essentials"
+    },
+    {
+      "src": "interiors/final-d8ee1bafba385f.webp",
+      "width": 800,
+      "height": 600,
+      "caption": "",
+      "project": "audi"
+    },
+    {
+      "src": "interiors/0d50edb170e2cfcb68.webp",
+      "width": 1333,
+      "height": 2000,
+      "caption": "",
+      "project": "brut"
+    },
+    {
+      "src": "interiors/rev-aec2b6e5f77dfca6.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": "",
+      "project": "messy"
+    },
+    {
+      "src": "interiors/rev-1df3624aec7c005f.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": "",
+      "project": "essentials"
+    },
+    {
+      "src": "interiors/final-09d5fc04e96e12.webp",
+      "width": 1448,
+      "height": 1086,
+      "caption": "",
+      "project": "audi"
+    },
+    {
+      "src": "interiors/correction-brut-scene-3.webp",
+      "width": 976,
+      "height": 1428,
+      "caption": "",
+      "project": "brut"
+    },
+    {
+      "src": "interiors/rev-090228a38729c2e4.webp",
+      "width": 2200,
+      "height": 1650,
+      "caption": "",
+      "project": "messy"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+/* Revisió del 25/11: pàgines d'entrada sense títols duplicats. */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Índex editorial: informació a l'esquerra, fotografia fixa a la dreta. */
+.experiments-page{padding-top:28px}
+.experiment-columns,.experiment-row{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(100px,.5fr) minmax(0,2.2fr);column-gap:2.5%}
+.experiment-columns{margin-bottom:0;padding-bottom:13px;border-bottom:1px solid var(--line);font-size:13px}
+.experiment-columns span:first-child{grid-column:auto}.experiment-columns span:last-child{grid-column:auto}
+.experiment-row{align-items:start;padding:20px 0;min-height:190px}
+.experiments-page .experiment-row:first-of-type{padding-top:20px}
+.experiment-row h2{font-size:clamp(19px,1.55vw,25px);margin:0 0 10px;font-weight:700}
+.experiment-row p{font-size:15px;line-height:1.4}.experiment-row .year{font-size:14px}
+.experiment-row .frame{height:clamp(250px,35vh,390px);aspect-ratio:auto;min-width:0}
+.experiment-row .frame img{object-fit:cover}.experiment-row .placeholder{min-height:0;font-size:12px}
+.experiment-row .technique{max-width:none}
+
+/* About: tot el relat i les dues zones fotogràfiques al primer viewport. */
+.about-page{padding-top:20px}
+.about-layout{margin-left:7vw;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:5vw;height:calc(100svh - var(--header) - 50px);align-items:center}
+.about-text{max-width:720px;font-size:16px;line-height:1.42}
+.about-text p{margin-bottom:18px}.about-text p:last-child{margin-bottom:0}
+.about-text p:first-child{font-size:20px;line-height:1.35;margin-bottom:24px;text-transform:uppercase;letter-spacing:.015em}
+.about-visual{height:min(100%,740px);min-height:0;margin-top:0;padding-right:15%;padding-bottom:100px}
+.about-carousel{height:100%;aspect-ratio:auto}
+.portrait{height:34%;min-height:150px;max-height:250px;width:47%;bottom:0;right:0}
+.portrait .placeholder{min-height:0;font-size:12px}
+.about-details{margin-top:60px}
+
+/* Revisió de Sobre mi: retrat a la presentació, arxiu fotogràfic al currículum. */
+.about-page .about-layout{margin-left:0;grid-template-columns:minmax(0,1.25fr) minmax(240px,.85fr);gap:8vw;align-items:center}
+.about-portrait{width:clamp(210px,19vw,300px);justify-self:center;margin:0}
+.about-page .about-portrait .portrait{position:static;width:100%;height:auto;aspect-ratio:2/3;max-width:none;max-height:none;min-height:0;border:0}
+.about-page .about-portrait .placeholder{height:100%;min-height:100%;font-size:13px}
+.about-cv-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.85fr);gap:5vw;border-top:1px solid var(--line);margin-top:60px;padding-top:40px;align-items:start}
+.about-cv-layout .about-details{border:0;padding:0;margin:0;grid-template-columns:1.2fr 1fr .7fr;gap:3vw}
+.about-cv-layout .about-details{order:1}
+.about-process{min-width:0;margin:0;order:2}
+.about-process .about-carousel{height:clamp(340px,35vw,540px);aspect-ratio:auto;background:#f7f7f7}
+.about-process .about-carousel img{object-fit:cover;object-position:center;background:#f7f7f7}
+.cv-download{grid-column:1/-1;font-size:14px;text-decoration:underline;text-underline-offset:5px;justify-self:start}
+.about-page .about-layout{height:auto;min-height:0;padding:clamp(28px,6vh,66px) 0}
+.about-page .about-cv-layout{margin-top:24px}
+.about-details .contact{grid-column:1/-1;margin:0;gap:14px;flex-direction:column}
+.about-details .contact h2{margin-bottom:0}
+.about-details .contact-links{gap:12px 24px}
+.about-process figcaption{margin-top:10px;font-size:12px;color:#777}
+@media(max-width:1100px){.about-cv-layout{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:4vw}.about-cv-layout .about-details{grid-template-columns:1fr 1fr;gap:25px}.about-cv-layout .about-details section:first-child{grid-column:1/-1}.about-page .about-layout{gap:5vw}}
+@media(max-width:700px){.about-page .about-layout{grid-template-columns:1fr;height:auto;min-height:0;gap:35px}.about-portrait{width:min(60vw,260px);justify-self:center}.about-cv-layout{grid-template-columns:1fr;gap:40px;margin-top:55px}.about-process .about-carousel{height:420px}.about-cv-layout .about-details{margin:0}.about-page .about-text{max-width:none}}
+
+/* El títol interior adopta un tractament gràfic de creuetes. */
+.textured-title{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;letter-spacing:-.045em!important;color:#111}
+@supports (-webkit-background-clip:text){
+ .textured-title{background-color:transparent;background-image:repeating-linear-gradient(45deg,#111 0,#111 .9px,transparent .9px,transparent 2.1px),repeating-linear-gradient(-45deg,#111 0,#111 .9px,transparent .9px,transparent 2.1px);-webkit-background-clip:text;background-clip:text;color:transparent}
+}
+@media(forced-colors:active){.textured-title{background:none;color:CanvasText}}
+
+/* Quatre projectes complets en una vista d'ordinador, sense amagar contingut. */
+@media(min-width:701px){
+ body[data-view=projects] .footer{height:42px;padding:8px var(--pad);align-items:center;font-size:12px}
+ body[data-view=projects] .footer button{font-size:12px}
+ .projects-page{height:calc(100svh - var(--header) - 42px);min-height:0;padding:14px var(--pad) 12px;max-width:1550px}
+ .projects-grid{height:100%;grid-template-rows:repeat(2,minmax(0,1fr));gap:22px var(--gap)}
+ .project{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);column-gap:22px;min-height:0;align-items:center}
+ .project-copy{grid-column:2;grid-row:1;align-self:center;min-width:0}
+ .project-copy>p{font-size:16px;line-height:1.35}
+ .project .frame{grid-column:1;grid-row:1/-1;min-height:0;height:100%;aspect-ratio:auto}
+ .project h2{grid-column:2;grid-row:2;font-size:clamp(22px,2vw,30px);margin:0 0 12px;line-height:1.1}
+ .project>p{grid-column:2;grid-row:3;font-size:16px;line-height:1.35;max-width:none}
+ .project-meta{grid-column:2;grid-row:4;align-self:start;gap:6px 16px;font-size:12px;line-height:1.3;margin-top:16px}
+}
+@media(min-width:1100px) and (max-height:820px){
+ .about-layout{margin-left:0;gap:5vw;grid-template-columns:1.3fr 1fr}
+ .about-text{line-height:1.38;font-size:16px}
+ .about-text p{margin-bottom:14px}.about-text p:first-child{font-size:19px;line-height:1.3;margin-bottom:18px}
+ .about-visual{padding-bottom:80px}
+}
+@media(min-width:701px) and (max-width:1099px){
+ .about-layout{margin-left:0;height:auto;min-height:calc(100svh - var(--header) - 50px);align-items:start}
+ .about-visual{height:600px}
+ .experiment-columns,.experiment-row{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) 100px minmax(0,1.25fr);column-gap:18px}
+ .experiment-row p{font-size:14px}.experiment-row h2{font-size:19px}
+}
+@media(max-width:700px){
+ .projects-page{padding-top:20px}.projects-grid{gap:40px}
+ .experiments-page{padding-top:18px}
+ .experiment-columns{display:none}
+ .experiment-row{grid-template-columns:1fr 40%;gap:8px 20px;padding:22px 0;min-height:180px;align-items:start}
+ .experiment-row>.experiment-name{grid-column:1;grid-row:1}
+ .experiment-row>.technique{grid-column:1;grid-row:2;font-size:13px}
+ .experiment-row>.year{grid-column:1;grid-row:3;font-size:12px}
+ .experiment-row>.frame{grid-column:2;grid-row:1/4;height:155px;aspect-ratio:auto}
+ .experiment-row h2{font-size:20px}.experiment-row p{font-size:14px}
+ .about-layout{height:auto;margin-left:0;grid-template-columns:1fr;gap:35px}
+ .about-text{font-size:16px;line-height:1.5}.about-text p{margin-bottom:22px}
+ .about-text p:first-child{font-size:20px;line-height:1.4;margin-bottom:28px}
+ .about-visual{height:570px;max-width:500px;min-height:0;padding-bottom:140px;padding-right:18%}
+ .about-carousel{height:100%;aspect-ratio:auto}.portrait{height:220px;max-height:none;width:47%}
+ .about-details{margin-top:45px}
+}

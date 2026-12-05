@@ -1,0 +1,3803 @@
+{
+  "projects": {
+    "essentials": {
+      "title": "Essentials",
+      "year": "2024–2026",
+      "category": "Producte / Packaging",
+      "intro": "Essentials és un kit d’higiene en format sòlid pensat per reduir els envasos de plàstic dels productes líquids en format viatge. El projecte combina una caixa que es conserva amb productes que es poden reposar individualment: producte, embalatge i sistema de recàrrega es dissenyen com un conjunt.",
+      "sections": [
+        {
+          "title": "Components del kit",
+          "text": "El kit reuneix gel de dutxa, xampú, crema hidratant, desodorant, pasta de dents i raspall de dents. Els productes sòlids s’organitzen en compartiments i sobres individuals que permeten identificar-los, extreure’ls i reposar-los. La caixa protegeix el contingut durant el transport i es conserva per als viatges següents.",
+          "images": [
+            {
+              "src": "interiors/essentials-selected-37f620803d9741.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-selected-c47143c22cae63.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery"
+        },
+        {
+          "title": "Caixa i reixeta",
+          "text": "La reixeta d’acer inoxidable permet que els productes sòlids s’assequin després de l’ús. El separador extraïble encaixa en dues ranures del marc, queda enrasat amb la vora i manté la malla per sota. Durant el transport, el separador es guarda dins la caixa.",
+          "images": [
+            {
+              "src": "interiors/essentials-selected-74a3691a5ee03f.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": "Caixa oberta amb la reixeta"
+            },
+            {
+              "src": "interiors/essentials-separador-ranura.png",
+              "width": 1487,
+              "height": 1058,
+              "caption": "Encaix del separador al centre del marc"
+            }
+          ],
+          "kind": "gallery",
+          "layout": "tray-pair"
+        },
+        {
+          "title": "Sistema de recàrregues",
+          "text": "Quan s’acaba un producte, es pot reposar individualment i conservar la caixa i la resta del kit. La gràfica de cada sobre identifica el contingut i facilita la tria de la recàrrega.",
+          "images": [
+            {
+              "src": "interiors/essentials-refill-b7b0a02fef3dc6.webp",
+              "width": 1448,
+              "height": 1086,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-refill-154a8b0fecf48c.webp",
+              "width": 1448,
+              "height": 1086,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery"
+        },
+        {
+          "title": "Construcció de la caixa",
+          "text": "La caixa definitiva és de cartró reciclat fi, amb fibres visibles i acabat mat. Els plecs formen el tancament i els compartiments mantenen cada sobre al seu lloc. Per als sobres vaig triar paper glassine transparent de to clar per a la crema, la pasta de dents i el desodorant, i glassine marró de to kraft per al gel i el xampú. La transparència permet entreveure les peces i el contrast entre els dos acabats ajuda a distingir els productes dins del kit. El paper fi es plega al voltant de cada peça i facilita el recanvi individual.",
+          "images": [
+            {
+              "src": "interiors/essentials-selected-e6783136ab2db8.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-selected-ff2bfdfc1875b4.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-selected-4e0ecee7f4b7d2.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-detall-paper-sobre.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": "Detall del paper i de la gràfica del sobre"
+            }
+          ],
+          "kind": "gallery",
+          "video": {
+            "src": "interiors/cf2c97ff573e68.mp4",
+            "label": "Plegat de la caixa · 6,5 segons"
+          },
+          "layout": "packaging-four"
+        },
+        {
+          "title": "Arts finals i documentació",
+          "text": "Les arts finals diferencien tall, plec i gràfica. El cop sec aporta identitat sense convertir tota la superfície en una impressió; les indicacions del producte es concentren a les zones previstes per llegir-les.",
+          "images": [
+            {
+              "src": "interiors/1b642494f22029298f.webp",
+              "width": 1800,
+              "height": 1273,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery",
+          "docs": [
+            {
+              "src": "interiors/21f8041516c1c0.pdf",
+              "label": "Arts finals · PDF"
+            },
+            {
+              "src": "interiors/f6e3262e5a18cc.pdf",
+              "label": "Desenvolupament amb cotes · PDF"
+            },
+            {
+              "src": "interiors/d208b33438aba5.pdf",
+              "label": "Dossier original · PDF"
+            }
+          ]
+        },
+        {
+          "title": "Objectiu del projecte",
+          "text": "Essentials parteix dels recipients de plàstic utilitzats per portar productes líquids en format viatge. Els formats sòlids permeten portar els productes d’higiene en un conjunt compacte. La caixa es conserva entre viatges i cada producte es reposa quan s’acaba.",
+          "images": [],
+          "kind": "gallery"
+        },
+        {
+          "title": "Proves d’embolcall per a les recàrregues",
+          "text": "Els embolcalls de biomaterial van sorgir de la meva experimentació amb nous materials. Les mostres fixades sobre metall permeten comparar-ne la transparència, el relleu i el gruix amb la mateixa llum. Les proves amb sabó i els vídeos documenten el segellat, la flexibilitat i el comportament del material en contacte amb l’aigua. Aquesta recerca forma part del procés de desenvolupament dels sobres.",
+          "images": [
+            {
+              "src": "interiors/rev-d697951a41043600.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-02ed8a64cb95983c.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-bf61465da6a4897f.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-7067dc2403992c39.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-45ce5393aa66e048.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-fde458a01fff7692.webp",
+              "width": 2200,
+              "height": 1975,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-0d9f917bb974786c.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-71ea3d7d75916c5f.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-d8f6339332beb0.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": "Mostra física de l’embolcall amb sabó"
+            },
+            {
+              "src": "interiors/essentials-extra-5e9a0104a4cb8f.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": "Flexibilitat i transparència de l’embolcall"
+            },
+            {
+              "src": "interiors/essentials-extra-0e3529b26c6fff.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": "Detall de la superfície i del segellat"
+            },
+            {
+              "src": "interiors/essentials-extra-654ac5559138b0.webp",
+              "width": 2000,
+              "height": 2000,
+              "caption": "Prova de manipulació al lavabo"
+            }
+          ],
+          "kind": "gallery",
+          "video": {
+            "src": "interiors/essentials-material-aigua-8s.mp4",
+            "label": "Prova del biomaterial en contacte amb l’aigua",
+            "portrait": true
+          },
+          "secondVideo": {
+            "src": "interiors/essentials-manipulacio-traccio.mp4",
+            "label": "Manipulació i proves manuals de tracció del material"
+          },
+          "layout": "material-studies"
+        },
+        {
+          "title": "Maquetes anteriors",
+          "text": "Les dues caixes anteriors documenten l’evolució del projecte. Es van fer amb un cartró diferent del cartró reciclat de la caixa definitiva. Les maquetes permeten comparar les formes d’obertura, l’organització dels compartiments i l’accés als productes.",
+          "images": [
+            {
+              "src": "interiors/essentials-prototype-5eaf5ab90af751.webp",
+              "width": 1800,
+              "height": 1350,
+              "caption": "Les dues primeres caixes, tancades"
+            },
+            {
+              "src": "interiors/rev-9ac3c16851c24514.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-prototype-077d4b144efd20.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Maqueta oberta i compartiments tancats"
+            },
+            {
+              "src": "interiors/essentials-prototype-0785b79909b7d8.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Vista superior de la distribució interior"
+            },
+            {
+              "src": "interiors/essentials-prototype-d995767346a8c4.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Obertura dels compartiments"
+            },
+            {
+              "src": "interiors/essentials-prototype-cb699c88aa3fc9.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Full d’informació dins la caixa"
+            }
+          ],
+          "kind": "process",
+          "layout": "prototype-studies"
+        },
+        {
+          "title": "Arxiu visual",
+          "text": "Construcció i maquetes, proves dels embolcalls, transport i recàrregues.",
+          "images": [
+            {
+              "src": "interiors/essentials-construction-4daab9b468ee6e.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Muntatge de la primera safata"
+            },
+            {
+              "src": "interiors/essentials-construction-ee1d4b9bac92bc.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Prova del plegat i de les aletes"
+            },
+            {
+              "src": "interiors/essentials-construction-05a969d889bd3b.webp",
+              "width": 1210,
+              "height": 1613,
+              "caption": "Col·locació dels separadors interiors"
+            },
+            {
+              "src": "interiors/essentials-prototypes-user-selection.png",
+              "width": 533,
+              "height": 336,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-375a7b7798d990.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-36d565195798f6.webp",
+              "width": 518,
+              "height": 915,
+              "caption": "",
+              "slides": [
+                {
+                  "src": "interiors/essentials-extra-36d565195798f6.webp",
+                  "width": 518,
+                  "height": 915,
+                  "caption": "",
+                  "rotate": 90
+                },
+                {
+                  "src": "interiors/essentials-extra-078ee63bcba83b.webp",
+                  "width": 686,
+                  "height": 915,
+                  "caption": "",
+                  "rotate": -90
+                },
+                {
+                  "src": "interiors/essentials-extra-47e48a1c89300a.webp",
+                  "width": 1710,
+                  "height": 915,
+                  "caption": ""
+                }
+              ]
+            },
+            {
+              "src": "interiors/essentials-extra-8c8a5c9414b824.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-3a0a813109ebf3.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-707377c8f9a772.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-construction-d38a2ad54b5606.webp",
+              "width": 1613,
+              "height": 1210,
+              "caption": "Prova de volum dins la maleta"
+            },
+            {
+              "src": "interiors/essentials-construction-43fd3414fc36ae.webp",
+              "width": 1613,
+              "height": 1210,
+              "caption": "Prova de transport a la bossa"
+            },
+            {
+              "src": "interiors/essentials-extra-1da7063ad29de4.webp",
+              "width": 1448,
+              "height": 1086,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-1df3624aec7c00.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-extra-f8e43fef8e9b83.webp",
+              "width": 1536,
+              "height": 1024,
+              "caption": ""
+            },
+            {
+              "src": "interiors/essentials-archive-b798e3238e5043.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": "Altres vistes de les mostres d’embolcall"
+            },
+            {
+              "src": "interiors/essentials-detall-text-posterior.webp",
+              "width": 1880,
+              "height": 1040,
+              "caption": "Detall del text posterior de la caixa"
+            },
+            {
+              "src": "interiors/essentials-detall-fet-barcelona.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": "Detall de la inscripció «Fet a Barcelona»"
+            },
+            {
+              "src": "interiors/essentials-maqueta-tancament-anterior.webp",
+              "width": 686,
+              "height": 514,
+              "caption": "Maqueta anterior de la caixa amb la tapa mig oberta"
+            }
+          ],
+          "kind": "archive"
+        }
+      ],
+      "credit": null,
+      "strength": "Combino recerca de materials, prototipatge i atenció al detall per donar coherència al producte i al seu embalatge.",
+      "previewImages": [
+        {
+          "src": "interiors/rev-78f402609ce615dc.webp",
+          "width": 2200,
+          "height": 1650,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-9e5237dab81f6da0.webp",
+          "width": 2200,
+          "height": 1650,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-1df3624aec7c005f.webp",
+          "width": 2200,
+          "height": 1650,
+          "caption": ""
+        }
+      ],
+      "index": [
+        {
+          "label": "Resultat",
+          "section": 0
+        },
+        {
+          "label": "Ús",
+          "section": 1
+        },
+        {
+          "label": "Recàrregues",
+          "section": 2
+        },
+        {
+          "label": "Construcció",
+          "section": 3
+        },
+        {
+          "label": "Arts finals",
+          "section": 4
+        },
+        {
+          "label": "Concepte",
+          "section": 5
+        },
+        {
+          "label": "Proves d’embolcall",
+          "section": 6
+        },
+        {
+          "label": "Maquetes",
+          "section": 7
+        },
+        {
+          "label": "Galeria",
+          "section": 8
+        }
+      ]
+    },
+    "audi": {
+      "title": "Audi EV Charger",
+      "year": "2026",
+      "category": "Producte / Mobilitat / Interfície",
+      "intro": "Una estació de càrrega conceptual que trasllada el llenguatge d’Audi a la infraestructura elèctrica. La proposta uneix presència física, comunicació lluminosa i experiència digital, amb les condicions extremes com a fil conductor. És una proposta fictícia i independent, sense encàrrec ni col·laboració amb Audi.",
+      "sections": [
+        {
+          "title": "Concepte",
+          "text": "Vaig estudiar com Audi trasllada la seva identitat als vehicles elèctrics i vaig aplicar aquesta recerca a una estació pensada per al fred, la calor, l’aigua i la pols. El frontal fosc i la Singleframe traslladen aquest llenguatge a un objecte d’ús quotidià.",
+          "images": [
+            {
+              "src": "interiors/audi-tria-95.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-96.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-97.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery",
+          "layout": "audi-concept"
+        },
+        {
+          "title": "Detalls constructius",
+          "text": "El vidre fosc translúcid s’integra al frontal. Quan algú s’acosta, un sensor activa els missatges de càrrega. La reixeta Singleframe i la sortida inferior responen a l’exposició a la intempèrie. La porta de registre obre cap a l’esquerra i incorpora un pany hermètic i una junta perimetral.",
+          "images": [
+            {
+              "src": "interiors/audi-tria-98.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Perfil inferior i sortida d’aigua"
+            },
+            {
+              "src": "interiors/audi-tria-101.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Reixeta Singleframe"
+            },
+            {
+              "src": "interiors/audi-tria-113.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Indicador lateral"
+            },
+            {
+              "src": "interiors/audi-tria-130.webp",
+              "width": 1800,
+              "height": 1013,
+              "caption": "Pantalla activa · vista frontal"
+            },
+            {
+              "src": "interiors/audi-tria-139.webp",
+              "width": 1800,
+              "height": 1350,
+              "caption": "Pantalla activa i senyalització"
+            }
+          ],
+          "kind": "gallery",
+          "layout": "audi-selected-details",
+          "screenSequence": [
+            {
+              "src": "interiors/audi-vidre-estat-0.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Pantalla en repòs"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-1.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Salutació i accés a l’aplicació"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-2.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Preparació de la càrrega"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-3.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Benvinguda"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-4.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Càrrega al 25%"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-5.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Càrrega al 30%"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-6.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Càrrega completada"
+            },
+            {
+              "src": "interiors/audi-vidre-estat-7.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Comiat"
+            }
+          ]
+        },
+        {
+          "title": "Pistola i mànega",
+          "text": "La pistola descansa en un encaix al frontal. La mànega baixa al costat del cos i queda recollida quan es torna la pistola al suport. Les vistes mostren l’encaix i el recorregut de la mànega.",
+          "images": [
+            {
+              "src": "interiors/audi-tria-102.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-103.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-104.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-136.webp",
+              "width": 1800,
+              "height": 1350,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-144.webp",
+              "width": 1800,
+              "height": 1306,
+              "caption": ""
+            },
+            {
+              "src": "interiors/audi-tria-94.webp",
+              "width": 800,
+              "height": 600,
+              "caption": ""
+            }
+          ],
+          "kind": "photo-carousel",
+          "layout": "audi-connector",
+          "autoInterval": 3000
+        },
+        {
+          "title": "Materials i acabats",
+          "text": "El cos combina alumini anoditzat, vidre temperat i peces de plàstic tècnic amb protecció UV. L’acabat fosc diferencia la superfície del frontal dels detalls metàl·lics i de la senyalització.",
+          "images": [
+            {
+              "src": "interiors/audi-tria-100.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Placa gràfica i acabat posterior"
+            },
+            {
+              "src": "interiors/audi-tria-138.webp",
+              "width": 1800,
+              "height": 1350,
+              "caption": "Acabat lateral i unió de peces"
+            },
+            {
+              "src": "interiors/audi-tria-107.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Indicador vermell"
+            },
+            {
+              "src": "interiors/audi-tria-109.webp",
+              "width": 800,
+              "height": 600,
+              "caption": "Indicador verd"
+            },
+            {
+              "src": "interiors/audi-tria-133.webp",
+              "width": 1800,
+              "height": 1013,
+              "caption": "Acabat del frontal amb la pantalla encesa"
+            }
+          ],
+          "kind": "gallery",
+          "layout": "audi-selected-materials"
+        },
+        {
+          "title": "Aplicació mòbil",
+          "text": "Les pantalles mostren el recorregut des de la cerca d’un punt de càrrega fins a la confirmació de la sessió, passant per la reserva i la preparació de la bateria.",
+          "images": [
+            {
+              "src": "interiors/audi-wireframe-vehicle.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Estat del vehicle"
+            },
+            {
+              "src": "interiors/audi-wireframe-carrega-rapida.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Càrrega ràpida"
+            },
+            {
+              "src": "interiors/audi-wireframe-veu.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Cerca per veu"
+            },
+            {
+              "src": "interiors/audi-wireframe-punts.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Carregadors propers"
+            },
+            {
+              "src": "interiors/audi-wireframe-punt.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Detall del punt de càrrega"
+            },
+            {
+              "src": "interiors/audi-wireframe-reserva.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Confirmació de la reserva"
+            },
+            {
+              "src": "interiors/audi-wireframe-bateria.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Preparació de la bateria"
+            },
+            {
+              "src": "interiors/audi-wireframe-confirmacio.webp",
+              "width": 537,
+              "height": 1158,
+              "caption": "Càrrega completada"
+            }
+          ],
+          "kind": "editorial-rail",
+          "layout": "app",
+          "mockup": {
+            "src": "interiors/audi-editorial-app-en-us.webp",
+            "width": 504,
+            "height": 1024,
+            "caption": "Aplicació en ús"
+          }
+        },
+        {
+          "title": "Renders en context",
+          "text": "Les vistes situen el carregador a la neu i a l’accés d’un concessionari, on es pot comparar l’escala amb el vehicle i la visibilitat dels indicadors.",
+          "images": [
+            {
+              "src": "interiors/2c1dec881002eb66a9.webp",
+              "width": 1801,
+              "height": 1801,
+              "caption": ""
+            },
+            {
+              "src": "interiors/56e34ee7ed4dfa2a99.webp",
+              "width": 1801,
+              "height": 1351,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0654b3cd6c14e5821a.webp",
+              "width": 1801,
+              "height": 1357,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-09d5fc04e96e12.webp",
+              "width": 1448,
+              "height": 1086,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-ca0a9d772f6dca.webp",
+              "width": 1448,
+              "height": 1086,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery",
+          "layout": "audi-context"
+        },
+        {
+          "title": "Maqueta i pistola impresa en 3D",
+          "kind": "audi-prototype",
+          "images": [
+            {
+              "src": "interiors/audi-maqueta-final-refinada-09.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-26-2.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": "Primera maqueta de proporcions"
+            },
+            {
+              "src": "interiors/audi-maqueta-26-3.webp",
+              "width": 1210,
+              "height": 908,
+              "caption": "Pistola impresa en 3D"
+            },
+            {
+              "src": "interiors/audi-maqueta-26-4.webp",
+              "width": 1210,
+              "height": 908,
+              "caption": "Vista de l’encaix de la pistola impresa"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-06.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Detall de la construcció en cartró"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-03.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-02.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-01.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-04.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-07.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-08.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Maqueta final del carregador"
+            },
+            {
+              "src": "interiors/audi-maqueta-final-refinada-05.webp",
+              "width": 768,
+              "height": 1024,
+              "caption": "Prova d’encaix de la pistola"
+            }
+          ],
+          "text": "",
+          "sequence": [
+            {
+              "src": "interiors/audi-maqueta-26-3.webp",
+              "width": 1210,
+              "height": 908,
+              "caption": "Pistola impresa en 3D"
+            },
+            {
+              "src": "interiors/audi-maqueta-26-4.webp",
+              "width": 1210,
+              "height": 908,
+              "caption": "Vista de l’encaix de la pistola impresa"
+            }
+          ]
+        },
+        {
+          "title": "Plànols generals",
+          "kind": "technical",
+          "images": [
+            {
+              "src": "interiors/audi-general-net.webp",
+              "width": 2200,
+              "height": 1525,
+              "caption": "Alçat, perfil, planta i perspectiva del carregador"
+            }
+          ],
+          "text": ""
+        }
+      ],
+      "credit": null,
+      "strength": "Connecto disseny de producte i experiència digital amb una mirada tècnica i atenció a l’ús.",
+      "previewImages": [
+        {
+          "src": "interiors/rev-649466a32bebf372.webp",
+          "width": 800,
+          "height": 600,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-7e574aa21680e64b.webp",
+          "width": 800,
+          "height": 600,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-d952738d448d354e.webp",
+          "width": 800,
+          "height": 600,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-417cf1067adfc102.webp",
+          "width": 800,
+          "height": 597,
+          "caption": ""
+        }
+      ],
+      "index": [
+        {
+          "label": "Concepte",
+          "section": 0
+        },
+        {
+          "label": "Detalls constructius",
+          "section": 1
+        },
+        {
+          "label": "Pistola i mànega",
+          "section": 2
+        },
+        {
+          "label": "Materials",
+          "section": 3
+        },
+        {
+          "label": "Aplicació",
+          "section": 4
+        },
+        {
+          "label": "Context",
+          "section": 5
+        },
+        {
+          "label": "Maqueta",
+          "section": 6
+        },
+        {
+          "label": "Plànols",
+          "section": 7
+        }
+      ]
+    },
+    "brut": {
+      "title": "BRÜT",
+      "year": "2025",
+      "category": "Producte / Griferia",
+      "intro": "BRÜT és una col·lecció d’aixetes amb una geometria comuna. L’arc, el buit i la llum integrada donen continuïtat a peces pensades per a diferents espais.",
+      "sections": [
+        {
+          "title": "BRÜT",
+          "text": "",
+          "images": [
+            {
+              "src": "interiors/final-brut-portada.webp",
+              "width": 1562,
+              "height": 1570,
+              "caption": ""
+            }
+          ],
+          "kind": "compact-cover",
+          "layout": "brut-cover"
+        },
+        {
+          "title": "Família",
+          "text": "L’arc dona lloc a variants verticals, mural i de sobretaula. La llargada del cos, la posició del broc i el nombre de comandaments s’adapten a cada configuració.",
+          "images": [
+            {
+              "src": "interiors/brut-familia-retall-77.webp",
+              "width": 296,
+              "height": 818,
+              "caption": "La doble"
+            },
+            {
+              "src": "interiors/brut-familia-retall-78.webp",
+              "width": 212,
+              "height": 788,
+              "caption": "La simple"
+            },
+            {
+              "src": "interiors/brut-familia-retall-64.webp",
+              "width": 1165,
+              "height": 743,
+              "caption": "La semidoble"
+            },
+            {
+              "src": "interiors/brut-familia-retall-9.webp",
+              "width": 411,
+              "height": 800,
+              "caption": "La semisimple"
+            },
+            {
+              "src": "interiors/brut-familia-retall-62.webp",
+              "width": 994,
+              "height": 768,
+              "caption": "Sobretaula"
+            },
+            {
+              "src": "interiors/brut-familia-retall-14.webp",
+              "width": 622,
+              "height": 407,
+              "caption": "Semisobretaula"
+            },
+            {
+              "src": "interiors/brut-familia-retall-0.webp",
+              "width": 771,
+              "height": 452,
+              "caption": "Doble sobretaula"
+            },
+            {
+              "src": "interiors/brut-familia-retall-22.webp",
+              "width": 1162,
+              "height": 577,
+              "caption": "Doble semisobretaula"
+            },
+            {
+              "src": "interiors/brut-familia-retall-65.webp",
+              "width": 997,
+              "height": 760,
+              "caption": "Estancada"
+            },
+            {
+              "src": "interiors/brut-familia-retall-41.webp",
+              "width": 600,
+              "height": 415,
+              "caption": "Semiestancada"
+            }
+          ],
+          "kind": "strip",
+          "layout": "family"
+        },
+        {
+          "title": "Materials i detalls",
+          "kind": "photo-carousel",
+          "images": [
+            {
+              "src": "interiors/brut-original-43.webp",
+              "width": 1600,
+              "height": 887,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-80f7f6147e30d3d338.webp",
+              "width": 1600,
+              "height": 887,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-estudi-sobretaula.webp",
+              "width": 1153,
+              "height": 833,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-estudi-sortida-aigua.webp",
+              "width": 1600,
+              "height": 887,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-original-95.webp",
+              "width": 1153,
+              "height": 833,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-acabats-brocs.webp",
+              "width": 1153,
+              "height": 833,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-detall-boto-aigua.webp",
+              "width": 1600,
+              "height": 887,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-estudi-acabat-vermell.webp",
+              "width": 1800,
+              "height": 1300,
+              "caption": ""
+            }
+          ],
+          "text": "El botó del broc té un anell de llum i el comandament incorpora un accent vermell. Les vistes de prop mostren com aquests elements s’integren al cos texturat de l’aixeta.",
+          "layout": "brut-details"
+        },
+        {
+          "title": "Renders en interiors",
+          "text": "",
+          "kind": "gallery",
+          "layout": "brut-interiors",
+          "images": [
+            {
+              "src": "interiors/344578319984433882.webp",
+              "width": 1333,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0d50edb170e2cfcb68.webp",
+              "width": 1333,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/correction-brut-scene-3.webp",
+              "width": 976,
+              "height": 1428,
+              "caption": ""
+            },
+            {
+              "src": "interiors/correction-brut-scene-4.webp",
+              "width": 953,
+              "height": 1428,
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "title": "Esbossos i maquetes",
+          "text": "Els esbossos i les maquetes mostren les proves de proporció, geometria i posició dels comandaments.",
+          "kind": "editorial-rail",
+          "images": [
+            {
+              "src": "interiors/48b3675f04521d7d6a.webp",
+              "width": 1801,
+              "height": 903,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-maqueta-prova-escala.webp",
+              "width": 296,
+              "height": 319,
+              "caption": "Prova d’escala amb la maqueta"
+            },
+            {
+              "src": "interiors/111ab90fd86e361202.webp",
+              "width": 1801,
+              "height": 619,
+              "caption": ""
+            },
+            {
+              "src": "interiors/885b616fa04985d787.webp",
+              "width": 1801,
+              "height": 692,
+              "caption": ""
+            },
+            {
+              "src": "interiors/aa8f9899df5cf23a99.webp",
+              "width": 1801,
+              "height": 935,
+              "caption": ""
+            },
+            {
+              "src": "interiors/09294982e643068e7a.webp",
+              "width": 1801,
+              "height": 1351,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-maqueta-original-34-3.webp",
+              "width": 530,
+              "height": 668,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-maqueta-memoria-35-4.webp",
+              "width": 327,
+              "height": 495,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-maqueta-memoria-36-2.webp",
+              "width": 495,
+              "height": 360,
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "title": "Catàleg tècnic",
+          "text": "El catàleg recull els models de la col·lecció, els components de cada peça i els plànols.",
+          "images": [
+            {
+              "src": "interiors/brut-cataleg-page-01.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-02.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-03.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-04.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-05.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-06.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-07.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-cataleg-page-08.webp",
+              "width": 1500,
+              "height": 1062,
+              "caption": ""
+            }
+          ],
+          "kind": "publication",
+          "publication": {
+            "src": "interiors/brut-cataleg-tecnic.pdf",
+            "label": "Obre el catàleg tècnic · PDF"
+          },
+          "docs": [
+            {
+              "src": "interiors/brut-cataleg-tecnic.pdf",
+              "label": "Obre el catàleg tècnic · PDF"
+            }
+          ]
+        },
+        {
+          "title": "Tríptic desplegable",
+          "kind": "gallery",
+          "images": [
+            {
+              "src": "interiors/brut-triptic-foto-interior.webp",
+              "width": 1800,
+              "height": 1259,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-triptic-foto-tancat.webp",
+              "width": 1089,
+              "height": 1428,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-triptic-original-plegat.webp",
+              "width": 1638,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-triptic-original-obert.webp",
+              "width": 1167,
+              "height": 1127,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-triptic-foto-desplegat.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            }
+          ],
+          "text": "",
+          "docs": [
+            {
+              "src": "interiors/56e7ff23a680ad.pdf",
+              "label": "Tríptic pòster · PDF"
+            }
+          ],
+          "layout": "brut-triptic"
+        },
+        {
+          "title": "Plànols",
+          "text": "",
+          "kind": "manual",
+          "images": [
+            {
+              "src": "interiors/brut-memoria-planol-01.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-02.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-03.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-04.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-05.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-06.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-07.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-08.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-09.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-10.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-11.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-12.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-13.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-14.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-15.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-16.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-17.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-18.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-19.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-20.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-21.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-22.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-23.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-24.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-25.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-26.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-27.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-28.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-29.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-30.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-31.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-32.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-33.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-34.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-35.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-36.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-37.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-38.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-39.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            },
+            {
+              "src": "interiors/brut-memoria-planol-40.webp",
+              "width": 2000,
+              "height": 1414,
+              "caption": ""
+            }
+          ],
+          "docs": [
+            {
+              "src": "interiors/brut-planols-memoria-tecnica.pdf",
+              "label": "Plànols de la memòria tècnica · PDF"
+            }
+          ]
+        },
+        {
+          "title": "Memòria del projecte",
+          "kind": "project-report",
+          "text": "",
+          "images": [],
+          "docs": [
+            {
+              "src": "interiors/brut-memoria-projecte.pdf",
+              "label": "Consulta la memòria completa · PDF"
+            }
+          ]
+        }
+      ],
+      "credit": "Amb Alba Blanco",
+      "strength": "Desenvolupo un llenguatge formal coherent i el trasllado a una família de productes, treballant en equip.",
+      "previewImages": [
+        {
+          "src": "interiors/344578319984433882.webp",
+          "width": 1333,
+          "height": 2000,
+          "caption": ""
+        },
+        {
+          "src": "interiors/correction-brut-scene-4.webp",
+          "width": 953,
+          "height": 1428,
+          "caption": ""
+        },
+        {
+          "src": "interiors/0d50edb170e2cfcb68.webp",
+          "width": 1333,
+          "height": 2000,
+          "caption": ""
+        },
+        {
+          "src": "interiors/correction-brut-scene-3.webp",
+          "width": 976,
+          "height": 1428,
+          "caption": ""
+        }
+      ],
+      "index": [
+        {
+          "label": "Col·lecció",
+          "section": 0
+        },
+        {
+          "label": "Família",
+          "section": 1
+        },
+        {
+          "label": "Detalls",
+          "section": 2
+        },
+        {
+          "label": "Interiors",
+          "section": 3
+        },
+        {
+          "label": "Esbossos i maquetes",
+          "section": 4
+        },
+        {
+          "label": "Catàleg",
+          "section": 5
+        },
+        {
+          "label": "Tríptic",
+          "section": 6
+        },
+        {
+          "label": "Plànols",
+          "section": 7
+        },
+        {
+          "label": "Memòria",
+          "section": 8
+        }
+      ]
+    },
+    "messy": {
+      "title": "Messy",
+      "year": "2023",
+      "category": "Objecte / Portaespelmes",
+      "intro": "Un portaespelmes de formes corbes i plans entrecreuats. La llum revela la relació entre una base orgànica i una pantalla hiperboloide, resoltes com dues peces que s’encaixen.",
+      "sections": [
+        {
+          "title": "Portaespelmes",
+          "text": "La llum travessa la pantalla i dibuixa una segona geometria sobre l’entorn. El contrast entre les superfícies clares, les ombres i la base perforada canvia amb el punt de vista. Les fotografies finals permeten observar el resultat tant encès com amb llum natural.",
+          "images": [
+            {
+              "src": "interiors/rev-5621936df68ee5f5.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-43f3b2453fe7200f.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-1cc493aea7948959.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-31f1f95499df587e.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery"
+        },
+        {
+          "title": "Encaix de les dues peces",
+          "text": "El conjunt es pot obrir per accedir a l’interior i tornar a tancar encaixant les dues peces. Les vistes desmuntades i els detalls permeten entendre aquest gest sense perdre la lectura escultòrica de l’objecte.",
+          "images": [
+            {
+              "src": "interiors/rev-5f908c37161bf854.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-4f3f1bfa9707c780.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-e435cbbd0bc8bee3.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-69543c760c348031.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery",
+          "video": {
+            "src": "interiors/messy-obertura-vertical.mp4",
+            "label": "Obertura i tancament del portaespelmes"
+          }
+        },
+        {
+          "title": "Referents i esbossos",
+          "text": "El punt de partida són les joies de Stefania Lucchetta i el seu llenguatge de plans entrecreuats. Els primers dibuixos exploren verticalitat, corbes i volums geomètrics tallats per donar una lectura orgànica. L’evolució simplifica el conjunt fins a trobar una forma que es pot explicar i construir amb dues parts.",
+          "images": [
+            {
+              "src": "interiors/messy-clean-4-1.webp",
+              "width": 1701,
+              "height": 1027,
+              "caption": ""
+            },
+            {
+              "src": "interiors/messy-clean-5-0.webp",
+              "width": 1701,
+              "height": 1277,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery"
+        },
+        {
+          "title": "Modelatge i plànols",
+          "text": "El modelatge defineix la relació entre la base i la pantalla. Les vistes acotades i el desenvolupament de les superfícies expliquen l’encaix i el pas del model digital a la maqueta.",
+          "images": [
+            {
+              "src": "interiors/messy-vistes-acotades.webp",
+              "width": 1332,
+              "height": 1779,
+              "caption": "Alçat, perfil i planta acotats"
+            },
+            {
+              "src": "interiors/messy-model-net.webp",
+              "width": 1545,
+              "height": 1998,
+              "caption": "Render del model 3D del portaespelmes"
+            },
+            {
+              "src": "interiors/messy-desplegat-horitzontal.webp",
+              "width": 2655,
+              "height": 1618,
+              "caption": "Desplegat de les superfícies del portaespelmes"
+            }
+          ],
+          "kind": "technical",
+          "layout": "messy-drawings"
+        },
+        {
+          "title": "Maquetes de paper",
+          "text": "Les maquetes de paper permeten comparar la forma, l’encaix de les dues peces i la manera com la pantalla filtra la llum.",
+          "images": [
+            {
+              "src": "interiors/final-messy-paper-2.webp",
+              "width": 413,
+              "height": 524,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-messy-paper-3.webp",
+              "width": 413,
+              "height": 524,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-messy-paper-5.webp",
+              "width": 409,
+              "height": 306,
+              "caption": ""
+            }
+          ],
+          "kind": "compact"
+        },
+        {
+          "title": "Galeria",
+          "text": "Una seqüència de fotografies finals: diferents enquadraments per observar el portaespelmes, les transparències i la manera com projecta la llum.",
+          "images": [
+            {
+              "src": "interiors/rev-23ec7e9467008826.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-fd7af03ba2cb6ea6.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-aec2b6e5f77dfca6.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-18b268eba525d621.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-090228a38729c2e4.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/rev-32261c2f1417b257.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery",
+          "docs": [
+            {
+              "src": "interiors/3b5b1778aef0c4.pdf",
+              "label": "Dossier, esbossos i plànols · PDF"
+            }
+          ]
+        }
+      ],
+      "credit": "Amb Juan Gervas Zorilla",
+      "strength": "Transformo l’exploració formal i el modelatge 3D en un objecte construït, cuidant l’encaix i la llum.",
+      "previewImages": [
+        {
+          "src": "interiors/rev-5621936df68ee5f5.webp",
+          "width": 1650,
+          "height": 2200,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-1cc493aea7948959.webp",
+          "width": 1650,
+          "height": 2200,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-31f1f95499df587e.webp",
+          "width": 1650,
+          "height": 2200,
+          "caption": ""
+        },
+        {
+          "src": "interiors/rev-43f3b2453fe7200f.webp",
+          "width": 1650,
+          "height": 2200,
+          "caption": ""
+        }
+      ],
+      "index": [
+        {
+          "label": "Resultat",
+          "section": 0
+        },
+        {
+          "label": "Funcionament",
+          "section": 1
+        },
+        {
+          "label": "Concepte",
+          "section": 2
+        },
+        {
+          "label": "Modelatge i plànols",
+          "section": 3
+        },
+        {
+          "label": "Maquetes",
+          "section": 4
+        },
+        {
+          "label": "Galeria",
+          "section": 5
+        }
+      ]
+    }
+  },
+  "studies": {
+    "biomaterials": {
+      "title": "Biomaterials",
+      "year": "2025–2026",
+      "category": "Investigació material",
+      "intro": "Una investigació que parteix de la matèria: preparar, assecar, tocar, comparar i tornar a provar. El recorregut separa el meu treball personal, la recerca compartida i l’arxiu col·lectiu de la classe.",
+      "sections": [
+        {
+          "title": "Mostres inicials",
+          "text": "Una col·lecció de peces que explora la relació entre cos, identitat i estructura. El biomaterial s’adapta al cos, mentre que el metall el manté en posició. Aquesta tensió dona forma a una reflexió sobre les identitats imposades i les estructures que les sostenen.",
+          "images": [
+            {
+              "src": "interiors/pell-prestada-photo-5-1.webp",
+              "width": 1601,
+              "height": 1739,
+              "caption": ""
+            },
+            {
+              "src": "interiors/pell-prestada-photo-6-1.webp",
+              "width": 1600,
+              "height": 514,
+              "caption": ""
+            },
+            {
+              "src": "interiors/pell-prestada-photo-7-2.webp",
+              "width": 1601,
+              "height": 1510,
+              "caption": ""
+            }
+          ],
+          "kind": "gallery"
+        },
+        {
+          "title": "Proves de materials",
+          "text": "El projecte neix d’una prova que no s’assecava com s’esperava. En lloc de forçar el material a una forma prèvia, el concepte es desenvolupa a partir de la seva textura, la transparència i la manera com cau pel seu propi pes. Les irregularitats passen a formar part del llenguatge de la peça.",
+          "images": [
+            {
+              "src": "interiors/d974dba050d7472b5c.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/700675929c14c206ac.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/055d91b612517710a4.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/95f87d3f61a212ccbe.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery"
+        },
+        {
+          "title": "Textures i transparències",
+          "images": [
+            {
+              "src": "interiors/e6963517a0e8cb5640.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7fb258ef86588683eb.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/176afdb1937a7801fa.webp",
+              "width": 1054,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/02f3663b0375f61751.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4d74927a73ede48380.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            }
+          ],
+          "kind": "strip"
+        },
+        {
+          "title": "Procés de fabricació",
+          "text": "Alginat, aigua, glicerina, oli i carboximetilcel·lulosa formen la base de les proves. El suport, el gruix i les condicions d’assecat modifiquen el resultat. El dossier documenta diferències de flexibilitat, fragilitat local i resposta a la humitat; són observacions d’aquestes mostres, no propietats certificades d’un material industrial.",
+          "images": [
+            {
+              "src": "interiors/dec-e0b4a572b9a99239e7.webp",
+              "width": 1210,
+              "height": 1613,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-982d4fd130f2a49c26.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-f2287363e9e0b961b5.webp",
+              "width": 1210,
+              "height": 1613,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-1755703dcc84dd8889.webp",
+              "width": 1650,
+              "height": 2200,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-3ade1ce8af5b4c440a.webp",
+              "width": 1850,
+              "height": 1607,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-785b22cba00d7e0c75.webp",
+              "width": 1613,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-a98974926193e67c96.webp",
+              "width": 1210,
+              "height": 1613,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-6455894b407805dfbd.webp",
+              "width": 1613,
+              "height": 1210,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery",
+          "docs": [
+            {
+              "src": "interiors/aff1a896b0d4d7.pdf",
+              "label": "Pell prestada · Dossier"
+            }
+          ]
+        },
+        {
+          "title": "Recerca compartida",
+          "text": "Amb Vinyet Montaña i Mireia Martínez. Una sèrie d’experiments compara bioplàstics de gelatina, cel·lulosa, alginat i pasta de paper, amb diferents additius i suports. Les mostres que fallen també aporten informació: el gruix, la ventilació i la seqüència de preparació poden canviar completament el resultat.",
+          "images": [
+            {
+              "src": "interiors/f9a011c5ea4333a61c.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/6631bde5435a5d6104.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dd1320f6e689af7286.webp",
+              "width": 739,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/1ca26d12c0fe9c43ab.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/8827037a6a83899b82.webp",
+              "width": 1170,
+              "height": 1503,
+              "caption": ""
+            },
+            {
+              "src": "interiors/45e6888fcc6cc4f05b.webp",
+              "width": 1170,
+              "height": 1535,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4534b7d4c32fc316f3.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/29c675357116275dcc.webp",
+              "width": 1200,
+              "height": 1600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-2c2e67f96479e3b773.webp",
+              "width": 1210,
+              "height": 908,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-74ba04c5a2b88acb08.webp",
+              "width": 2016,
+              "height": 1512,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-219b403a0c4dcbb879.webp",
+              "width": 1480,
+              "height": 1142,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-741b0c797fef005486.webp",
+              "width": 2200,
+              "height": 1650,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-d91db5ba6c89cc277f.webp",
+              "width": 1229,
+              "height": 1639,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-b352bc89c866f35feb.webp",
+              "width": 1613,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-9025bd961f15805a38.webp",
+              "width": 1366,
+              "height": 922,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-bf41602d74aee0bbfa.webp",
+              "width": 1613,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-43b65f00849724b792.webp",
+              "width": 1229,
+              "height": 1639,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-7a80e953601f34269c.webp",
+              "width": 922,
+              "height": 1229,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-7ae70f7ad7c9fc1f2e.webp",
+              "width": 922,
+              "height": 1229,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-0115cd7776cfd8519c.webp",
+              "width": 1053,
+              "height": 1388,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-26a8a3012e73e603bf.webp",
+              "width": 1170,
+              "height": 1448,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-58e52dbc9ec2c1de59.webp",
+              "width": 1053,
+              "height": 1353,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-90fd6b2d7b86dfcdd7.webp",
+              "width": 1170,
+              "height": 1535,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-6098d639e849326cb7.webp",
+              "width": 589,
+              "height": 787,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-71cfac87917c392fc5.webp",
+              "width": 580,
+              "height": 601,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-cf614d1cf3ed2d4d55.webp",
+              "width": 587,
+              "height": 792,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-d4825747c56e210a10.webp",
+              "width": 1536,
+              "height": 2048,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-6c333e5ed8a649aa7f.webp",
+              "width": 960,
+              "height": 1280,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-aeb25e90749fa81834.webp",
+              "width": 960,
+              "height": 1280,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-43b479728608eecba5.webp",
+              "width": 1536,
+              "height": 2048,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-8da699ee2b9f7aba70.webp",
+              "width": 1024,
+              "height": 768,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-298c13b8d28572689e.webp",
+              "width": 1434,
+              "height": 1076,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-38741c42d01cdffc29.webp",
+              "width": 1434,
+              "height": 1076,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-d4c6f914bef9d7fc0f.webp",
+              "width": 1024,
+              "height": 768,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-57ac412042e3c9b593.webp",
+              "width": 1200,
+              "height": 1600,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-a68245a9077db0b3c7.webp",
+              "width": 1383,
+              "height": 1844,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-f6e622800075881cd8.webp",
+              "width": 1434,
+              "height": 1076,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-8b5622a576dd0e420b.webp",
+              "width": 1383,
+              "height": 1844,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-68a5beac49d060d480.webp",
+              "width": 1024,
+              "height": 768,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-3e42e76a9ff00c310d.webp",
+              "width": 820,
+              "height": 615,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-70a173a2c3f3bd7c36.webp",
+              "width": 820,
+              "height": 615,
+              "caption": ""
+            }
+          ],
+          "kind": "shared-research",
+          "docs": [
+            {
+              "src": "interiors/42711bef0a87b4.pdf",
+              "label": "Dossier de la recerca compartida"
+            }
+          ]
+        },
+        {
+          "title": "Inventario vivo · tota la classe",
+          "text": "Aquest dossier reuneix treballs de tota la classe. Cada mostra i cada obra tenen la seva autoria indicada. Es pot recórrer pàgina a pàgina per situar la meva recerca dins de l’experimentació col·lectiva.",
+          "images": [
+            {
+              "src": "interiors/4ae5a44507a670e5dc.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/e96601a81e433f717a.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/f19bfe0ff23d999ec0.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/2bad2660efbce1f8a1.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/906c304593205c68cf.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ff804ebe2327d8df8f.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/72804da886811b5159.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/bf2bdd3b8aec760136.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/85fd61055acc20f19d.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ef6ae8e13a9dccd4e7.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/b643627e939434ec7e.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/36fe976900df2f5ea6.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/52cf2450ebebac26f4.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/04ae18ba48220d9c0d.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ad0458972e66815579.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7fca0bf954f3e64cb2.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/5250d0539633c58e45.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/5f07413adcb98c654d.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/30e87386ccbef0fb63.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0458512a4ac9b61f81.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/e049d068e682c5a00f.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/a00637336a0ad051f3.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ff0a21f82237bc5be7.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/00d740633d524ae45e.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/41099f2f17a89d52fe.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/df84375c6413addc82.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/cd9a3f7ad720dc0979.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/75ab5188ae6bda9e51.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/f5b0d5c99eca4901d8.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/3c0bd095ed1bf4c726.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4685addd7f47240295.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/5415deac604ea28d0a.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/9a4425a865ef3738de.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ddf92ebefd792c571b.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/d70c606f61c42208ba.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/22363707c33f85059b.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/c675548d9690945641.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4596306ff6b78e846d.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/a5dd900c9ca660398c.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7a5d45408bc9a3d467.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/2732f4327199ccb04f.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ef498d3dfdf65345c2.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7e8c37e489347c35a8.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/6082b8dcea4039ef0d.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/87edcbc72e895be9c4.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/58680b8f0150d43655.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/b6221e2f54b903abcc.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/96af56f0c4cc7c88c4.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ebe1c63a3d586ddf8e.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/2e1328f2967b93925e.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/51656ddb60b6daf8af.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/a976c53ea40b7bf8be.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/e016e86cd7617dfa81.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7c5bfa253054402e74.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/226d199e5ba301dc7f.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/74b1a433e05150f4c8.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/16db22f55542f7941d.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/c15dd7ed5fe94205aa.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/45a92452d53a001a04.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/2dad1e62fb07db5360.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/288990e3f64adb0761.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/66a56ba0b97f657e05.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/e46331f66ba8a26a4f.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/027c5aff59c773a5a6.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/1db204227dfc6d6d97.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/c81b691f4167e2cdad.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/06d0c222577a9900ba.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/da9415251143fd6c05.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/eaa2e0634c8c067453.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/cfdd119008d9e6f5bc.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/e67bef2db8052620bd.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/c29455d3da173adecb.webp",
+              "width": 1800,
+              "height": 1800,
+              "caption": ""
+            }
+          ],
+          "kind": "reader",
+          "docs": [
+            {
+              "src": "interiors/9096579460396e.pdf",
+              "label": "Dossier col·lectiu · PDF"
+            }
+          ]
+        }
+      ],
+      "credit": null,
+      "coverImage": {
+        "src": "interiors/d974dba050d7472b5c.webp",
+        "width": 1220,
+        "height": 915,
+        "caption": ""
+      }
+    },
+    "textil": {
+      "title": "Tècniques tèxtils",
+      "year": "2025",
+      "category": "Superfície / Color / Volum",
+      "intro": "M’interessa la multidisciplinarietat del disseny: provar tècniques d’altres àmbits i descobrir com transformen la manera de pensar un material. Aquest recull explora el tèxtil a través del color, les reserves, el cosit i el plegat.",
+      "sections": [
+        {
+          "title": "Dossier de mostres",
+          "text": "Pseudotintura, estampació, reserves, arrugats, captura d’elements, smocking i prisats. Fotografies del dossier original, sense retocar les mostres.",
+          "images": [
+            {
+              "src": "interiors/a7eb1edcaba9f3bb9f.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/6e7cf478b8cd5b7e50.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/50c8d76daa1f36e06d.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/1e65232562cae99b7c.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/45bf20c7ea35033c19.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/74c9b9557995c0ec65.webp",
+              "width": 2000,
+              "height": 1524,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7fc06e1f5d853633e3.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4ddb908534f5667692.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/63a0b290717a3e809c.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/cfb6f22ab1f6914974.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0c71bec58e9c61e14a.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ffae171c65d0264cbb.webp",
+              "width": 2000,
+              "height": 1542,
+              "caption": ""
+            },
+            {
+              "src": "interiors/b9032c8d37c58c9127.webp",
+              "width": 2000,
+              "height": 1552,
+              "caption": ""
+            },
+            {
+              "src": "interiors/21f7a24990d41bb72e.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/fc49cce8c56291053d.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0bfa8ac55b6d0556fe.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/2ed9b0bbe0261fd350.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/bfa28f40b55a5a34e3.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/043e05a43da6c48c6c.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/59b0652191a8f2cc9a.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/72eb1f009559d41fe2.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7e454bf4b17217933d.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/9a5676ff745c610020.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            }
+          ],
+          "kind": "strip-vertical"
+        }
+      ],
+      "credit": null,
+      "coverImage": {
+        "src": "interiors/correction-textile-cover.webp",
+        "width": 818,
+        "height": 502,
+        "caption": ""
+      }
+    },
+    "packaging": {
+      "title": "Packaging experimental",
+      "year": "2026",
+      "category": "Impressió 3D sobre tul",
+      "intro": "Una exploració de la frontera entre una superfície tèxtil flexible i una estructura impresa. El patró aporta rigidesa a zones concretes i deixa el tul lliure perquè la peça es pugui plegar.",
+      "sections": [
+        {
+          "title": "Caixa muntada",
+          "text": "Les fotografies finals mostren el volum muntat, els laterals i la manera com la llum travessa la trama. La transparència deixa veure l’interior i fa que el patró es llegeixi alhora com a dibuix i estructura.",
+          "images": [
+            {
+              "src": "interiors/e8b43f2b4de55627f3.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/1db8e78c31b4b035b2.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/1b5f092879c63b6690.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/22e30967f40cce861c.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4fd79f2a590e277fbd.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/5a78640a7455b38bfd.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/ccd4e53300f31e102b.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            },
+            {
+              "src": "interiors/53b6ab5ef5fba5a9f8.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            }
+          ],
+          "kind": "compact"
+        },
+        {
+          "title": "Detalls del material",
+          "text": "Una altra lectura de la superfície: contrast, relleu i llum sense la informació del color.",
+          "images": [
+            {
+              "src": "interiors/4fed7fec8b5bdf09e5.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/f1a33bfb68890146e9.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            }
+          ],
+          "kind": "compact"
+        },
+        {
+          "title": "Impressió sobre tul",
+          "text": "El procés treballa sobre un desenvolupament pla. Les zones impreses defineixen les cares i el patró, mentre que els espais de tul permeten el plegat. Les fotografies de la impressora i del desplegable documenten aquesta hibridació de tècniques.",
+          "images": [
+            {
+              "src": "interiors/b2d2bf3229e44d16b0.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/6f15382b47b475a02d.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/c51640e2145751d707.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/c8928f5d45c13e20aa.webp",
+              "width": 2000,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/89c59a9fc1e6771d97.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/79cdc88131c0a6fbd8.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/342950cb57a31c9434.webp",
+              "width": 1500,
+              "height": 2000,
+              "caption": ""
+            },
+            {
+              "src": "interiors/3918779c1f5bc18ff4.webp",
+              "width": 2000,
+              "height": 1500,
+              "caption": ""
+            }
+          ],
+          "kind": "compact"
+        },
+        {
+          "title": "Aspectes tècnics",
+          "text": "La versió digital V6 fa 70 × 30 × 150 mm i té un gruix de 0,8 mm. El patró s’imprimeix sobre tul, amb franges lliures de 2 mm que fan de frontissa. Una banda longitudinal uneix les parets, les aletes encaixen als laterals estrets i les llengüetes fixen les tapes. El muntatge de la V6 queda pendent de prova física.",
+          "images": [
+            {
+              "src": "interiors/final-2bcc4a71af0314.webp",
+              "width": 1380,
+              "height": 1300,
+              "caption": ""
+            }
+          ],
+          "kind": "technical",
+          "docs": [
+            {
+              "src": "interiors/caixa-blanca-v6.stl",
+              "label": "Model STL · V6"
+            }
+          ]
+        }
+      ],
+      "credit": null,
+      "coverImage": {
+        "src": "interiors/6f15382b47b475a02d.webp",
+        "width": 1500,
+        "height": 2000,
+        "caption": ""
+      }
+    },
+    "maquetes": {
+      "title": "Maquetes i prototips",
+      "year": "2023–2026",
+      "category": "Volum / Material / Construcció",
+      "intro": "Cinc estudis de volum i fabricació, des de les primeres estructures fins a les proves amb fusta, resina i impressió 3D.",
+      "sections": [
+        {
+          "title": "Primeres maquetes · 2023",
+          "text": "",
+          "images": [
+            {
+              "src": "interiors/dec-976d13ae2b360b4924.webp",
+              "width": 1210,
+              "height": 1613,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-45f689813961857219.webp",
+              "width": 908,
+              "height": 908,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-d48ab4d5ade39e2a05.webp",
+              "width": 746,
+              "height": 753,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-fff52038b4b7ea46aa.webp",
+              "width": 908,
+              "height": 908,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery"
+        },
+        {
+          "title": "Procés",
+          "images": [
+            {
+              "src": "interiors/dec-c3a19fe516681b43f0.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-07b645a01800f882b4.webp",
+              "width": 807,
+              "height": 605,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-ec3b43e1b0f5797daa.webp",
+              "width": 605,
+              "height": 807,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-41ba778cd3aa178bea.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-411ca7f26650131c64.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-72be6bc7bfc2d0f166.webp",
+              "width": 605,
+              "height": 807,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-5d3ab3c840a37bd528.webp",
+              "width": 605,
+              "height": 807,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-8968bd1ca85785077b.webp",
+              "width": 605,
+              "height": 807,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-bf4954183a1b58b4c7.webp",
+              "width": 807,
+              "height": 605,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-2093ab4ab67dc7e076.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            }
+          ],
+          "kind": "photo-carousel"
+        },
+        {
+          "title": "Fusta · 2024",
+          "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
+          "images": [
+            {
+              "src": "interiors/dec-37a5422d17dd640a3f.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-69dea1661d7a2b4674.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-68283c2947ceafbfb5.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery",
+          "docs": [
+            {
+              "src": "interiors/d76e2f5c843d29.pdf",
+              "label": "Procés del mirall · PDF"
+            }
+          ]
+        },
+        {
+          "title": "Procés",
+          "images": [
+            {
+              "src": "interiors/dec-f59bd5b95d491e27e8.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-67d2b2ec93e584ae5e.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-50ae6e288ded67fb30.webp",
+              "width": 600,
+              "height": 800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-ac8ccb93ee3e69172b.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-53a52bf44d92ab7e9f.webp",
+              "width": 1210,
+              "height": 908,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-8ae0b32586662a2438.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-405916713ebe044832.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            }
+          ],
+          "kind": "photo-carousel"
+        },
+        {
+          "title": "Resina · 2024",
+          "text": "Dues peces i quatre còpies a partir de models i motlles de silicona. La repetició permet explorar l’equilibri, la geometria i les combinacions de color.",
+          "images": [
+            {
+              "src": "interiors/dfe1b6e2a4e73ebb6a.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Les quatre peces pròpies"
+            },
+            {
+              "src": "interiors/9ec052db3683c8b449.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7cfe35bd59316e91e1.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-fb25fa1d3d89f0.webp",
+              "width": 686,
+              "height": 915,
+              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+            },
+            {
+              "src": "interiors/final-48a50b4bb9bb10.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+            },
+            {
+              "src": "interiors/final-7a288bede37bce.webp",
+              "width": 839,
+              "height": 915,
+              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+            },
+            {
+              "src": "interiors/final-f991265bcd5467.webp",
+              "width": 1220,
+              "height": 915,
+              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+            }
+          ],
+          "kind": "study-gallery",
+          "docs": [
+            {
+              "src": "interiors/054b92835c3252.pdf",
+              "label": "Motlles i procés · PDF"
+            }
+          ]
+        },
+        {
+          "title": "Procés",
+          "images": [
+            {
+              "src": "interiors/a92a3dc0ab02594571.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/9e0f5dc8275d698b47.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/a2e9f9167b67daa470.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/476ee93265329fb4c1.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            }
+          ],
+          "kind": "photo-carousel"
+        },
+        {
+          "title": "Tamboret · 2023",
+          "text": "Maqueta a escala 1:5 del tamboret baix Fjord, dissenyat per Patricia Urquiola per a Moroso. El seient es treballa per sostracció sobre un bloc de poliuretà; les potes es conformen amb vareta i calor. L’exercici se centra a observar i reproduir proporcions, costures i acabats.",
+          "images": [
+            {
+              "src": "interiors/dec-f5d8edc6ebcecbcb09.webp",
+              "width": 1080,
+              "height": 1440,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-0ee5e9524f8fa6ca51.webp",
+              "width": 960,
+              "height": 1280,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-5c801a8093c037c4bd.webp",
+              "width": 960,
+              "height": 1280,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery",
+          "docs": [
+            {
+              "src": "interiors/a060eb41ab8cd7.pdf",
+              "label": "Maqueta Fjord · PDF"
+            }
+          ]
+        },
+        {
+          "title": "Procés",
+          "images": [
+            {
+              "src": "interiors/dec-001a8d6a6a35b09e01.webp",
+              "width": 936,
+              "height": 1248,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-b12170f2a6422e4c4a.webp",
+              "width": 624,
+              "height": 832,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-aaf17973b28f47b857.webp",
+              "width": 624,
+              "height": 832,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-bb39689b619ca4f2df.webp",
+              "width": 936,
+              "height": 1248,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-779c812a7452037bf9.webp",
+              "width": 1248,
+              "height": 936,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-e7e50dbb69516cff76.webp",
+              "width": 832,
+              "height": 624,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-01d2019df2e8f296f2.webp",
+              "width": 624,
+              "height": 832,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-1dfefaa2948b05a2b2.webp",
+              "width": 624,
+              "height": 832,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-b31ffbeb52e826096b.webp",
+              "width": 936,
+              "height": 1248,
+              "caption": ""
+            }
+          ],
+          "kind": "photo-carousel"
+        },
+        {
+          "title": "Resultat pintat · 2026",
+          "text": "Penjador Marieta, desenvolupat amb Marc Moncunill i Blanca Gordillo.",
+          "images": [
+            {
+              "src": "interiors/final-396c8435c1e0ba.webp",
+              "width": 1425,
+              "height": 1900,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-marieta-pintada-context.webp",
+              "width": 1702,
+              "height": 956,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-marieta-pintada-frontal.webp",
+              "width": 1900,
+              "height": 1069,
+              "caption": ""
+            },
+            {
+              "src": "interiors/correction-marieta-blue.webp",
+              "width": 1900,
+              "height": 1425,
+              "caption": ""
+            },
+            {
+              "src": "interiors/correction-marieta-wide.webp",
+              "width": 1900,
+              "height": 1069,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery"
+        },
+        {
+          "title": "Renders digitals",
+          "text": "Vistes del volum i dels encaixos del penjador.",
+          "images": [
+            {
+              "src": "interiors/final-e662f56444fa42.webp",
+              "width": 1080,
+              "height": 1080,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-7ef3a434867ffa.webp",
+              "width": 1080,
+              "height": 1080,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-7b6e096c351610.webp",
+              "width": 1080,
+              "height": 1080,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-ef58229e57ba21.webp",
+              "width": 1080,
+              "height": 1080,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery"
+        },
+        {
+          "title": "Prototip abans de pintar",
+          "text": "El prototip imprès permet veure els punts d’unió abans d’aplicar l’acabat.",
+          "images": [
+            {
+              "src": "interiors/final-e2b83ab0d4f61d.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-2571e2e6bc4ccb.webp",
+              "width": 686,
+              "height": 915,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery"
+        },
+        {
+          "title": "Fabricació i acabats",
+          "text": "El cos s’imprimeix en PLA amb capes de 0,2 mm i un farciment cúbic del 20%. Els suports faciliten la fabricació dels encaixos interiors i dels allotjaments de les varetes.",
+          "images": [
+            {
+              "src": "interiors/dec-05be68d257f53d9c87.webp",
+              "width": 1007,
+              "height": 575,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-marieta-suports.webp",
+              "width": 467,
+              "height": 776,
+              "caption": ""
+            }
+          ],
+          "kind": "photo-carousel"
+        },
+        {
+          "title": "Modelatge digital",
+          "text": "Model editable del cos del penjador.",
+          "images": [],
+          "kind": "compact",
+          "docs": [
+            {
+              "src": "interiors/marieta-model.ipt",
+              "label": "Model Inventor"
+            }
+          ]
+        },
+        {
+          "title": "Plànols",
+          "text": "Vistes, cotes generals i detalls del penjador.",
+          "images": [
+            {
+              "src": "interiors/final-marieta-plan-general.webp",
+              "width": 2400,
+              "height": 1696,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-marieta-plan-0.webp",
+              "width": 2400,
+              "height": 1696,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-marieta-plan-1.webp",
+              "width": 2400,
+              "height": 1696,
+              "caption": ""
+            }
+          ],
+          "kind": "technical"
+        }
+      ],
+      "credit": null,
+      "techniques": [
+        {
+          "id": "primeres",
+          "label": "Primeres maquetes",
+          "section": 0,
+          "sections": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "fusta",
+          "label": "Fusta",
+          "section": 1,
+          "sections": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "resina",
+          "label": "Resina",
+          "section": 2,
+          "sections": [
+            4,
+            5
+          ]
+        },
+        {
+          "id": "tamboret",
+          "label": "Tamboret",
+          "section": 3,
+          "sections": [
+            6,
+            7
+          ]
+        },
+        {
+          "id": "impressio-3d",
+          "label": "Impressió 3D",
+          "section": 4,
+          "sections": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    "aixetes": {
+      "title": "Experimentació digital",
+      "year": "2025–2026",
+      "category": "Rhino / Exploració formal / Render",
+      "intro": "A partir d’un esbós ràpid, vaig explorar formalment amb Rhino diferents maneres de construir una aixeta. La proposta per a la banyera és una aixeta intel·ligent que es podria controlar des del mòbil. El treball se centra en el modelatge, les proporcions i les possibilitats dels materials i del render; el control mòbil forma part del concepte de disseny.",
+      "sections": [
+        {
+          "title": "Aixetes · 2025",
+          "text": "L’esbós és un punt de partida ràpid, no el centre del projecte. L’experimentació formal amb Rhino desenvolupa el volum de l’aixeta de banyera, la relació entre les parts i el seu caràcter visual. Els renders comparen materials, acabats i enquadraments. El concepte incorpora la possibilitat de controlar l’aixeta des del mòbil, sense presentar-la com un sistema funcional ja implementat.",
+          "images": [
+            {
+              "src": "interiors/7d19af73f2a9b20ea1.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/bbe92f9bb88601a005.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4c5fa03f77c91f206d.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/324c2dfbf9ea02e3e8.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0a41c7737eb4ad9e13.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dcd4e6ba84f70ebe87.webp",
+              "width": 800,
+              "height": 618,
+              "caption": ""
+            },
+            {
+              "src": "interiors/7cf29e7d9897180c4e.webp",
+              "width": 1280,
+              "height": 989,
+              "caption": ""
+            },
+            {
+              "src": "interiors/a437a0293f6517671d.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/f73312464acbb6de5a.webp",
+              "width": 1035,
+              "height": 800,
+              "caption": ""
+            },
+            {
+              "src": "interiors/97423d05eef9d64dea.webp",
+              "width": 1280,
+              "height": 989,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4e5dbbb60ec182204e.webp",
+              "width": 1280,
+              "height": 989,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery"
+        },
+        {
+          "title": "Renders i animacions",
+          "text": "Els renders mostren la pantalla de l’aixeta de banyera, el tub de la dutxa i el detall de sortida de l’aigua. Dues animacions mostren les variants de pica i dutxa.",
+          "images": [
+            {
+              "src": "interiors/final-1a61ceebf4234a.webp",
+              "width": 1280,
+              "height": 720,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-4333566daf9bd8.webp",
+              "width": 960,
+              "height": 540,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-99b4f7ee3aa17e.webp",
+              "width": 960,
+              "height": 540,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-74eeb0ee8a4552.webp",
+              "width": 960,
+              "height": 540,
+              "caption": ""
+            }
+          ],
+          "kind": "study-gallery",
+          "video": {
+            "src": "interiors/digital-pica.mp4",
+            "label": "Aixeta de pica"
+          },
+          "secondVideo": {
+            "src": "interiors/digital-duxa.mp4",
+            "label": "Aixeta de dutxa"
+          }
+        }
+      ],
+      "credit": null
+    },
+    "talons": {
+      "title": "Talons / Heels",
+      "year": "2026",
+      "category": "Prototipatge digital",
+      "intro": "Exploració de geometries, volums i estructures aplicades al calçat. Els models digitals estudien dues tipologies de taló amb vista a fabricar-les mitjançant impressió 3D.",
+      "sections": [
+        {
+          "title": "Renders d’estudi",
+          "text": "Vistes d’estudi del perfil, la part davantera i el volum posterior.",
+          "images": [
+            {
+              "src": "interiors/final-b6d8be829f7a5c.webp",
+              "width": 1900,
+              "height": 1043,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-fd4887c6988c85.webp",
+              "width": 1900,
+              "height": 1043,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-94fa7439e4a078.webp",
+              "width": 1900,
+              "height": 1043,
+              "caption": ""
+            }
+          ],
+          "kind": "compact"
+        },
+        {
+          "title": "Punta i plataforma",
+          "text": "Dues variants de modelatge per estudiar el perfil i el volum del taló.",
+          "images": [
+            {
+              "src": "interiors/final-talons-punta.webp",
+              "width": 512,
+              "height": 512,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-talons-plataforma.webp",
+              "width": 512,
+              "height": 512,
+              "caption": ""
+            }
+          ],
+          "kind": "compact",
+          "docs": [
+            {
+              "src": "interiors/talons-punta.stl",
+              "label": "Model STL · Punta"
+            },
+            {
+              "src": "interiors/talons-plataforma.stl",
+              "label": "Model STL · Plataforma"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

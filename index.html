@@ -3,30 +3,46 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Portafoli de Paula Cifuentes — disseny de producte, materials i experimentació." />
-    <title>Paula Cifuentes — Product design</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="layout-refinements.css" />
-    <link rel="stylesheet" href="interiors.css" />
+    <!-- search-head -->
+    <title>Paula Cifuentes — Disseny de producte</title>
+    <meta name="description" content="Portafoli de Paula Cifuentes, estudiant de Disseny de Producte de Vilafant. Projectes de disseny, materials, processos de fabricació i experimentació.">
+    <link rel="canonical" href="https://ppaulacifuentes.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Paula Cifuentes — Disseny de producte">
+    <meta property="og:description" content="Portafoli de Paula Cifuentes, estudiant de Disseny de Producte de Vilafant. Projectes de disseny, materials, processos de fabricació i experimentació.">
+    <meta property="og:url" content="https://ppaulacifuentes.github.io/">
+    <meta property="og:image" content="https://ppaulacifuentes.github.io/assets/interiors/essentials-selected-37f620803d9741.webp">
+    <!-- /search-head -->
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/layout-refinements.css" />
+    <link rel="stylesheet" href="/interiors.css" />
   </head>
   <body>
     <a class="skip" href="#main">Salta al contingut</a>
     <header class="header">
-      <a class="brand" href="#/" aria-label="Paula Cifuentes — Inici">Paula Cifuentes</a>
+      <a class="brand" href="/" aria-label="Paula Cifuentes — Inici">Paula Cifuentes</a>
       <nav aria-label="Principal">
-        <a href="#/projects" data-nav="projects">Projects</a>
-        <a href="#/experimentation" data-nav="experimentation">Experimentation</a>
-        <a href="#/about" data-nav="about">About</a>
+        <a href="/projects/" data-nav="projects">Projects</a>
+        <a href="/experimentation/" data-nav="experimentation">Experimentation</a>
+        <a href="/about/" data-nav="about">About</a>
       </nav>
       <div class="languages" aria-label="Idioma"><button data-lang="en">EN</button><span>/</span><button data-lang="ca">CAT</button><span>/</span><button data-lang="es">ES</button></div>
     </header>
-    <main id="main" tabindex="-1"></main>
+    <main id="main" tabindex="-1">
+      <article class="page">
+        <h1>Paula Cifuentes</h1>
+        <p>Portafoli de Paula Cifuentes, estudiant de Disseny de Producte de Vilafant. Projectes de disseny, materials, processos de fabricació i experimentació.</p>
+        
+        <ul><li><a href="/projects/">Projectes</a></li><li><a href="/experimentation/">Experimentació</a></li><li><a href="/about/">Sobre mi</a></li></ul>
+        
+      </article>
+    </main>
     <footer class="footer">
-      <a href="#/">Paula Cifuentes</a>
+      <a href="/">Paula Cifuentes</a>
       <button id="motion-toggle" type="button"></button>
       <a href="mailto:ppaula.cifuentes@gmail.com">ppaula.cifuentes@gmail.com</a>
     </footer>
     <dialog id="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><p id="lightbox-title"></p><button type="button" data-close>Tanca ×</button></div><img alt=""><div class="lightbox-controls"><button type="button" data-prev>Anterior</button><span aria-live="polite"></span><button type="button" data-next>Següent</button></div></dialog>
-    <script type="module" src="app.js"></script>
+    <script type="module" src="/app.js"></script>
   </body>
 </html>

@@ -2,6 +2,8 @@ import {localizeEditorial} from './editorial-translations.js';
 // Editorial modules shared by case studies; their order and content remain project-specific.
 export function renderInterior(data,id,group,api){
  const {main,esc,picture,openLightbox,carousel,disposers}=api;
+ const english=api.lang==='en',spanish=api.lang==='es';
+ const enlarge=english?'Enlarge':spanish?'Ampliar':'Amplia';
  let page=data[group]?.[id];if(!page)return false;
  page=localizeEditorial(page,id,api.lang);
  const techniques=id==='maquetes'?page.techniques:null;
@@ -12,11 +14,15 @@ export function renderInterior(data,id,group,api){
  const b=boxes[id];
  const title=isStudy&&b?`<h1 class="stitched-heading"><span class="sr-only">${esc(page.title)}</span><svg aria-hidden="true" focusable="false" viewBox="${b.join(' ')}" style="--title-width:${b[2]}"><image href="assets/approved-titles.png" width="1536" height="1024"/></svg></h1>`:`<h1>${esc(page.title)}</h1>`;
  const zoom=[];
+ const videoFigure=(item,inline=false)=>`<figure class="editorial-video${inline?' editorial-photo':''}"><video controls playsinline preload="metadata" aria-label="${esc(item.label)}"><source src="assets/${esc(item.src)}"></video><figcaption class="${inline?'sr-only':''}">${esc(item.label)}</figcaption></figure>`;
  function figure(p,position,context=''){
   if(p.slides?.length)return `<figure class="editorial-photo"><button type="button" class="archive-sketch-carousel" data-archive-slides="${position}" aria-label="Amplia els esbossos del projecte"></button><figcaption>Esbossos</figcaption></figure>`;
   const n=zoom.push(p)-1;
-  const label=p.caption||`${page.title} — ${context}, vista ${position+1}`;
-  return `<figure class="editorial-photo photo-${position%6}"><button type="button" data-zoom="${n}" aria-label="Amplia: ${esc(label)}">${picture(p,label)}</button>${p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:''}</figure>`;
+  const label=p.labels?.[api.lang]||p.caption||`${page.title} — ${context}, ${english?'view':'vista'} ${position+1}`;
+  return `<figure class="editorial-photo photo-${position%6}"><button type="button" data-zoom="${n}" aria-label="${enlarge}: ${esc(label)}">${picture(p,label)}</button>${p.caption?`<figcaption>${esc(label)}</figcaption>`:''}</figure>`;
+ }
+ function rail(images,title){
+  return `<div class="editorial-rail"><div class="editorial-gallery rail-track" tabindex="0" aria-label="${esc(title)}">${images.map((p,n)=>figure(p,n,title)).join('')}</div><div class="reader-controls"><button type="button" data-rail-step="-1">${esc(api.previous)}</button><button type="button" data-rail-step="1">${esc(api.next)}</button></div></div>`;
  }
  function gallery(s,i){
   if(s.screenSequence?.length)return `<figure class="audi-screen-demo"><div class="frame" data-screen-sequence="${i}">${picture(s.screenSequence[0],s.screenSequence[0].caption,false)}</div></figure><div class="editorial-gallery case-gallery">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div>`;
@@ -28,9 +34,18 @@ export function renderInterior(data,id,group,api){
   if(s.kind==='reader')return `<div class="dossier-reader" data-reader="${i}" tabindex="0" aria-label="Dossier consultable amb les fletxes del teclat"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page>Anterior</button><span aria-live="polite"></span><button type="button" data-next-page>Següent</button></div></div>`;
   if(s.kind==='sequences')return `<div class="amulet-sequences">${s.series.map((list,n)=>`<div class="frame sequence" tabindex="0" data-sequence="${n}" aria-label="Amulet ${n+1}: pausa amb el cursor o el teclat"></div>`).join('')}</div><p class="media-hint">La peça queda fixa; el fons canvia. Passa-hi el cursor per aturar la seqüència.</p>`;
   if(s.kind==='strip'||s.kind==='strip-vertical')return `<div class="textile-scroll-track${s.kind==='strip-vertical'?' textile-track-vertical':''}"><div class="textile-scroll-sticky"><div class="strip-controls"><p>Fes scroll cap avall per recórrer les fotografies.</p><div><button type="button" data-strip-prev aria-label="Fotografia anterior">Anterior</button><button type="button" data-strip-next aria-label="Fotografia següent">Següent</button></div></div><div class="textile-strip" tabindex="0" aria-label="Galeria de fotografies. Avança fent scroll cap avall.">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div></div></div>`;
-  return s.images.length?`<div class="editorial-gallery ${isStudy?'art-gallery':'case-gallery'} ${s.kind==='archive'?'archive-gallery':''} ${s.images.length===1?'single-photo':''}">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div>`:'';
+  const featured=s.railAfter?s.images.slice(0,s.railAfter):s.images;
+  const photos=featured.map((p,n)=>{
+    const slides=s.slideGroups?.[n]||(n===0?s.leadSlides:null);
+    return slides?.length
+      ?`<figure class="editorial-photo photo-${n%6}"><button class="frame study-lead" type="button" data-study-slide="${i}" data-slide-group="${n}" aria-label="${enlarge}: ${esc(s.title)}">${picture(slides[0],s.title,false)}</button></figure>`
+      :figure(p,n,s.title);
+  }).join('');
+  const clips=(s.clips||[]).map(clip=>videoFigure({...clip,label:clip.labels?.[api.lang]||clip.label},true)).join('');
+  const catalogue=s.slideGroups?`<details class="study-catalogue"><summary>${english?'Open photo catalogue':spanish?'Ver catálogo fotográfico':'Obre el catàleg fotogràfic'}</summary><div class="editorial-gallery art-gallery">${s.slideGroups.flat().map((p,n)=>figure(p,n,s.title)).join('')}</div></details>`:'';
+  return photos||clips?`<div class="editorial-gallery ${isStudy?'art-gallery':'case-gallery'} ${s.kind==='archive'?'archive-gallery':''} ${featured.length===1&&!clips?'single-photo':''}">${photos}${clips}</div>${s.railAfter&&s.images.length>s.railAfter?rail(s.images.slice(s.railAfter),s.title):''}${catalogue}`:'';
  }
- const sections=page.sections.map((s,i)=>`<section class="editorial-section section-${esc(s.kind)}${s.layout?` layout-${esc(s.layout)}`:''}" aria-labelledby="section-${i}"><div class="section-copy"><h2 id="section-${i}">${esc(s.title)}</h2>${s.text?`<p>${esc(s.text)}</p>`:''}</div>${gallery(s,i)}${s.video?`<figure class="editorial-video"><video controls playsinline preload="metadata" aria-label="${esc(s.video.label)}"><source src="assets/${esc(s.video.src)}">El navegador no pot reproduir aquest vídeo.</video><figcaption>${esc(s.video.label)} · <a href="assets/${esc(s.video.src)}" download>Descarrega el vídeo</a></figcaption></figure>`:''}${s.pending?`<p class="pending-media">${esc(s.pending)}</p>`:''}${s.docs?.length?`<ul class="document-links">${s.docs.map(d=>`<li><a href="assets/${esc(d.src)}" target="_blank" rel="noopener">${esc(d.label)}</a></li>`).join('')}</ul>`:''}</section>`).join('');
+ const sections=page.sections.map((s,i)=>`<section class="editorial-section section-${esc(s.kind)}${s.layout?` layout-${esc(s.layout)}`:''}" aria-labelledby="section-${i}"><div class="section-copy${s.hideTitle&&!s.text?' sr-only':''}"><h2 id="section-${i}"${s.hideTitle?' class="sr-only"':''}>${esc(s.title)}</h2>${s.text?`<p>${esc(s.text)}</p>`:''}</div>${gallery(s,i)}${s.video?`<figure class="editorial-video"><video controls playsinline preload="metadata" aria-label="${esc(s.video.label)}"><source src="assets/${esc(s.video.src)}">El navegador no pot reproduir aquest vídeo.</video><figcaption>${esc(s.video.label)} · <a href="assets/${esc(s.video.src)}" download>Descarrega el vídeo</a></figcaption></figure>`:''}${s.pending?`<p class="pending-media">${esc(s.pending)}</p>`:''}${s.docs?.length?`<ul class="document-links">${s.docs.map(d=>`<li><a href="assets/${esc(d.src)}" target="_blank" rel="noopener">${esc(d.labels?.[api.lang]||d.label)}</a></li>`).join('')}</ul>`:''}</section>`).join('');
  const ids=Object.keys(data[group]),next=ids[(ids.indexOf(id)+1)%ids.length];
  const entries=page.index||page.sections.map((s,i)=>({label:s.title,section:i}));
  const index=isStudy?'':`<nav class="case-index" aria-label="Índex del projecte"><span class="case-index-label">Índex</span>${entries.map((entry,i)=>`<button type="button" data-section="${entry.section}" ${i===0?'aria-current="location"':''}>${esc(entry.label)}</button>`).join('')}</nav>`;
@@ -78,6 +93,12 @@ export function renderInterior(data,id,group,api){
  main.querySelectorAll('[data-screen-sequence]').forEach(el=>{
   const states=page.sections[+el.dataset.screenSequence].screenSequence;
   carousel(el,states,2500,item=>item.caption,{ready:true});
+ });
+ main.querySelectorAll('[data-study-slide]').forEach(el=>{
+  const section=page.sections[+el.dataset.studySlide],group=+el.dataset.slideGroup;
+  const slides=section.slideGroups?.[group]||section.leadSlides;
+  const interval=section.slideGroups?2600+group*700:650;
+  carousel(el,slides,interval,section.title,{ready:!section.slideGroups,link:item=>{el.onclick=()=>openLightbox(slides,slides.indexOf(item),section.title);}});
  });
  const sequences=page.sections.find(s=>s.kind==='sequences');
  main.querySelectorAll('[data-sequence]').forEach(el=>carousel(el,sequences.series[+el.dataset.sequence],700,'Amulet'));

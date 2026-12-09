@@ -467,3 +467,29 @@ html,body{cursor:url('assets/cursor-dot.png') 24 24,auto}a,button,[role=button],
   justify-self: center;
 }
 [data-case=audi] :is(.layout-audi-selected-details, .layout-audi-selected-materials) img { background: transparent; }
+.study-lead{width:100%;display:block}
+[data-case=biomaterials] .study-lead img{width:100%;height:100%;object-fit:cover}
+.layout-research-triptych .art-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px)}
+.layout-research-triptych .art-gallery>.editorial-photo:nth-child(n){grid-column:auto}
+.layout-research-triptych .study-lead{aspect-ratio:3/4;background:transparent}
+[data-case=biomaterials] .layout-research-triptych .study-lead img{object-fit:contain}
+.study-catalogue{margin-top:22px}
+.study-catalogue summary{width:fit-content;cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+.study-catalogue[open] .art-gallery{margin-top:24px}
+.study-catalogue .editorial-photo button{aspect-ratio:3/4}
+.study-catalogue .editorial-photo img{width:100%;height:100%;object-fit:contain}
+.layout-surface-study .section-copy{display:block}
+.layout-surface-study .art-gallery{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end}
+.layout-surface-study .art-gallery>.editorial-photo:nth-child(n){grid-column:auto}
+.layout-surface-study .editorial-photo:nth-child(2){padding-block-start:9%}
+.layout-single-gallery .editorial-video,.layout-heel-renders .editorial-video{grid-column:span 6;width:100%;margin:0}
+.layout-single-gallery video,.layout-heel-renders video{aspect-ratio:16/9;object-fit:contain;background:transparent}
+.layout-audi-drawings .editorial-gallery{align-items:center}
+.layout-audi-drawings .editorial-photo img{width:100%;height:auto;object-fit:contain}
+@media(max-width:600px){
+  .layout-research-triptych .art-gallery{grid-template-columns:1fr}
+  .layout-research-triptych .study-lead{aspect-ratio:4/3}
+  .layout-surface-study .art-gallery{grid-template-columns:1fr}
+  .layout-surface-study .editorial-photo:nth-child(2){padding-block-start:0}
+  .layout-single-gallery .editorial-video,.layout-heel-renders .editorial-video{grid-column:1/-1}
+}

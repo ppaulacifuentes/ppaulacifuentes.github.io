@@ -14,9 +14,9 @@ const copy = {
   ],
   maquetes: [
     ['Five studies in form and making, from early structures to wood, resin and 3D printing.','Cinco estudios de volumen y fabricación, desde las primeras estructuras hasta las pruebas con madera, resina e impresión 3D.'],
-    ['Early maquettes · 2023|Wood · 2024|Resin · 2024|Stool · 2023|Painted result · 2026|Digital renders|Unpainted prototype|Manufacture and finishing|Digital modelling|Technical drawings','Primeras maquetas · 2023|Madera · 2024|Resina · 2024|Taburete · 2023|Resultado pintado · 2026|Renders digitales|Prototipo sin pintar|Fabricación y acabados|Modelado digital|Planos'],
-    ['|A wooden mirror developed through drawing, cutting, sanding and finishing.|Two pieces and four casts made using silicone moulds. Repetition allows the pieces to be combined in different ways.|The finished seat and frame introduce the studies of the form, mould and structure.|Marieta hook, developed with Marc Moncunill and Blanca Gordillo.|Views of the volume and the points of assembly.|The printed prototype shows how the parts fit before painting.|Print preparation and inspection of the printed part.|Editable model of the body of the hook.|Views, overall dimensions and details of the hook.',
-     '|Un espejo de madera desarrollado mediante dibujo, corte, lijado y acabado.|Dos piezas y cuatro copias con moldes de silicona. La repetición permite combinar las piezas de distintas formas.|El asiento y la estructura acabados preceden a las pruebas de forma, molde y fabricación.|Colgador Marieta, desarrollado con Marc Moncunill y Blanca Gordillo.|Vistas del volumen y los puntos de unión.|El prototipo impreso muestra el encaje de las piezas antes de pintar.|Preparación de la impresión y comprobación de la pieza impresa.|Modelo editable del cuerpo del colgador.|Vistas, cotas generales y detalles del colgador.']
+    ['Early maquettes · 2023|Wood · 2024|Resin · 2024|Stool · 2023|Painted result · 2026|Digital renders|Unpainted prototype|Manufacture and finishing|Technical drawings','Primeras maquetas · 2023|Madera · 2024|Resina · 2024|Taburete · 2023|Resultado pintado · 2026|Renders digitales|Prototipo sin pintar|Fabricación y acabados|Planos'],
+    ['|A wooden mirror developed through drawing, cutting, sanding and finishing.|Two pieces and four casts made using silicone moulds. Repetition allows the pieces to be combined in different ways.|The finished seat and frame introduce the studies of the form, mould and structure.|Marieta hook, developed with Marc Moncunill and Blanca Gordillo.|Views of the volume and the points of assembly.|The printed prototype shows how the parts fit before painting.|Print preparation and inspection of the printed part.|Views, overall dimensions and details of the hook.',
+     '|Un espejo de madera desarrollado mediante dibujo, corte, lijado y acabado.|Dos piezas y cuatro copias con moldes de silicona. La repetición permite combinar las piezas de distintas formas.|El asiento y la estructura acabados preceden a las pruebas de forma, molde y fabricación.|Colgador Marieta, desarrollado con Marc Moncunill y Blanca Gordillo.|Vistas del volumen y los puntos de unión.|El prototipo impreso muestra el encaje de las piezas antes de pintar.|Preparación de la impresión y comprobación de la pieza impresa.|Vistas, cotas generales y detalles del colgador.']
   ],
   brut: [
     null,
@@ -41,6 +41,15 @@ const copy = {
 };
 
 export function localizeEditorial(page, id, lang) {
+  const localized=translateEditorial(page,id,lang);
+  return {
+    ...localized,
+    intro:page.introTranslations?.[lang]??localized.intro,
+    sections:localized.sections.map(section=>({...section,...section.localized?.[lang]}))
+  };
+}
+
+function translateEditorial(page, id, lang) {
   const entry=copy[id];
   if(!entry || !['en','es'].includes(lang)) return page;
   if(id==='audi'&&page.sections.length!==6)return page;

@@ -773,7 +773,7 @@
           "kind": "audi-prototype",
           "images": [
             {
-              "src": "interiors/audi-maqueta-final-refinada-09.webp",
+              "src": "interiors/audi-maqueta-llum-original-09.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
@@ -797,49 +797,49 @@
               "caption": "Vista de l’encaix de la pistola impresa"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-06.webp",
+              "src": "interiors/audi-maqueta-llum-original-06.webp",
               "width": 768,
               "height": 1024,
               "caption": "Detall de la construcció en cartró"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-03.webp",
+              "src": "interiors/audi-maqueta-llum-original-03.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-02.webp",
+              "src": "interiors/audi-maqueta-llum-original-02.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-01.webp",
+              "src": "interiors/audi-maqueta-llum-original-01.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-04.webp",
+              "src": "interiors/audi-maqueta-llum-original-04.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-07.webp",
+              "src": "interiors/audi-maqueta-llum-original-07.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-08.webp",
+              "src": "interiors/audi-maqueta-llum-original-08.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-final-refinada-05.webp",
+              "src": "interiors/audi-maqueta-llum-original-05.webp",
               "width": 768,
               "height": 1024,
               "caption": "Prova d’encaix de la pistola"
@@ -869,10 +869,33 @@
               "src": "interiors/audi-general-net.webp",
               "width": 2200,
               "height": 1525,
-              "caption": "Alçat, perfil, planta i perspectiva del carregador"
+              "caption": "Alçat, perfil, planta i perspectiva del carregador",
+              "labels": {
+                "en": "Charger: elevation, side, plan and perspective",
+                "es": "Alzado, perfil, planta y perspectiva del cargador"
+              }
+            },
+            {
+              "src": "interiors/audi-planol-general-pistola.webp",
+              "width": 2100,
+              "height": 1178,
+              "caption": "Vistes generals de la pistola de càrrega",
+              "labels": {
+                "en": "General views of the charging connector",
+                "es": "Vistas generales de la pistola de carga"
+              }
             }
           ],
-          "text": ""
+          "text": "",
+          "layout": "audi-drawings",
+          "localized": {
+            "en": {
+              "title": "General drawings"
+            },
+            "es": {
+              "title": "Planos generales"
+            }
+          }
         }
       ],
       "credit": null,
@@ -1870,7 +1893,7 @@
       "title": "Biomaterials",
       "year": "2025–2026",
       "category": "Investigació material",
-      "intro": "Una investigació que parteix de la matèria: preparar, assecar, tocar, comparar i tornar a provar. El recorregut separa el meu treball personal, la recerca compartida i l’arxiu col·lectiu de la classe.",
+      "intro": "Pell prestada va néixer d’un exercici de classe: desenvolupar una proposta de caràcter surrealista a partir de l’experimentació amb biomaterials. Les proves de flexibilitat i transparència donen forma a unes peces que exploren la relació entre el cos i les estructures que l’envolten.",
       "sections": [
         {
           "title": "Mostres inicials",
@@ -1895,7 +1918,65 @@
               "caption": ""
             }
           ],
-          "kind": "gallery"
+          "kind": "gallery",
+          "localized": {
+            "en": {
+              "title": "Initial samples",
+              "text": "These pieces explore the relationship between the body, identity and structure. The biomaterial adapts to the body while the metal holds it in place. That tension reflects on imposed identities and the structures that sustain them."
+            },
+            "es": {
+              "title": "Muestras iniciales",
+              "text": "Estas piezas exploran la relación entre el cuerpo, la identidad y la estructura. El biomaterial se adapta al cuerpo y el metal lo mantiene en posición. Esa tensión habla de las identidades impuestas y de las estructuras que las sostienen."
+            }
+          },
+          "leadSlides": [
+            {
+              "src": "interiors/pell-prestada-photo-5-1.webp",
+              "width": 1601,
+              "height": 1739,
+              "caption": ""
+            },
+            {
+              "src": "interiors/biomaterials-final-5-0.webp",
+              "width": 1512,
+              "height": 1134
+            },
+            {
+              "src": "interiors/biomaterials-final-5-1.webp",
+              "width": 2016,
+              "height": 1512
+            },
+            {
+              "src": "interiors/biomaterials-final-6-0.webp",
+              "width": 2100,
+              "height": 1575
+            },
+            {
+              "src": "interiors/biomaterials-final-6-1.webp",
+              "width": 2100,
+              "height": 1078
+            },
+            {
+              "src": "interiors/biomaterials-final-7-2.webp",
+              "width": 2100,
+              "height": 1575
+            },
+            {
+              "src": "interiors/biomaterials-final-8-0.webp",
+              "width": 2100,
+              "height": 1367
+            },
+            {
+              "src": "interiors/biomaterials-final-20-0.webp",
+              "width": 1909,
+              "height": 1431
+            },
+            {
+              "src": "interiors/biomaterials-final-21-7.webp",
+              "width": 1613,
+              "height": 1210
+            }
+          ]
         },
         {
           "title": "Proves de materials",
@@ -2046,242 +2127,283 @@
               "width": 739,
               "height": 915,
               "caption": ""
-            },
-            {
-              "src": "interiors/1ca26d12c0fe9c43ab.webp",
-              "width": 1220,
-              "height": 915,
-              "caption": ""
-            },
-            {
-              "src": "interiors/8827037a6a83899b82.webp",
-              "width": 1170,
-              "height": 1503,
-              "caption": ""
-            },
-            {
-              "src": "interiors/45e6888fcc6cc4f05b.webp",
-              "width": 1170,
-              "height": 1535,
-              "caption": ""
-            },
-            {
-              "src": "interiors/4534b7d4c32fc316f3.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
-            },
-            {
-              "src": "interiors/29c675357116275dcc.webp",
-              "width": 1200,
-              "height": 1600,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-2c2e67f96479e3b773.webp",
-              "width": 1210,
-              "height": 908,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-74ba04c5a2b88acb08.webp",
-              "width": 2016,
-              "height": 1512,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-219b403a0c4dcbb879.webp",
-              "width": 1480,
-              "height": 1142,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-741b0c797fef005486.webp",
-              "width": 2200,
-              "height": 1650,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-d91db5ba6c89cc277f.webp",
-              "width": 1229,
-              "height": 1639,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-b352bc89c866f35feb.webp",
-              "width": 1613,
-              "height": 1210,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-9025bd961f15805a38.webp",
-              "width": 1366,
-              "height": 922,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-bf41602d74aee0bbfa.webp",
-              "width": 1613,
-              "height": 1210,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-43b65f00849724b792.webp",
-              "width": 1229,
-              "height": 1639,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-7a80e953601f34269c.webp",
-              "width": 922,
-              "height": 1229,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-7ae70f7ad7c9fc1f2e.webp",
-              "width": 922,
-              "height": 1229,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-0115cd7776cfd8519c.webp",
-              "width": 1053,
-              "height": 1388,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-26a8a3012e73e603bf.webp",
-              "width": 1170,
-              "height": 1448,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-58e52dbc9ec2c1de59.webp",
-              "width": 1053,
-              "height": 1353,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-90fd6b2d7b86dfcdd7.webp",
-              "width": 1170,
-              "height": 1535,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-6098d639e849326cb7.webp",
-              "width": 589,
-              "height": 787,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-71cfac87917c392fc5.webp",
-              "width": 580,
-              "height": 601,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-cf614d1cf3ed2d4d55.webp",
-              "width": 587,
-              "height": 792,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-d4825747c56e210a10.webp",
-              "width": 1536,
-              "height": 2048,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-6c333e5ed8a649aa7f.webp",
-              "width": 960,
-              "height": 1280,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-aeb25e90749fa81834.webp",
-              "width": 960,
-              "height": 1280,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-43b479728608eecba5.webp",
-              "width": 1536,
-              "height": 2048,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-8da699ee2b9f7aba70.webp",
-              "width": 1024,
-              "height": 768,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-298c13b8d28572689e.webp",
-              "width": 1434,
-              "height": 1076,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-38741c42d01cdffc29.webp",
-              "width": 1434,
-              "height": 1076,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-d4c6f914bef9d7fc0f.webp",
-              "width": 1024,
-              "height": 768,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-57ac412042e3c9b593.webp",
-              "width": 1200,
-              "height": 1600,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-a68245a9077db0b3c7.webp",
-              "width": 1383,
-              "height": 1844,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-f6e622800075881cd8.webp",
-              "width": 1434,
-              "height": 1076,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-8b5622a576dd0e420b.webp",
-              "width": 1383,
-              "height": 1844,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-68a5beac49d060d480.webp",
-              "width": 1024,
-              "height": 768,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-3e42e76a9ff00c310d.webp",
-              "width": 820,
-              "height": 615,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-70a173a2c3f3bd7c36.webp",
-              "width": 820,
-              "height": 615,
-              "caption": ""
             }
           ],
-          "kind": "shared-research",
+          "kind": "study-gallery",
           "docs": [
             {
               "src": "interiors/42711bef0a87b4.pdf",
-              "label": "Dossier de la recerca compartida"
+              "label": "Dossier de la recerca compartida",
+              "labels": {
+                "en": "Shared research dossier",
+                "es": "Dosier de la investigación compartida"
+              }
             }
+          ],
+          "layout": "research-triptych",
+          "localized": {
+            "en": {
+              "title": "Shared research",
+              "text": "With Vinyet Montaña and Mireia Martínez. We compared bioplastics made with gelatin, cellulose, alginate and paper pulp using different additives and bases. Tests that failed helped us understand how thickness, ventilation and preparation affect the final samples."
+            },
+            "es": {
+              "title": "Investigación compartida",
+              "text": "Con Vinyet Montaña y Mireia Martínez. Comparamos bioplásticos de gelatina, celulosa, alginato y pasta de papel con distintos aditivos y soportes. Las pruebas fallidas mostraron cómo influyen el grosor, la ventilación y la preparación en las muestras finales."
+            }
+          },
+          "slideGroups": [
+            [
+              {
+                "src": "interiors/f9a011c5ea4333a61c.webp",
+                "width": 686,
+                "height": 915,
+                "caption": ""
+              },
+              {
+                "src": "interiors/1ca26d12c0fe9c43ab.webp",
+                "width": 1220,
+                "height": 915,
+                "caption": ""
+              },
+              {
+                "src": "interiors/4534b7d4c32fc316f3.webp",
+                "width": 1500,
+                "height": 2000,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-74ba04c5a2b88acb08.webp",
+                "width": 2016,
+                "height": 1512,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-d91db5ba6c89cc277f.webp",
+                "width": 1229,
+                "height": 1639,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-bf41602d74aee0bbfa.webp",
+                "width": 1613,
+                "height": 1210,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-7ae70f7ad7c9fc1f2e.webp",
+                "width": 922,
+                "height": 1229,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-58e52dbc9ec2c1de59.webp",
+                "width": 1053,
+                "height": 1353,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-71cfac87917c392fc5.webp",
+                "width": 580,
+                "height": 601,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-6c333e5ed8a649aa7f.webp",
+                "width": 960,
+                "height": 1280,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-8da699ee2b9f7aba70.webp",
+                "width": 1024,
+                "height": 768,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-d4c6f914bef9d7fc0f.webp",
+                "width": 1024,
+                "height": 768,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-f6e622800075881cd8.webp",
+                "width": 1434,
+                "height": 1076,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-3e42e76a9ff00c310d.webp",
+                "width": 820,
+                "height": 615,
+                "caption": ""
+              }
+            ],
+            [
+              {
+                "src": "interiors/6631bde5435a5d6104.webp",
+                "width": 686,
+                "height": 915,
+                "caption": ""
+              },
+              {
+                "src": "interiors/8827037a6a83899b82.webp",
+                "width": 1170,
+                "height": 1503,
+                "caption": ""
+              },
+              {
+                "src": "interiors/29c675357116275dcc.webp",
+                "width": 1200,
+                "height": 1600,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-219b403a0c4dcbb879.webp",
+                "width": 1480,
+                "height": 1142,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-b352bc89c866f35feb.webp",
+                "width": 1613,
+                "height": 1210,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-43b65f00849724b792.webp",
+                "width": 1229,
+                "height": 1639,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-0115cd7776cfd8519c.webp",
+                "width": 1053,
+                "height": 1388,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-90fd6b2d7b86dfcdd7.webp",
+                "width": 1170,
+                "height": 1535,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-cf614d1cf3ed2d4d55.webp",
+                "width": 587,
+                "height": 792,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-aeb25e90749fa81834.webp",
+                "width": 960,
+                "height": 1280,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-298c13b8d28572689e.webp",
+                "width": 1434,
+                "height": 1076,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-57ac412042e3c9b593.webp",
+                "width": 1200,
+                "height": 1600,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-8b5622a576dd0e420b.webp",
+                "width": 1383,
+                "height": 1844,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-70a173a2c3f3bd7c36.webp",
+                "width": 820,
+                "height": 615,
+                "caption": ""
+              }
+            ],
+            [
+              {
+                "src": "interiors/dd1320f6e689af7286.webp",
+                "width": 739,
+                "height": 915,
+                "caption": ""
+              },
+              {
+                "src": "interiors/45e6888fcc6cc4f05b.webp",
+                "width": 1170,
+                "height": 1535,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-2c2e67f96479e3b773.webp",
+                "width": 1210,
+                "height": 908,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-741b0c797fef005486.webp",
+                "width": 2200,
+                "height": 1650,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-9025bd961f15805a38.webp",
+                "width": 1366,
+                "height": 922,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-7a80e953601f34269c.webp",
+                "width": 922,
+                "height": 1229,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-26a8a3012e73e603bf.webp",
+                "width": 1170,
+                "height": 1448,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-6098d639e849326cb7.webp",
+                "width": 589,
+                "height": 787,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-d4825747c56e210a10.webp",
+                "width": 1536,
+                "height": 2048,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-43b479728608eecba5.webp",
+                "width": 1536,
+                "height": 2048,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-38741c42d01cdffc29.webp",
+                "width": 1434,
+                "height": 1076,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-a68245a9077db0b3c7.webp",
+                "width": 1383,
+                "height": 1844,
+                "caption": ""
+              },
+              {
+                "src": "interiors/dec-68a5beac49d060d480.webp",
+                "width": 1024,
+                "height": 768,
+                "caption": ""
+              }
+            ]
           ]
         },
         {
@@ -2736,6 +2858,10 @@
         "width": 1220,
         "height": 915,
         "caption": ""
+      },
+      "introTranslations": {
+        "en": "Pell prestada began as a class exercise to develop a surrealist proposal through experimentation with biomaterials. Tests of flexibility and transparency informed wearable pieces that explore the relationship between the body and the structures around it.",
+        "es": "Pell prestada nació de un ejercicio de clase en el que debíamos desarrollar una propuesta de carácter surrealista a partir de la experimentación con biomateriales. Las pruebas de flexibilidad y transparencia dieron forma a unas piezas que exploran la relación entre el cuerpo y las estructuras que lo rodean."
       }
     },
     "textil": {
@@ -2961,22 +3087,30 @@
         },
         {
           "title": "Detalls del material",
-          "text": "Una altra lectura de la superfície: contrast, relleu i llum sense la informació del color.",
+          "text": "Una altra lectura de la superfície: contrast, relleu i llum sense informació del color.",
           "images": [
             {
-              "src": "interiors/4fed7fec8b5bdf09e5.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
+              "src": "interiors/tul-superficie-1.webp",
+              "width": 1575,
+              "height": 2100
             },
             {
-              "src": "interiors/f1a33bfb68890146e9.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
+              "src": "interiors/tul-superficie-2.webp",
+              "width": 1575,
+              "height": 2100
             }
           ],
-          "kind": "compact"
+          "kind": "gallery",
+          "hideTitle": true,
+          "layout": "surface-study",
+          "localized": {
+            "en": {
+              "text": "Another reading of the surface: contrast, relief and light without colour information."
+            },
+            "es": {
+              "text": "Otra lectura de la superficie: contraste, relieve y luz sin información del color."
+            }
+          }
         },
         {
           "title": "Impressió sobre tul",
@@ -3005,52 +3139,34 @@
               "width": 2000,
               "height": 2000,
               "caption": ""
-            },
-            {
-              "src": "interiors/89c59a9fc1e6771d97.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
-            },
-            {
-              "src": "interiors/79cdc88131c0a6fbd8.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
-            },
-            {
-              "src": "interiors/342950cb57a31c9434.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
-            },
-            {
-              "src": "interiors/3918779c1f5bc18ff4.webp",
-              "width": 2000,
-              "height": 1500,
-              "caption": ""
             }
           ],
           "kind": "compact"
         },
         {
           "title": "Aspectes tècnics",
-          "text": "La versió digital V6 fa 70 × 30 × 150 mm i té un gruix de 0,8 mm. El patró s’imprimeix sobre tul, amb franges lliures de 2 mm que fan de frontissa. Una banda longitudinal uneix les parets, les aletes encaixen als laterals estrets i les llengüetes fixen les tapes. El muntatge de la V6 queda pendent de prova física.",
+          "text": "",
           "images": [
             {
-              "src": "interiors/final-2bcc4a71af0314.webp",
-              "width": 1380,
-              "height": 1300,
-              "caption": ""
+              "src": "interiors/tul-caixa-a-desplegable.webp",
+              "width": 1885,
+              "height": 2100
+            },
+            {
+              "src": "interiors/tul-caixa-a-orca.webp",
+              "width": 512,
+              "height": 512
             }
           ],
           "kind": "technical",
-          "docs": [
-            {
-              "src": "interiors/caixa-blanca-v6.stl",
-              "label": "Model STL · V6"
+          "localized": {
+            "en": {
+              "text": ""
+            },
+            "es": {
+              "text": ""
             }
-          ]
+          }
         }
       ],
       "credit": null,
@@ -3072,28 +3188,34 @@
           "text": "",
           "images": [
             {
-              "src": "interiors/dec-976d13ae2b360b4924.webp",
+              "src": "interiors/maquetes-primera-18-0.webp",
               "width": 1210,
-              "height": 1613,
-              "caption": ""
+              "height": 1613
             },
             {
-              "src": "interiors/dec-45f689813961857219.webp",
-              "width": 908,
-              "height": 908,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-d48ab4d5ade39e2a05.webp",
+              "src": "interiors/maquetes-primera-20-0.webp",
               "width": 746,
-              "height": 753,
-              "caption": ""
+              "height": 753
             },
             {
-              "src": "interiors/dec-fff52038b4b7ea46aa.webp",
+              "src": "interiors/maquetes-primera-19-1.webp",
               "width": 908,
-              "height": 908,
-              "caption": ""
+              "height": 908
+            },
+            {
+              "src": "interiors/maquetes-primera-18-1.webp",
+              "width": 908,
+              "height": 908
+            },
+            {
+              "src": "interiors/maquetes-primera-19-2.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-primera-20-1.webp",
+              "width": 739,
+              "height": 764
             }
           ],
           "kind": "study-gallery"
@@ -3169,22 +3291,29 @@
           "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
           "images": [
             {
-              "src": "interiors/dec-37a5422d17dd640a3f.webp",
+              "src": "interiors/maquetes-fusta-11-0.webp",
               "width": 908,
-              "height": 1210,
-              "caption": ""
+              "height": 1210
             },
             {
-              "src": "interiors/dec-69dea1661d7a2b4674.webp",
+              "src": "interiors/maquetes-fusta-12-0.webp",
               "width": 908,
-              "height": 1210,
-              "caption": ""
+              "height": 1210
             },
             {
-              "src": "interiors/dec-68283c2947ceafbfb5.webp",
+              "src": "interiors/maquetes-fusta-10-1.webp",
               "width": 908,
-              "height": 1210,
-              "caption": ""
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-fusta-12-1.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-fusta-11-1.webp",
+              "width": 908,
+              "height": 1210
             }
           ],
           "kind": "study-gallery",
@@ -3248,46 +3377,64 @@
           "text": "Dues peces i quatre còpies a partir de models i motlles de silicona. La repetició permet explorar l’equilibri, la geometria i les combinacions de color.",
           "images": [
             {
-              "src": "interiors/dfe1b6e2a4e73ebb6a.webp",
+              "src": "interiors/maquetes-resina-img_1269.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1258.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1264.webp",
               "width": 686,
-              "height": 915,
-              "caption": "Les quatre peces pròpies"
+              "height": 915
             },
             {
-              "src": "interiors/9ec052db3683c8b449.webp",
-              "width": 1220,
-              "height": 915,
-              "caption": ""
-            },
-            {
-              "src": "interiors/7cfe35bd59316e91e1.webp",
-              "width": 1220,
-              "height": 915,
-              "caption": ""
-            },
-            {
-              "src": "interiors/final-fb25fa1d3d89f0.webp",
+              "src": "interiors/maquetes-resina-img_1267.webp",
               "width": 686,
-              "height": 915,
-              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+              "height": 915
             },
             {
-              "src": "interiors/final-48a50b4bb9bb10.webp",
+              "src": "interiors/maquetes-resina-img_1260.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1261.webp",
               "width": 1220,
-              "height": 915,
-              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+              "height": 915
             },
             {
-              "src": "interiors/final-7a288bede37bce.webp",
-              "width": 839,
-              "height": 915,
-              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
-            },
-            {
-              "src": "interiors/final-f991265bcd5467.webp",
+              "src": "interiors/maquetes-resina-img_1290.webp",
               "width": 1220,
-              "height": 915,
-              "caption": "Composició conjunta. Peces de Paula Cifuentes, Marcel Ferran, Blanca Gordillo, Marc Moncunill, Vinyet Montaña i Juan Gervas."
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1293.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1291.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1294.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1296.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-img_1255.webp",
+              "width": 686,
+              "height": 915
             }
           ],
           "kind": "study-gallery",
@@ -3296,34 +3443,161 @@
               "src": "interiors/054b92835c3252.pdf",
               "label": "Motlles i procés · PDF"
             }
-          ]
+          ],
+          "railAfter": 6
         },
         {
           "title": "Procés",
           "images": [
             {
-              "src": "interiors/a92a3dc0ab02594571.webp",
+              "src": "interiors/maquetes-resina-proces-img_1278.webp",
               "width": 686,
-              "height": 915,
-              "caption": ""
+              "height": 915
             },
             {
-              "src": "interiors/9e0f5dc8275d698b47.webp",
+              "src": "interiors/maquetes-resina-proces-img_0398.webp",
               "width": 686,
-              "height": 915,
-              "caption": ""
+              "height": 915
             },
             {
-              "src": "interiors/a2e9f9167b67daa470.webp",
+              "src": "interiors/maquetes-resina-proces-img_0513.webp",
               "width": 686,
-              "height": 915,
-              "caption": ""
+              "height": 915
             },
             {
-              "src": "interiors/476ee93265329fb4c1.webp",
+              "src": "interiors/maquetes-resina-proces-img_0514.webp",
               "width": 686,
-              "height": 915,
-              "caption": ""
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_0515.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_0518.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_0519.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_0396.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_0577.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_0585.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-proces-img_1297.webp",
+              "width": 686,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-0.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-1.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-2.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-3.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-4.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-5.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-12-6.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-13-0.webp",
+              "width": 1210,
+              "height": 908
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-13-1.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-13-2.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-13-3.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-13-4.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-13-7.webp",
+              "width": 605,
+              "height": 807
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-14-0.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-14-1.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-14-2.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-14-3.webp",
+              "width": 908,
+              "height": 1210
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-14-4.webp",
+              "width": 1210,
+              "height": 908
+            },
+            {
+              "src": "interiors/maquetes-resina-dossier-14-5.webp",
+              "width": 432,
+              "height": 768
             }
           ],
           "kind": "photo-carousel"
@@ -3333,22 +3607,39 @@
           "text": "Maqueta a escala 1:5 del tamboret baix Fjord, dissenyat per Patricia Urquiola per a Moroso. El seient es treballa per sostracció sobre un bloc de poliuretà; les potes es conformen amb vareta i calor. L’exercici se centra a observar i reproduir proporcions, costures i acabats.",
           "images": [
             {
-              "src": "interiors/dec-f5d8edc6ebcecbcb09.webp",
-              "width": 1080,
-              "height": 1440,
-              "caption": ""
+              "src": "interiors/maquetes-tamboret-0344.webp",
+              "width": 1575,
+              "height": 2100
             },
             {
-              "src": "interiors/dec-0ee5e9524f8fa6ca51.webp",
-              "width": 960,
-              "height": 1280,
-              "caption": ""
+              "src": "interiors/maquetes-tamboret-0348.webp",
+              "width": 1575,
+              "height": 2100
             },
             {
-              "src": "interiors/dec-5c801a8093c037c4bd.webp",
-              "width": 960,
-              "height": 1280,
-              "caption": ""
+              "src": "interiors/maquetes-tamboret-0353.webp",
+              "width": 1575,
+              "height": 2100
+            },
+            {
+              "src": "interiors/maquetes-tamboret-0354.webp",
+              "width": 1575,
+              "height": 2100
+            },
+            {
+              "src": "interiors/maquetes-tamboret-0347.webp",
+              "width": 1575,
+              "height": 2100
+            },
+            {
+              "src": "interiors/maquetes-tamboret-0355.webp",
+              "width": 1575,
+              "height": 2100
+            },
+            {
+              "src": "interiors/maquetes-tamboret-0346.webp",
+              "width": 1575,
+              "height": 2100
             }
           ],
           "kind": "study-gallery",
@@ -3526,18 +3817,6 @@
           "kind": "photo-carousel"
         },
         {
-          "title": "Modelatge digital",
-          "text": "Model editable del cos del penjador.",
-          "images": [],
-          "kind": "compact",
-          "docs": [
-            {
-              "src": "interiors/marieta-model.ipt",
-              "label": "Model Inventor"
-            }
-          ]
-        },
-        {
           "title": "Plànols",
           "text": "Vistes, cotes generals i detalls del penjador.",
           "images": [
@@ -3610,8 +3889,7 @@
             9,
             10,
             11,
-            12,
-            13
+            12
           ]
         }
       ]
@@ -3624,7 +3902,7 @@
       "sections": [
         {
           "title": "Aixetes · 2025",
-          "text": "L’esbós és un punt de partida ràpid, no el centre del projecte. L’experimentació formal amb Rhino desenvolupa el volum de l’aixeta de banyera, la relació entre les parts i el seu caràcter visual. Els renders comparen materials, acabats i enquadraments. El concepte incorpora la possibilitat de controlar l’aixeta des del mòbil, sense presentar-la com un sistema funcional ja implementat.",
+          "text": "",
           "images": [
             {
               "src": "interiors/7d19af73f2a9b20ea1.webp",
@@ -3691,14 +3969,42 @@
               "width": 1280,
               "height": 989,
               "caption": ""
-            }
-          ],
-          "kind": "study-gallery"
-        },
-        {
-          "title": "Renders i animacions",
-          "text": "Els renders mostren la pantalla de l’aixeta de banyera, el tub de la dutxa i el detall de sortida de l’aigua. Dues animacions mostren les variants de pica i dutxa.",
-          "images": [
+            },
+            {
+              "src": "interiors/aixetes-dutxa-lateral.webp",
+              "width": 1571,
+              "height": 831
+            },
+            {
+              "src": "interiors/aixetes-dutxa-tres-quarts.webp",
+              "width": 1920,
+              "height": 829
+            },
+            {
+              "src": "interiors/aixetes-pica-tres-quarts.webp",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "src": "interiors/aixetes-banyera-perspectiva.webp",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "src": "interiors/aixetes-banyera-pantalla.webp",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "src": "interiors/aixetes-pica-frontal.webp",
+              "width": 960,
+              "height": 540
+            },
+            {
+              "src": "interiors/aixetes-pica-sortida.webp",
+              "width": 960,
+              "height": 540
+            },
             {
               "src": "interiors/final-1a61ceebf4234a.webp",
               "width": 1280,
@@ -3725,64 +4031,163 @@
             }
           ],
           "kind": "study-gallery",
-          "video": {
-            "src": "interiors/digital-pica.mp4",
-            "label": "Aixeta de pica"
+          "layout": "single-gallery",
+          "hideTitle": true,
+          "localized": {
+            "en": {
+              "title": "Taps",
+              "text": ""
+            },
+            "es": {
+              "title": "Grifos",
+              "text": ""
+            }
           },
-          "secondVideo": {
-            "src": "interiors/digital-duxa.mp4",
-            "label": "Aixeta de dutxa"
-          }
+          "clips": [
+            {
+              "src": "interiors/digital-pica.mp4",
+              "label": "Aixeta de pica",
+              "labels": {
+                "en": "Basin tap animation",
+                "es": "Animación del grifo de lavabo"
+              }
+            },
+            {
+              "src": "interiors/digital-duxa.mp4",
+              "label": "Aixeta de dutxa",
+              "labels": {
+                "en": "Shower animation",
+                "es": "Animación de ducha"
+              }
+            },
+            {
+              "src": "interiors/aixetes-banyera-moviment.mp4",
+              "label": "Aixeta de banyera en moviment",
+              "labels": {
+                "en": "Bath tap animation",
+                "es": "Animación del grifo de bañera"
+              }
+            }
+          ]
         }
       ],
-      "credit": null
+      "credit": null,
+      "introTranslations": {
+        "en": "Starting from a quick sketch, I used Rhino to explore different ways of building a tap. The bath tap is a concept for a smart tap that could be controlled from a phone. The study focuses on modelling, proportion, material and rendering.",
+        "es": "A partir de un boceto rápido, exploré con Rhino distintas formas de construir un grifo. La propuesta de bañera plantea un grifo inteligente que se podría controlar desde el móvil. El trabajo se centra en el modelado, las proporciones, los materiales y el renderizado."
+      }
     },
     "talons": {
       "title": "Talons / Heels",
       "year": "2026",
       "category": "Prototipatge digital",
-      "intro": "Exploració de geometries, volums i estructures aplicades al calçat. Els models digitals estudien dues tipologies de taló amb vista a fabricar-les mitjançant impressió 3D.",
+      "intro": "Models de taló en desenvolupament per a impressió 3D. Els renders i les animacions mostren les formes digitals, i les vistes de la placa documenten la preparació de la fabricació.",
       "sections": [
         {
           "title": "Renders d’estudi",
-          "text": "Vistes d’estudi del perfil, la part davantera i el volum posterior.",
+          "text": "",
           "images": [
             {
-              "src": "interiors/final-b6d8be829f7a5c.webp",
-              "width": 1900,
-              "height": 1043,
-              "caption": ""
+              "src": "interiors/talons-oliva.webp",
+              "width": 850,
+              "height": 550
             },
             {
-              "src": "interiors/final-fd4887c6988c85.webp",
-              "width": 1900,
-              "height": 1043,
-              "caption": ""
+              "src": "interiors/talons-granat.webp",
+              "width": 700,
+              "height": 480
             },
             {
-              "src": "interiors/final-94fa7439e4a078.webp",
-              "width": 1900,
-              "height": 1043,
-              "caption": ""
+              "src": "interiors/talons-grafit.webp",
+              "width": 700,
+              "height": 480
+            },
+            {
+              "src": "interiors/talons-oliva-perfil.webp",
+              "width": 850,
+              "height": 550
+            },
+            {
+              "src": "interiors/talons-punta-frontal.webp",
+              "width": 2100,
+              "height": 1153
+            },
+            {
+              "src": "interiors/talons-punta-perfil.webp",
+              "width": 2100,
+              "height": 1153
+            },
+            {
+              "src": "interiors/talons-plataforma.webp",
+              "width": 2100,
+              "height": 1197
             }
           ],
-          "kind": "compact"
-        },
-        {
-          "title": "Punta i plataforma",
-          "text": "Dues variants de modelatge per estudiar el perfil i el volum del taló.",
-          "images": [
+          "kind": "study-gallery",
+          "layout": "heel-renders",
+          "hideTitle": true,
+          "localized": {
+            "en": {
+              "title": "Studio renders",
+              "text": ""
+            },
+            "es": {
+              "title": "Renders de estudio",
+              "text": ""
+            }
+          },
+          "clips": [
             {
-              "src": "interiors/final-talons-punta.webp",
-              "width": 512,
-              "height": 512,
-              "caption": ""
+              "src": "interiors/talons-punta-360.mp4",
+              "label": "Punta · gir de 360°",
+              "labels": {
+                "en": "Point · 360° turn",
+                "es": "Punta · giro de 360°"
+              }
             },
             {
-              "src": "interiors/final-talons-plataforma.webp",
+              "src": "interiors/talons-granat-360.mp4",
+              "label": "Granat · gir de 360°",
+              "labels": {
+                "en": "Granat · 360° turn",
+                "es": "Granat · giro de 360°"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Preparació de la impressió 3D",
+          "text": "",
+          "images": [
+            {
+              "src": "interiors/talons-placa-punta.webp",
               "width": 512,
               "height": 512,
-              "caption": ""
+              "caption": "Punta",
+              "labels": {
+                "en": "Point",
+                "es": "Punta"
+              }
+            },
+            {
+              "src": "interiors/talons-placa-quadrat.webp",
+              "width": 512,
+              "height": 512,
+              "caption": "Quadrat",
+              "labels": {
+                "en": "Square heel",
+                "es": "Tacón cuadrado"
+              }
+            },
+            {
+              "src": "interiors/talons-placa-plataforma.webp",
+              "width": 512,
+              "height": 512,
+              "caption": "Plataforma",
+              "labels": {
+                "en": "Platform",
+                "es": "Plataforma"
+              }
             }
           ],
           "kind": "compact",
@@ -3795,9 +4200,23 @@
               "src": "interiors/talons-plataforma.stl",
               "label": "Model STL · Plataforma"
             }
-          ]
+          ],
+          "localized": {
+            "en": {
+              "title": "Preparing for 3D printing",
+              "text": ""
+            },
+            "es": {
+              "title": "Preparación de la impresión 3D",
+              "text": ""
+            }
+          }
         }
-      ]
+      ],
+      "introTranslations": {
+        "en": "Heel models in development for 3D printing. The renders and animations show their digital forms, and the build-plate views document how they are being prepared for fabrication.",
+        "es": "Modelos de tacón en desarrollo para impresión 3D. Los renders y las animaciones muestran las formas digitales, y las vistas de la bandeja documentan la preparación de la fabricación."
+      }
     }
   }
 }

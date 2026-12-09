@@ -50,7 +50,7 @@ function home(){
   document.querySelector('.hero-name').addEventListener('click',e=>{
     if(reduced.matches||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     e.preventDefault();e.currentTarget.classList.add('leaving');
-    const timer=setTimeout(()=>{location.assign('/about/');},180);disposers.push(()=>clearTimeout(timer));
+    const timer=setTimeout(()=>{navigate(new URL('/about/',location.origin));},180);disposers.push(()=>clearTimeout(timer));
   });
   carousel(document.querySelector('[data-home-carousel]'),media.home||settings.homePhotos,settings.homeInterval,'Portada',{ready:true,link:item=>{const a=main.querySelector('.hero-image');a.href=`/projects/${item.project}/`;a.setAttribute('aria-label',projects.find(p=>p.id===item.project)?.name||'Projecte');}});
   document.querySelector('[data-motion]').onclick=toggleMotion;
@@ -127,8 +127,7 @@ function route({preserveScroll=false}={}){
          &&(!technique||interiors.studies[id].techniques?.some(item=>item.id===technique));
     if(known&&!extra){
       const target=section?'/'+legacy.join('/')+'/':'/';
-      location.replace(target+location.search);
-      return;
+      history.replaceState(null,'',target+location.search);
     }
   }
   const position=window.scrollY;disposers.forEach(fn=>fn());disposers=[];
@@ -147,13 +146,39 @@ function route({preserveScroll=false}={}){
   updateMotion();main.focus({preventScroll:true});window.scrollTo({top:preserveScroll?position:0,behavior:'instant'});
 }
 document.querySelectorAll('[data-lang]').forEach(btn=>btn.onclick=()=>{lang=btn.dataset.lang;localStorage.setItem('portfolio-language',lang);route({preserveScroll:true});});
-addEventListener('hashchange',()=>{if(location.hash.startsWith('#/'))route();});
+
+function navigate(url){
+  if(url.href===location.href)return;
+  history.pushState(null,'',url);
+  route();
+}
+
+document.addEventListener('click',event=>{
+  if(!interiors||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  const link=event.target.closest('a[href]');
+  if(!link||link.hasAttribute('download')||link.target)return;
+  const url=new URL(link.href,location.href);
+  if(url.origin!==location.origin||url.hash||!/^\/(?:$|(?:projects|experimentation|about)(?:\/[a-z0-9-]+)*\/$)/.test(url.pathname))return;
+  event.preventDefault();
+  navigate(url);
+});
+addEventListener('popstate',()=>{if(interiors)route();});
+addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
+
+async function loadContent(name){
+  const url=`/assets/${name}.json`;
+  const read=async options=>{
+    const response=await fetch(url,options);
+    if(!response.ok)throw Error(`Could not load ${name}`);
+    return response.json();
+  };
+  try{return await read();}
+  catch{return read({cache:'reload'});}
+}
 
 async function init(){
   try{
-    const results=await Promise.all(['media','about','interiors'].map(name=>fetch(`/assets/${name}.json`)));
-    if(results.some(r=>!r.ok))throw Error('Content missing');
-    [media,biography,interiors]=await Promise.all(results.map(r=>r.json()));
+    [media,biography,interiors]=await Promise.all(['media','about','interiors'].map(loadContent));
     for(const p of projects){
       const detail=interiors.projects[p.id];p.year=detail.year;
       if(detail.credit)p.with=detail.credit.replace(/^Amb /,'');
@@ -168,6 +193,6 @@ async function init(){
       if(s.id==='amulet')media.studies[s.media]=detail.sections[0].series.map(series=>series[0]);
     }
     route();
-  }catch(error){console.error(error);main.innerHTML=`<section class="not-found"><h1>${t('error')}</h1><button onclick="location.reload()">${t('retry')}</button></section>`;}
+  }catch(error){console.error(error);main.insertAdjacentHTML('beforeend',`<section class="page" role="status"><p>${t('error')}</p><button onclick="location.reload()">${t('retry')}</button></section>`);}
 }
 init();

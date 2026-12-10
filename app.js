@@ -1,5 +1,5 @@
 import {settings,projects,studies,translations} from './content.js';
-import {renderInterior} from './interiors.js?v=maquetes';
+import {renderInterior} from './interiors.js?v=aixetes-video';
 
 const main=document.querySelector('#main');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -166,7 +166,7 @@ addEventListener('popstate',()=>{if(interiors)route();});
 addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
 
 async function loadContent(name){
-  const url=`/assets/${name}.json?v=maquetes`;
+  const url=`/assets/${name}.json?v=aixetes-video`;
   const read=async options=>{
     const response=await fetch(url,options);
     if(!response.ok)throw Error(`Could not load ${name}`);

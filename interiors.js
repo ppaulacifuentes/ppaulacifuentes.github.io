@@ -14,7 +14,7 @@ export function renderInterior(data,id,group,api){
  const b=boxes[id];
  const title=isStudy&&b?`<h1 class="stitched-heading"><span class="sr-only">${esc(page.title)}</span><svg aria-hidden="true" focusable="false" viewBox="${b.join(' ')}" style="--title-width:${b[2]}"><image href="/assets/approved-titles.png" width="1536" height="1024"/></svg></h1>`:`<h1>${esc(page.title)}</h1>`;
  const zoom=[];
- const videoFigure=(item,inline=false)=>`<figure class="editorial-video${inline?' editorial-photo':''}"><video controls playsinline preload="metadata" aria-label="${esc(item.label)}"><source src="/assets/${esc(item.src)}"></video><figcaption class="${inline?'sr-only':''}">${esc(item.label)}</figcaption></figure>`;
+ const videoFigure=(item,showCaption)=>`<figure class="editorial-video editorial-photo"><video controls playsinline preload="metadata" aria-label="${esc(item.label)}"><source src="/assets/${esc(item.src)}"></video><figcaption class="${showCaption?'clip-caption':'sr-only'}">${esc(item.label)}</figcaption></figure>`;
  function figure(p,position,context=''){
   if(p.slides?.length)return `<figure class="editorial-photo"><button type="button" class="archive-sketch-carousel" data-archive-slides="${position}" aria-label="Amplia els esbossos del projecte"></button><figcaption>Esbossos</figcaption></figure>`;
   const n=zoom.push(p)-1;
@@ -41,9 +41,11 @@ export function renderInterior(data,id,group,api){
       ?`<figure class="editorial-photo photo-${n%6}"><button class="frame study-lead" type="button" data-study-slide="${i}" data-slide-group="${n}" aria-label="${enlarge}: ${esc(s.title)}">${picture(slides[0],s.title,false)}</button></figure>`
       :figure(p,n,s.title);
   }).join('');
-  const clips=(s.clips||[]).map(clip=>videoFigure({...clip,label:clip.labels?.[api.lang]||clip.label},true)).join('');
+  const clips=(s.clips||[]).map(clip=>videoFigure({...clip,label:clip.labels?.[api.lang]||clip.label},s.clipsFirst)).join('');
+  const clipsAbove=s.clipsFirst&&clips
+    ?`<div class="editorial-gallery art-gallery featured-clips">${clips}</div>`:'';
   const catalogue=s.slideGroups?`<details class="study-catalogue"><summary>${english?'Open photo catalogue':spanish?'Ver catálogo fotográfico':'Obre el catàleg fotogràfic'}</summary><div class="editorial-gallery art-gallery">${s.slideGroups.flat().map((p,n)=>figure(p,n,s.title)).join('')}</div></details>`:'';
-  return photos||clips?`<div class="editorial-gallery ${isStudy?'art-gallery':'case-gallery'} ${s.kind==='archive'?'archive-gallery':''} ${featured.length===1&&!clips?'single-photo':''}">${photos}${clips}</div>${s.railAfter&&s.images.length>s.railAfter?rail(s.images.slice(s.railAfter),s.title):''}${catalogue}`:'';
+  return photos||clips?`${clipsAbove}<div class="editorial-gallery ${isStudy?'art-gallery':'case-gallery'} ${s.kind==='archive'?'archive-gallery':''} ${featured.length===1&&!clips?'single-photo':''}">${photos}${clipsAbove?'':clips}</div>${s.railAfter&&s.images.length>s.railAfter?rail(s.images.slice(s.railAfter),s.title):''}${catalogue}`:'';
  }
  const sections=page.sections.map((s,i)=>`<section class="editorial-section section-${esc(s.kind)}${s.layout?` layout-${esc(s.layout)}`:''}" aria-labelledby="section-${i}"><div class="section-copy${s.hideTitle&&!s.text?' sr-only':''}"><h2 id="section-${i}"${s.hideTitle?' class="sr-only"':''}>${esc(s.title)}</h2>${s.text?`<p>${esc(s.text)}</p>`:''}</div>${gallery(s,i)}${s.video?`<figure class="editorial-video"><video controls playsinline preload="metadata" aria-label="${esc(s.video.label)}"><source src="/assets/${esc(s.video.src)}">El navegador no pot reproduir aquest vídeo.</video><figcaption>${esc(s.video.label)} · <a href="/assets/${esc(s.video.src)}" download>Descarrega el vídeo</a></figcaption></figure>`:''}${s.pending?`<p class="pending-media">${esc(s.pending)}</p>`:''}${s.docs?.length?`<ul class="document-links">${s.docs.map(d=>`<li><a href="/assets/${esc(d.src)}" target="_blank" rel="noopener">${esc(d.labels?.[api.lang]||d.label)}</a></li>`).join('')}</ul>`:''}</section>`).join('');
  const ids=Object.keys(data[group]),next=ids[(ids.indexOf(id)+1)%ids.length];

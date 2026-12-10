@@ -520,9 +520,9 @@
               "caption": "Indicador lateral"
             },
             {
-              "src": "interiors/audi-tria-130.webp",
-              "width": 1800,
-              "height": 1013,
+              "src": "interiors/audi-frontal-format-4-3.webp",
+              "width": 1600,
+              "height": 1200,
               "caption": "Pantalla activa · vista frontal"
             },
             {
@@ -773,7 +773,7 @@
           "kind": "audi-prototype",
           "images": [
             {
-              "src": "interiors/audi-maqueta-llum-original-09.webp",
+              "src": "interiors/audi-cartró-llum-suau-09.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
@@ -797,49 +797,49 @@
               "caption": "Vista de l’encaix de la pistola impresa"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-06.webp",
+              "src": "interiors/audi-cartró-llum-suau-06.webp",
               "width": 768,
               "height": 1024,
               "caption": "Detall de la construcció en cartró"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-03.webp",
+              "src": "interiors/audi-cartró-llum-suau-03.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-02.webp",
+              "src": "interiors/audi-cartró-llum-suau-02.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-01.webp",
+              "src": "interiors/audi-cartró-llum-suau-01.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-04.webp",
+              "src": "interiors/audi-cartró-llum-suau-04.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-07.webp",
+              "src": "interiors/audi-cartró-llum-suau-07.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-08.webp",
+              "src": "interiors/audi-cartró-llum-suau-08.webp",
               "width": 768,
               "height": 1024,
               "caption": "Maqueta final del carregador"
             },
             {
-              "src": "interiors/audi-maqueta-llum-original-05.webp",
+              "src": "interiors/audi-cartró-llum-suau-05.webp",
               "width": 768,
               "height": 1024,
               "caption": "Prova d’encaix de la pistola"
@@ -3035,55 +3035,38 @@
           "text": "Les fotografies finals mostren el volum muntat, els laterals i la manera com la llum travessa la trama. La transparència deixa veure l’interior i fa que el patró es llegeixi alhora com a dibuix i estructura.",
           "images": [
             {
-              "src": "interiors/e8b43f2b4de55627f3.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
+              "src": "interiors/caixa-graella-01.webp",
+              "width": 1575,
+              "height": 2100
             },
             {
-              "src": "interiors/1db8e78c31b4b035b2.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
+              "src": "interiors/caixa-graella-05.webp",
+              "width": 1575,
+              "height": 2100
             },
             {
-              "src": "interiors/1b5f092879c63b6690.webp",
-              "width": 2000,
-              "height": 1500,
-              "caption": ""
+              "src": "interiors/caixa-graella-06.webp",
+              "width": 1575,
+              "height": 2100
             },
             {
-              "src": "interiors/22e30967f40cce861c.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
+              "src": "interiors/caixa-graella-02.webp",
+              "width": 2100,
+              "height": 1575
             },
             {
-              "src": "interiors/4fd79f2a590e277fbd.webp",
-              "width": 2000,
-              "height": 1500,
-              "caption": ""
+              "src": "interiors/caixa-graella-03.webp",
+              "width": 2100,
+              "height": 1575
             },
             {
-              "src": "interiors/5a78640a7455b38bfd.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
-            },
-            {
-              "src": "interiors/ccd4e53300f31e102b.webp",
-              "width": 2000,
-              "height": 1500,
-              "caption": ""
-            },
-            {
-              "src": "interiors/53b6ab5ef5fba5a9f8.webp",
-              "width": 1500,
-              "height": 2000,
-              "caption": ""
+              "src": "interiors/caixa-graella-04.webp",
+              "width": 2100,
+              "height": 1575
             }
           ],
-          "kind": "compact"
+          "kind": "study-gallery",
+          "layout": "packaging-editorial-grid"
         },
         {
           "title": "Detalls del material",
@@ -3117,31 +3100,32 @@
           "text": "El procés treballa sobre un desenvolupament pla. Les zones impreses defineixen les cares i el patró, mentre que els espais de tul permeten el plegat. Les fotografies de la impressora i del desplegable documenten aquesta hibridació de tècniques.",
           "images": [
             {
-              "src": "interiors/b2d2bf3229e44d16b0.webp",
-              "width": 1500,
-              "height": 2000,
+              "src": "interiors/tul-estudi-2-1.webp",
+              "width": 1536,
+              "height": 2048,
               "caption": ""
             },
             {
-              "src": "interiors/6f15382b47b475a02d.webp",
-              "width": 1500,
-              "height": 2000,
+              "src": "interiors/tul-estudi-2-2.webp",
+              "width": 1536,
+              "height": 2048,
               "caption": ""
             },
             {
-              "src": "interiors/c51640e2145751d707.webp",
-              "width": 1500,
-              "height": 2000,
+              "src": "interiors/tul-estudi-2-3.webp",
+              "width": 1536,
+              "height": 2048,
               "caption": ""
             },
             {
-              "src": "interiors/c8928f5d45c13e20aa.webp",
-              "width": 2000,
-              "height": 2000,
+              "src": "interiors/tul-estudi-2-4.webp",
+              "width": 2100,
+              "height": 2100,
               "caption": ""
             }
           ],
-          "kind": "compact"
+          "kind": "study-gallery",
+          "layout": "packaging-photos"
         },
         {
           "title": "Aspectes tècnics",
@@ -3905,129 +3889,49 @@
           "text": "",
           "images": [
             {
-              "src": "interiors/7d19af73f2a9b20ea1.webp",
-              "width": 1920,
-              "height": 829,
-              "caption": ""
-            },
-            {
-              "src": "interiors/bbe92f9bb88601a005.webp",
-              "width": 1920,
-              "height": 829,
-              "caption": ""
-            },
-            {
-              "src": "interiors/4c5fa03f77c91f206d.webp",
-              "width": 1920,
-              "height": 829,
-              "caption": ""
-            },
-            {
-              "src": "interiors/324c2dfbf9ea02e3e8.webp",
-              "width": 1920,
-              "height": 829,
-              "caption": ""
-            },
-            {
-              "src": "interiors/0a41c7737eb4ad9e13.webp",
-              "width": 1920,
-              "height": 829,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dcd4e6ba84f70ebe87.webp",
+              "src": "interiors/aixetes-carpeta-1.webp",
               "width": 800,
-              "height": 618,
-              "caption": ""
+              "height": 618
             },
             {
-              "src": "interiors/7cf29e7d9897180c4e.webp",
-              "width": 1280,
-              "height": 989,
-              "caption": ""
-            },
-            {
-              "src": "interiors/a437a0293f6517671d.webp",
-              "width": 1920,
-              "height": 829,
-              "caption": ""
-            },
-            {
-              "src": "interiors/f73312464acbb6de5a.webp",
-              "width": 1035,
-              "height": 800,
-              "caption": ""
-            },
-            {
-              "src": "interiors/97423d05eef9d64dea.webp",
-              "width": 1280,
-              "height": 989,
-              "caption": ""
-            },
-            {
-              "src": "interiors/4e5dbbb60ec182204e.webp",
-              "width": 1280,
-              "height": 989,
-              "caption": ""
-            },
-            {
-              "src": "interiors/aixetes-dutxa-lateral.webp",
-              "width": 1571,
-              "height": 831
-            },
-            {
-              "src": "interiors/aixetes-dutxa-tres-quarts.webp",
+              "src": "interiors/aixetes-carpeta-2.webp",
               "width": 1920,
               "height": 829
             },
             {
-              "src": "interiors/aixetes-pica-tres-quarts.webp",
+              "src": "interiors/aixetes-carpeta-3.webp",
               "width": 1280,
-              "height": 720
+              "height": 989
             },
             {
-              "src": "interiors/aixetes-banyera-perspectiva.webp",
+              "src": "interiors/aixetes-carpeta-4.webp",
+              "width": 1920,
+              "height": 829
+            },
+            {
+              "src": "interiors/aixetes-carpeta-5.webp",
+              "width": 1920,
+              "height": 829
+            },
+            {
+              "src": "interiors/aixetes-carpeta-6.webp",
               "width": 1280,
-              "height": 720
+              "height": 989
             },
             {
-              "src": "interiors/aixetes-banyera-pantalla.webp",
+              "src": "interiors/aixetes-carpeta-7.webp",
+              "width": 1571,
+              "height": 831
+            },
+            {
+              "src": "interiors/aixetes-carpeta-8.webp",
+              "width": 1920,
+              "height": 829
+            },
+            {
+              "src": "interiors/aixetes-carpeta-9.webp",
               "width": 1280,
-              "height": 720
-            },
-            {
-              "src": "interiors/aixetes-pica-frontal.webp",
-              "width": 960,
-              "height": 540
-            },
-            {
-              "src": "interiors/aixetes-pica-sortida.webp",
-              "width": 960,
-              "height": 540
-            },
-            {
-              "src": "interiors/final-1a61ceebf4234a.webp",
-              "width": 1280,
-              "height": 720,
-              "caption": ""
-            },
-            {
-              "src": "interiors/final-4333566daf9bd8.webp",
-              "width": 960,
-              "height": 540,
-              "caption": ""
-            },
-            {
-              "src": "interiors/final-99b4f7ee3aa17e.webp",
-              "width": 960,
-              "height": 540,
-              "caption": ""
-            },
-            {
-              "src": "interiors/final-74eeb0ee8a4552.webp",
-              "width": 960,
-              "height": 540,
-              "caption": ""
+              "height": 989
             }
           ],
           "kind": "study-gallery",
@@ -4042,85 +3946,129 @@
               "title": "Grifos",
               "text": ""
             }
-          },
-          "clips": [
-            {
-              "src": "interiors/digital-pica.mp4",
-              "label": "Aixeta de pica",
-              "labels": {
-                "en": "Basin tap animation",
-                "es": "Animación del grifo de lavabo"
-              }
-            },
-            {
-              "src": "interiors/digital-duxa.mp4",
-              "label": "Aixeta de dutxa",
-              "labels": {
-                "en": "Shower animation",
-                "es": "Animación de ducha"
-              }
-            },
-            {
-              "src": "interiors/aixetes-banyera-moviment.mp4",
-              "label": "Aixeta de banyera en moviment",
-              "labels": {
-                "en": "Bath tap animation",
-                "es": "Animación del grifo de bañera"
-              }
-            }
-          ]
+          }
         }
       ],
       "credit": null,
       "introTranslations": {
         "en": "Starting from a quick sketch, I used Rhino to explore different ways of building a tap. The bath tap is a concept for a smart tap that could be controlled from a phone. The study focuses on modelling, proportion, material and rendering.",
         "es": "A partir de un boceto rápido, exploré con Rhino distintas formas de construir un grifo. La propuesta de bañera plantea un grifo inteligente que se podría controlar desde el móvil. El trabajo se centra en el modelado, las proporciones, los materiales y el renderizado."
+      },
+      "coverImage": {
+        "src": "interiors/aixetes-carpeta-1.webp",
+        "width": 800,
+        "height": 618
       }
     },
     "talons": {
       "title": "Talons / Heels",
       "year": "2026",
       "category": "Prototipatge digital",
-      "intro": "Models de taló en desenvolupament per a impressió 3D. Els renders i les animacions mostren les formes digitals, i les vistes de la placa documenten la preparació de la fabricació.",
+      "intro": "Col·lecció de talons dissenyats per a impressió 3D. Els renders i les animacions mostren les variants i les vistes de la placa documenten la preparació de la fabricació.",
       "sections": [
         {
           "title": "Renders d’estudi",
           "text": "",
           "images": [
             {
-              "src": "interiors/talons-oliva.webp",
-              "width": 850,
-              "height": 550
+              "src": "interiors/talons-tacone-196.webp",
+              "width": 2200,
+              "height": 1265
             },
             {
-              "src": "interiors/talons-granat.webp",
-              "width": 700,
-              "height": 480
+              "src": "interiors/talons-tacone-189.webp",
+              "width": 2200,
+              "height": 1265
             },
             {
-              "src": "interiors/talons-grafit.webp",
-              "width": 700,
-              "height": 480
+              "src": "interiors/talons-tacone-148.webp",
+              "width": 2200,
+              "height": 1208
             },
             {
-              "src": "interiors/talons-oliva-perfil.webp",
-              "width": 850,
-              "height": 550
+              "src": "interiors/talons-tacone-197.webp",
+              "width": 2200,
+              "height": 1265
             },
             {
-              "src": "interiors/talons-punta-frontal.webp",
-              "width": 2100,
-              "height": 1153
+              "src": "interiors/talons-tacone-192.webp",
+              "width": 2200,
+              "height": 1265
             },
             {
-              "src": "interiors/talons-punta-perfil.webp",
-              "width": 2100,
-              "height": 1153
+              "src": "interiors/talons-tacone-151.webp",
+              "width": 2200,
+              "height": 1208
             },
             {
-              "src": "interiors/talons-plataforma.webp",
-              "width": 2100,
-              "height": 1197
+              "src": "interiors/talons-tacone-198.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-190.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-154.webp",
+              "width": 2200,
+              "height": 1208
+            },
+            {
+              "src": "interiors/talons-tacone-199.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-191.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-153.webp",
+              "width": 2200,
+              "height": 1208
+            },
+            {
+              "src": "interiors/talons-tacone-172.webp",
+              "width": 1149,
+              "height": 655
+            },
+            {
+              "src": "interiors/talons-tacone-193.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-147.webp",
+              "width": 2200,
+              "height": 1208
+            },
+            {
+              "src": "interiors/talons-tacone-194.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-152.webp",
+              "width": 2200,
+              "height": 1208
+            },
+            {
+              "src": "interiors/talons-tacone-195.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-155.webp",
+              "width": 2200,
+              "height": 1208
+            },
+            {
+              "src": "interiors/talons-tacone-156.webp",
+              "width": 2200,
+              "height": 1208
             }
           ],
           "kind": "study-gallery",
@@ -4214,8 +4162,13 @@
         }
       ],
       "introTranslations": {
-        "en": "Heel models in development for 3D printing. The renders and animations show their digital forms, and the build-plate views document how they are being prepared for fabrication.",
-        "es": "Modelos de tacón en desarrollo para impresión 3D. Los renders y las animaciones muestran las formas digitales, y las vistas de la bandeja documentan la preparación de la fabricación."
+        "en": "A collection of heels designed for 3D printing. Renders and animations show the variants, while build-plate views document the preparation for fabrication.",
+        "es": "Colección de tacones diseñados para impresión 3D. Los renders y las animaciones muestran las variantes y las vistas de la bandeja documentan la preparación de la fabricación."
+      },
+      "coverImage": {
+        "src": "interiors/talons-tacone-196.webp",
+        "width": 2200,
+        "height": 1265
       }
     }
   }

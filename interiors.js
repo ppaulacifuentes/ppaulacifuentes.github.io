@@ -25,7 +25,7 @@ export function renderInterior(data,id,group,api){
   return `<div class="editorial-rail"><div class="editorial-gallery rail-track" tabindex="0" aria-label="${esc(title)}">${images.map((p,n)=>figure(p,n,title)).join('')}</div><div class="reader-controls"><button type="button" data-rail-step="-1">${esc(api.previous)}</button><button type="button" data-rail-step="1">${esc(api.next)}</button></div></div>`;
  }
  function gallery(s,i){
-  if(s.screenSequence?.length)return `<figure class="audi-screen-demo"><div class="frame" data-screen-sequence="${i}">${picture(s.screenSequence[0],s.screenSequence[0].caption,false)}</div></figure><div class="editorial-gallery case-gallery">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div>`;
+  if(s.screenSequence?.length)return `<figure class="audi-screen-demo"><div class="frame" data-screen-sequence="${i}">${picture(s.screenSequence[0],s.screenSequence[0].caption,false)}</div><figcaption>${english?'Charging screen · the states change automatically':spanish?'Pantalla de carga · secuencia automática de estados':'Pantalla de càrrega · seqüència automàtica dels estats'}</figcaption></figure><div class="editorial-gallery case-gallery">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div>`;
   if(s.kind==='audi-prototype')return `<div class="audi-prototype-pair"><button type="button" class="frame audi-prototype-sequence" data-prototype-sequence="${i}" aria-label="Amplia les fotos de la pistola impresa en 3D"></button><div class="dossier-reader photo-reader audi-model-reader" data-reader="${i}" tabindex="0" aria-label="${esc(s.title)}"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page>${esc(api.previous)}</button><span aria-live="polite"></span><button type="button" data-next-page>${esc(api.next)}</button></div><p data-reader-caption></p></div></div>`;
   if(s.kind==='editorial-rail')return `<div class="editorial-rail${s.mockup?' rail-with-mockup':''}">${s.mockup?figure(s.mockup,0,s.title):''}<div class="editorial-gallery rail-track" tabindex="0" aria-label="${esc(s.title)}">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div><div class="reader-controls"><button type="button" data-rail-step="-1">${esc(api.previous||'Anterior')}</button><button type="button" data-rail-step="1">${esc(api.next||'Següent')}</button></div></div>`;
   if(s.kind==='publication')return `<div class="dossier-reader publication-reader" data-reader="${i}" tabindex="0" aria-label="Catàleg consultable amb les fletxes del teclat"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page>Anterior</button><span aria-live="polite"></span><button type="button" data-next-page>Següent</button></div></div>`;
@@ -92,7 +92,7 @@ export function renderInterior(data,id,group,api){
  });
  main.querySelectorAll('[data-screen-sequence]').forEach(el=>{
   const states=page.sections[+el.dataset.screenSequence].screenSequence;
-  carousel(el,states,2500,item=>item.caption,{ready:true});
+  carousel(el,states,1450,item=>item.caption,{ready:true});
  });
  main.querySelectorAll('[data-study-slide]').forEach(el=>{
   const section=page.sections[+el.dataset.studySlide],group=+el.dataset.slideGroup;

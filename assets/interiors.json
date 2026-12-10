@@ -495,7 +495,7 @@
             }
           ],
           "kind": "gallery",
-          "layout": "audi-concept"
+          "layout": "audi-opening-triptych"
         },
         {
           "title": "Detalls constructius",
@@ -524,12 +524,6 @@
               "width": 1600,
               "height": 1200,
               "caption": "Pantalla activa · vista frontal"
-            },
-            {
-              "src": "interiors/audi-tria-139.webp",
-              "width": 1800,
-              "height": 1350,
-              "caption": "Pantalla activa i senyalització"
             }
           ],
           "kind": "gallery",
@@ -3889,49 +3883,94 @@
           "text": "",
           "images": [
             {
-              "src": "interiors/aixetes-carpeta-1.webp",
+              "src": "interiors/7d19af73f2a9b20ea1.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/bbe92f9bb88601a005.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/4c5fa03f77c91f206d.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/324c2dfbf9ea02e3e8.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/0a41c7737eb4ad9e13.webp",
+              "width": 1920,
+              "height": 829,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dcd4e6ba84f70ebe87.webp",
               "width": 800,
-              "height": 618
+              "height": 618,
+              "caption": ""
             },
             {
-              "src": "interiors/aixetes-carpeta-2.webp",
-              "width": 1920,
-              "height": 829
-            },
-            {
-              "src": "interiors/aixetes-carpeta-3.webp",
+              "src": "interiors/7cf29e7d9897180c4e.webp",
               "width": 1280,
-              "height": 989
+              "height": 989,
+              "caption": ""
             },
             {
-              "src": "interiors/aixetes-carpeta-4.webp",
+              "src": "interiors/a437a0293f6517671d.webp",
               "width": 1920,
-              "height": 829
+              "height": 829,
+              "caption": ""
             },
             {
-              "src": "interiors/aixetes-carpeta-5.webp",
-              "width": 1920,
-              "height": 829
+              "src": "interiors/f73312464acbb6de5a.webp",
+              "width": 1035,
+              "height": 800,
+              "caption": ""
             },
             {
-              "src": "interiors/aixetes-carpeta-6.webp",
+              "src": "interiors/97423d05eef9d64dea.webp",
               "width": 1280,
-              "height": 989
+              "height": 989,
+              "caption": ""
             },
             {
-              "src": "interiors/aixetes-carpeta-7.webp",
-              "width": 1571,
-              "height": 831
-            },
-            {
-              "src": "interiors/aixetes-carpeta-8.webp",
-              "width": 1920,
-              "height": 829
-            },
-            {
-              "src": "interiors/aixetes-carpeta-9.webp",
+              "src": "interiors/4e5dbbb60ec182204e.webp",
               "width": 1280,
-              "height": 989
+              "height": 989,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-1a61ceebf4234a.webp",
+              "width": 1280,
+              "height": 720,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-4333566daf9bd8.webp",
+              "width": 960,
+              "height": 540,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-99b4f7ee3aa17e.webp",
+              "width": 960,
+              "height": 540,
+              "caption": ""
+            },
+            {
+              "src": "interiors/final-74eeb0ee8a4552.webp",
+              "width": 960,
+              "height": 540,
+              "caption": ""
             }
           ],
           "kind": "study-gallery",
@@ -3946,7 +3985,25 @@
               "title": "Grifos",
               "text": ""
             }
-          }
+          },
+          "clips": [
+            {
+              "src": "interiors/digital-pica.mp4",
+              "label": "Aixeta de pica",
+              "labels": {
+                "en": "Basin tap",
+                "es": "Grifo de lavabo"
+              }
+            },
+            {
+              "src": "interiors/digital-duxa.mp4",
+              "label": "Aixeta de dutxa",
+              "labels": {
+                "en": "Shower tap",
+                "es": "Grifo de ducha"
+              }
+            }
+          ]
         }
       ],
       "credit": null,
@@ -3955,21 +4012,27 @@
         "es": "A partir de un boceto rápido, exploré con Rhino distintas formas de construir un grifo. La propuesta de bañera plantea un grifo inteligente que se podría controlar desde el móvil. El trabajo se centra en el modelado, las proporciones, los materiales y el renderizado."
       },
       "coverImage": {
-        "src": "interiors/aixetes-carpeta-1.webp",
-        "width": 800,
-        "height": 618
+        "src": "interiors/7d19af73f2a9b20ea1.webp",
+        "width": 1920,
+        "height": 829,
+        "caption": ""
       }
     },
     "talons": {
       "title": "Talons / Heels",
       "year": "2026",
       "category": "Prototipatge digital",
-      "intro": "Col·lecció de talons dissenyats per a impressió 3D. Els renders i les animacions mostren les variants i les vistes de la placa documenten la preparació de la fabricació.",
+      "intro": "Col·lecció de talons dissenyats per a impressió 3D. Els renders i l’animació mostren les variants i les vistes de la placa documenten la preparació de la fabricació.",
       "sections": [
         {
           "title": "Renders d’estudi",
           "text": "",
           "images": [
+            {
+              "src": "interiors/talons-tacone-148.webp",
+              "width": 2200,
+              "height": 1208
+            },
             {
               "src": "interiors/talons-tacone-196.webp",
               "width": 2200,
@@ -3979,11 +4042,6 @@
               "src": "interiors/talons-tacone-189.webp",
               "width": 2200,
               "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-148.webp",
-              "width": 2200,
-              "height": 1208
             },
             {
               "src": "interiors/talons-tacone-197.webp",
@@ -4086,19 +4144,11 @@
           },
           "clips": [
             {
-              "src": "interiors/talons-punta-360.mp4",
+              "src": "interiors/talons-punta-360-fons-gris.mp4",
               "label": "Punta · gir de 360°",
               "labels": {
                 "en": "Point · 360° turn",
                 "es": "Punta · giro de 360°"
-              }
-            },
-            {
-              "src": "interiors/talons-granat-360.mp4",
-              "label": "Granat · gir de 360°",
-              "labels": {
-                "en": "Granat · 360° turn",
-                "es": "Granat · giro de 360°"
               }
             }
           ]
@@ -4139,16 +4189,6 @@
             }
           ],
           "kind": "compact",
-          "docs": [
-            {
-              "src": "interiors/talons-punta.stl",
-              "label": "Model STL · Punta"
-            },
-            {
-              "src": "interiors/talons-plataforma.stl",
-              "label": "Model STL · Plataforma"
-            }
-          ],
           "localized": {
             "en": {
               "title": "Preparing for 3D printing",
@@ -4162,13 +4202,13 @@
         }
       ],
       "introTranslations": {
-        "en": "A collection of heels designed for 3D printing. Renders and animations show the variants, while build-plate views document the preparation for fabrication.",
-        "es": "Colección de tacones diseñados para impresión 3D. Los renders y las animaciones muestran las variantes y las vistas de la bandeja documentan la preparación de la fabricación."
+        "en": "A collection of heels designed for 3D printing. Renders and the animation show the variants, while build-plate views document the preparation for fabrication.",
+        "es": "Colección de tacones diseñados para impresión 3D. Los renders y la animación muestran las variantes y las vistas de la bandeja documentan la preparación de la fabricación."
       },
       "coverImage": {
-        "src": "interiors/talons-tacone-196.webp",
+        "src": "interiors/talons-tacone-148.webp",
         "width": 2200,
-        "height": 1265
+        "height": 1208
       }
     }
   }

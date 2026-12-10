@@ -3196,7 +3196,8 @@
               "height": 764
             }
           ],
-          "kind": "study-gallery"
+          "kind": "study-gallery",
+          "layout": "maqueta-gallery"
         },
         {
           "title": "Procés",
@@ -3262,7 +3263,8 @@
               "caption": ""
             }
           ],
-          "kind": "photo-carousel"
+          "kind": "photo-carousel",
+          "layout": "maqueta-process"
         },
         {
           "title": "Fusta · 2024",
@@ -3300,7 +3302,8 @@
               "src": "interiors/d76e2f5c843d29.pdf",
               "label": "Procés del mirall · PDF"
             }
-          ]
+          ],
+          "layout": "maqueta-gallery"
         },
         {
           "title": "Procés",
@@ -3348,7 +3351,8 @@
               "caption": ""
             }
           ],
-          "kind": "photo-carousel"
+          "kind": "photo-carousel",
+          "layout": "maqueta-process"
         },
         {
           "title": "Resina · 2024",
@@ -3422,7 +3426,7 @@
               "label": "Motlles i procés · PDF"
             }
           ],
-          "railAfter": 6
+          "layout": "maqueta-gallery"
         },
         {
           "title": "Procés",
@@ -3578,7 +3582,8 @@
               "height": 768
             }
           ],
-          "kind": "photo-carousel"
+          "kind": "photo-carousel",
+          "layout": "maqueta-process"
         },
         {
           "title": "Tamboret · 2023",
@@ -3626,7 +3631,8 @@
               "src": "interiors/a060eb41ab8cd7.pdf",
               "label": "Maqueta Fjord · PDF"
             }
-          ]
+          ],
+          "layout": "maqueta-gallery"
         },
         {
           "title": "Procés",
@@ -3686,7 +3692,8 @@
               "caption": ""
             }
           ],
-          "kind": "photo-carousel"
+          "kind": "photo-carousel",
+          "layout": "maqueta-process"
         },
         {
           "title": "Resultat pintat · 2026",

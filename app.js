@@ -1,5 +1,5 @@
 import {settings,projects,studies,translations} from './content.js';
-import {renderInterior} from './interiors.js?v=galeries-2';
+import {renderInterior} from './interiors.js?v=maquetes';
 
 const main=document.querySelector('#main');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -166,7 +166,7 @@ addEventListener('popstate',()=>{if(interiors)route();});
 addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
 
 async function loadContent(name){
-  const url=`/assets/${name}.json?v=galeries-2`;
+  const url=`/assets/${name}.json?v=maquetes`;
   const read=async options=>{
     const response=await fetch(url,options);
     if(!response.ok)throw Error(`Could not load ${name}`);

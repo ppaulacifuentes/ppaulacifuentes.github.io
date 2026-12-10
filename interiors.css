@@ -512,10 +512,7 @@ html,body{cursor:url('assets/cursor-dot.png') 24 24,auto}a,button,[role=button],
   .layout-heel-renders .art-gallery>figure.editorial-video:nth-child(n){grid-column:1/-1}
   .interior-navigation{flex-wrap:wrap;gap:12px 20px}
 }
-[data-case=talons] .layout-heel-renders figure.editorial-video:last-child{
-  grid-column:1/-1;
-  width:min(100%,850px);
-  justify-self:center;
+[data-case=talons] .layout-heel-renders figure.editorial-video{
   margin-top:clamp(8px,2vw,24px);
 }
 [data-case=aixetes] .layout-single-gallery .art-gallery>.editorial-photo:not(.editorial-video):nth-child(n){grid-column:span 6}

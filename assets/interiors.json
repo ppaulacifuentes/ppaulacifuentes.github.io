@@ -4158,6 +4158,14 @@
                 "en": "Point · 360° turn",
                 "es": "Punta · giro de 360°"
               }
+            },
+            {
+              "src": "interiors/talons-punta-sequencia-curta.mp4",
+              "label": "Punta · seqüència curta",
+              "labels": {
+                "en": "Point · short sequence",
+                "es": "Punta · secuencia corta"
+              }
             }
           ]
         },

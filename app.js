@@ -1,4 +1,4 @@
-import {settings,projects,studies,translations} from './content.js';
+import {settings,projects,studies,translations} from './content.js?v=quatre-projectes';
 import {renderInterior} from './interiors.js?v=punta-curta';
 
 const main=document.querySelector('#main');
@@ -16,9 +16,9 @@ const picture=(item,alt,lazy=true)=>`<img src="/assets/${esc(item.src)}" alt="${
 const placeholder=(label=t('photo'))=>`<div class="placeholder"><span>${esc(label)}</span></div>`;
 const frame=(item,alt,extra='')=>`<div class="frame ${extra}">${item?.src?picture(item,alt):placeholder()}</div>`;
 
-function carousel(root,items,interval,alt,{link,ready=false}={}){
+function carousel(root,items,interval,alt,{link,ready=false,waitForImage=false}={}){
   if(!root||!items.length)return;
-  let index=0,timer=null,hover=false,focus=false,visible=true,request=0,disposed=false;
+  let index=0,timer=null,hover=false,focus=false,visible=true,request=0,disposed=false,pending=false;
   // Warm the image cache before a fast carousel reaches each photograph.
   if(ready)for(const item of items)if(item.src){const img=new Image();img.src='/assets/'+item.src;}
   async function draw(){
@@ -33,14 +33,33 @@ function carousel(root,items,interval,alt,{link,ready=false}={}){
     }else{root.innerHTML=placeholder(t('photo'));}
     if(link)link(item);
   }
-  function stop(){clearInterval(timer);timer=null;}
-  function start(){stop();if(items.length<2||paused||reduced.matches||hover||focus||!visible||document.hidden)return;timer=setInterval(()=>{index=(index+1)%items.length;draw();},interval);}
+  function stop(){
+    if(waitForImage)clearTimeout(timer);
+    else clearInterval(timer);
+    timer=null;
+  }
+  async function showFrame(step){
+    pending=true;
+    index=(index+step)%items.length;
+    try{await draw();}
+    finally{pending=false;start();}
+  }
+  function start(){
+    stop();
+    if(disposed||items.length<2||paused||reduced.matches||hover||focus||!visible||document.hidden)return;
+    if(waitForImage){
+      if(!pending)timer=setTimeout(()=>showFrame(1),interval);
+    }else{
+      timer=setInterval(()=>{index=(index+1)%items.length;draw();},interval);
+    }
+  }
   const events=[['mouseenter',()=>{hover=true;stop();}],['mouseleave',()=>{hover=false;start();}],['focusin',()=>{focus=true;stop();}],['focusout',e=>{if(!root.contains(e.relatedTarget)){focus=false;start();}}],['touchstart',()=>{hover=true;stop();}],['touchend',()=>{hover=false;start();}],['touchcancel',()=>{hover=false;start();}]];
   for(const [name,fn]of events)root.addEventListener(name,fn,{passive:true});
   const visibility=()=>start();document.addEventListener('visibilitychange',visibility);
   const motion=()=>start();document.addEventListener('portfolio-motion',motion);
   const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;start();});observer.observe(root);
-  draw();start();
+  if(waitForImage)showFrame(0);
+  else{draw();start();}
   disposers.push(()=>{disposed=true;stop();observer.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('portfolio-motion',motion);for(const [name,fn]of events)root.removeEventListener(name,fn);});
 }
 
@@ -52,7 +71,16 @@ function home(){
     e.preventDefault();e.currentTarget.classList.add('leaving');
     const timer=setTimeout(()=>{navigate(new URL('/about/',location.origin));},180);disposers.push(()=>clearTimeout(timer));
   });
-  carousel(document.querySelector('[data-home-carousel]'),media.home||settings.homePhotos,settings.homeInterval,'Portada',{ready:true,link:item=>{const a=main.querySelector('.hero-image');a.href=`/projects/${item.project}/`;a.setAttribute('aria-label',projects.find(p=>p.id===item.project)?.name||'Projecte');}});
+  const projectName=item=>projects.find(project=>project.id===item.project)?.name||'Projecte';
+  carousel(document.querySelector('[data-home-carousel]'),media.home||settings.homePhotos,settings.homeInterval,projectName,{
+    ready:true,
+    waitForImage:true,
+    link:item=>{
+      const link=main.querySelector('.hero-image');
+      link.href=`/projects/${item.project}/`;
+      link.setAttribute('aria-label',projectName(item));
+    },
+  });
   document.querySelector('[data-motion]').onclick=toggleMotion;
 }
 
@@ -166,7 +194,8 @@ addEventListener('popstate',()=>{if(interiors)route();});
 addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
 
 async function loadContent(name){
-  const url=`/assets/${name}.json?v=punta-curta`;
+  const version=name==='media'?'quatre-projectes':'punta-curta';
+  const url=`/assets/${name}.json?v=${version}`;
   const read=async options=>{
     const response=await fetch(url,options);
     if(!response.ok)throw Error(`Could not load ${name}`);

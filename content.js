@@ -1,6 +1,6 @@
 // Edita aquí els textos, anys, crèdits i fotografies definitives.
 // Els interiors i les seves seleccions es defineixen a assets/interiors.json.
-export const settings={homeInterval:650,projectInterval:2600,aboutInterval:900,portrait:'paula-portrait.jpeg',instagram:null,email:'ppaula.cifuentes@gmail.com',homePhotos:[{src:null,project:'essentials'},{src:null,project:'audi'},{src:null,project:'brut'},{src:null,project:'messy'}]};
+export const settings={homeInterval:1100,projectInterval:2600,aboutInterval:900,portrait:'paula-portrait.jpeg',instagram:null,email:'ppaula.cifuentes@gmail.com',homePhotos:[{src:null,project:'essentials'},{src:null,project:'audi'},{src:null,project:'brut'},{src:null,project:'messy'}]};
 export const projects=[
 {id:'essentials',name:'Essentials',year:null,category:'Producte / Packaging',description:'Producte i packaging al voltant del sabó sòlid.'},
 {id:'audi',name:'Audi EV Charger',year:2026,category:'Producte / Mobilitat',description:'Disseny d’un carregador per a vehicle elèctric.'},

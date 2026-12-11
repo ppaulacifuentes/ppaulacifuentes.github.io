@@ -3166,34 +3166,34 @@
           "text": "",
           "images": [
             {
-              "src": "interiors/maquetes-primera-18-0.webp",
-              "width": 1210,
-              "height": 1613
+              "src": "interiors/maquetes-primeres-estudi-18-0.webp",
+              "width": 1087,
+              "height": 1447
             },
             {
-              "src": "interiors/maquetes-primera-20-0.webp",
-              "width": 746,
-              "height": 753
+              "src": "interiors/maquetes-primeres-estudi-20-0.webp",
+              "width": 1240,
+              "height": 1268
             },
             {
-              "src": "interiors/maquetes-primera-19-1.webp",
-              "width": 908,
-              "height": 908
+              "src": "interiors/maquetes-primeres-estudi-19-1.webp",
+              "width": 1254,
+              "height": 1254
             },
             {
-              "src": "interiors/maquetes-primera-18-1.webp",
-              "width": 908,
-              "height": 908
+              "src": "interiors/maquetes-primeres-estudi-18-1.webp",
+              "width": 1254,
+              "height": 1254
             },
             {
-              "src": "interiors/maquetes-primera-19-2.webp",
-              "width": 908,
-              "height": 1210
+              "src": "interiors/maquetes-primeres-estudi-19-2.webp",
+              "width": 1086,
+              "height": 1448
             },
             {
-              "src": "interiors/maquetes-primera-20-1.webp",
-              "width": 739,
-              "height": 764
+              "src": "interiors/maquetes-primeres-estudi-20-1.webp",
+              "width": 1233,
+              "height": 1275
             }
           ],
           "kind": "study-gallery",
@@ -3349,64 +3349,59 @@
           "text": "Dues peces i quatre còpies a partir de models i motlles de silicona. La repetició permet explorar l’equilibri, la geometria i les combinacions de color.",
           "images": [
             {
-              "src": "interiors/maquetes-resina-img_1269.webp",
-              "width": 1220,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1269.webp",
+              "width": 1448,
+              "height": 1086
             },
             {
-              "src": "interiors/maquetes-resina-img_1258.webp",
-              "width": 1220,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1258.webp",
+              "width": 1448,
+              "height": 1086
             },
             {
-              "src": "interiors/maquetes-resina-img_1264.webp",
-              "width": 686,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1264.webp",
+              "width": 1085,
+              "height": 1449
             },
             {
-              "src": "interiors/maquetes-resina-img_1267.webp",
-              "width": 686,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1267.webp",
+              "width": 1085,
+              "height": 1449
             },
             {
-              "src": "interiors/maquetes-resina-img_1260.webp",
-              "width": 686,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1260.webp",
+              "width": 1085,
+              "height": 1449
             },
             {
-              "src": "interiors/maquetes-resina-img_1261.webp",
-              "width": 1220,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1261.webp",
+              "width": 1448,
+              "height": 1086
             },
             {
-              "src": "interiors/maquetes-resina-img_1290.webp",
-              "width": 1220,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1290.webp",
+              "width": 1448,
+              "height": 1086
             },
             {
-              "src": "interiors/maquetes-resina-img_1293.webp",
-              "width": 686,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1293.webp",
+              "width": 1085,
+              "height": 1449
             },
             {
-              "src": "interiors/maquetes-resina-img_1291.webp",
-              "width": 1220,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1291.webp",
+              "width": 1448,
+              "height": 1086
             },
             {
-              "src": "interiors/maquetes-resina-img_1294.webp",
-              "width": 1220,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1294.webp",
+              "width": 1448,
+              "height": 1086
             },
             {
-              "src": "interiors/maquetes-resina-img_1296.webp",
-              "width": 1220,
-              "height": 915
-            },
-            {
-              "src": "interiors/maquetes-resina-img_1255.webp",
-              "width": 686,
-              "height": 915
+              "src": "interiors/maquetes-resina-retoc-1296.webp",
+              "width": 1448,
+              "height": 1086
             }
           ],
           "kind": "study-gallery",
@@ -3815,34 +3810,52 @@
             }
           ],
           "kind": "technical"
+        },
+        {
+          "title": "Composicions amb la classe",
+          "layout": "maqueta-gallery",
+          "kind": "study-gallery",
+          "images": [
+            {
+              "src": "interiors/maquetes-resina-classe-1.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-classe-2.webp",
+              "width": 839,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-classe-3.webp",
+              "width": 1220,
+              "height": 915
+            },
+            {
+              "src": "interiors/maquetes-resina-classe-4.webp",
+              "width": 686,
+              "height": 915
+            }
+          ],
+          "localized": {
+            "en": {
+              "title": "Class compositions"
+            },
+            "es": {
+              "title": "Composiciones con la clase"
+            }
+          }
         }
       ],
       "credit": null,
       "techniques": [
-        {
-          "id": "primeres",
-          "label": "Primeres maquetes",
-          "section": 0,
-          "sections": [
-            0,
-            1
-          ]
-        },
-        {
-          "id": "fusta",
-          "label": "Fusta",
-          "section": 1,
-          "sections": [
-            2,
-            3
-          ]
-        },
         {
           "id": "resina",
           "label": "Resina",
           "section": 2,
           "sections": [
             4,
+            13,
             5
           ]
         },
@@ -3865,6 +3878,24 @@
             10,
             11,
             12
+          ]
+        },
+        {
+          "id": "fusta",
+          "label": "Fusta",
+          "section": 1,
+          "sections": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "primeres",
+          "label": "Primeres maquetes",
+          "section": 0,
+          "sections": [
+            0,
+            1
           ]
         }
       ]
@@ -3946,9 +3977,15 @@
               "caption": ""
             },
             {
-              "src": "interiors/final-1a61ceebf4234a.webp",
+              "src": "interiors/aixetes-original-revisat-1.webp",
               "width": 1280,
-              "height": 720,
+              "height": 989,
+              "caption": ""
+            },
+            {
+              "src": "interiors/aixetes-original-revisat-2.webp",
+              "width": 1571,
+              "height": 831,
               "caption": ""
             },
             {

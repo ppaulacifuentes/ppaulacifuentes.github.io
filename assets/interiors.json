@@ -4480,33 +4480,63 @@
           "text": "",
           "images": [
             {
-              "src": "interiors/talons-placa-punta.webp",
-              "width": 512,
-              "height": 512,
-              "caption": "Punta",
+              "src": "interiors/talons-orca-punta-prepare.webp",
+              "width": 1885,
+              "height": 978,
+              "caption": "Punta · preparació",
               "labels": {
-                "en": "Point",
-                "es": "Punta"
+                "en": "Pointed heel · setup",
+                "es": "Punta · preparación"
               }
             },
             {
-              "src": "interiors/talons-placa-quadrat.webp",
-              "width": 512,
-              "height": 512,
-              "caption": "Quadrat",
+              "src": "interiors/talons-orca-punta-preview.webp",
+              "width": 1887,
+              "height": 996,
+              "caption": "Punta · previsualització de capes",
               "labels": {
-                "en": "Square heel",
-                "es": "Tacón cuadrado"
+                "en": "Pointed heel · layer preview",
+                "es": "Punta · vista previa de capas"
               }
             },
             {
-              "src": "interiors/talons-placa-plataforma.webp",
-              "width": 512,
-              "height": 512,
-              "caption": "Plataforma",
+              "src": "interiors/talons-orca-quadrat-prepare.webp",
+              "width": 1881,
+              "height": 1003,
+              "caption": "Punta quadrada · preparació",
               "labels": {
-                "en": "Platform",
-                "es": "Plataforma"
+                "en": "Square toe · setup",
+                "es": "Punta cuadrada · preparación"
+              }
+            },
+            {
+              "src": "interiors/talons-orca-quadrat-preview.webp",
+              "width": 1887,
+              "height": 1001,
+              "caption": "Punta quadrada · previsualització de capes",
+              "labels": {
+                "en": "Square toe · layer preview",
+                "es": "Punta cuadrada · vista previa de capas"
+              }
+            },
+            {
+              "src": "interiors/talons-orca-plataforma-prepare.webp",
+              "width": 1889,
+              "height": 1000,
+              "caption": "Plataforma · preparació",
+              "labels": {
+                "en": "Platform · setup",
+                "es": "Plataforma · preparación"
+              }
+            },
+            {
+              "src": "interiors/talons-orca-plataforma-preview.webp",
+              "width": 1892,
+              "height": 994,
+              "caption": "Plataforma · previsualització de capes",
+              "labels": {
+                "en": "Platform · layer preview",
+                "es": "Plataforma · vista previa de capas"
               }
             }
           ],
@@ -4520,7 +4550,8 @@
               "title": "Preparación de la impresión 3D",
               "text": ""
             }
-          }
+          },
+          "layout": "heel-print"
         }
       ],
       "introTranslations": {

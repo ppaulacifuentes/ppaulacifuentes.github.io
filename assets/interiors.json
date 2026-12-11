@@ -4103,22 +4103,22 @@
               "height": 1208
             },
             {
+              "src": "interiors/talons-render-avi-160.webp",
+              "width": 1920,
+              "height": 1054
+            },
+            {
               "src": "interiors/talons-tacone-151.webp",
               "width": 2200,
               "height": 1208
             },
             {
-              "src": "interiors/talons-tacone-154.webp",
-              "width": 2200,
-              "height": 1208
+              "src": "interiors/talons-render-avi-165.webp",
+              "width": 1920,
+              "height": 1058
             },
             {
               "src": "interiors/talons-tacone-155.webp",
-              "width": 2200,
-              "height": 1208
-            },
-            {
-              "src": "interiors/talons-tacone-156.webp",
               "width": 2200,
               "height": 1208
             }
@@ -4152,6 +4152,58 @@
                 "es": "Punta · secuencia corta"
               }
             }
+          ],
+          "moreViews": [
+            {
+              "src": "interiors/talons-render-avi-157.webp",
+              "width": 1920,
+              "height": 1370
+            },
+            {
+              "src": "interiors/talons-render-avi-158.webp",
+              "width": 1920,
+              "height": 1054
+            },
+            {
+              "src": "interiors/talons-render-avi-159.webp",
+              "width": 1920,
+              "height": 1054
+            },
+            {
+              "src": "interiors/talons-render-avi-161.webp",
+              "width": 1920,
+              "height": 1054
+            },
+            {
+              "src": "interiors/talons-render-avi-162.webp",
+              "width": 1920,
+              "height": 1054
+            },
+            {
+              "src": "interiors/talons-render-avi-163.webp",
+              "width": 1920,
+              "height": 1058
+            },
+            {
+              "src": "interiors/talons-render-avi-164.webp",
+              "width": 1920,
+              "height": 1058
+            },
+            {
+              "src": "interiors/talons-render-avi-175.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-tacone-154.webp",
+              "width": 2200,
+              "height": 1208
+            },
+            {
+              "src": "interiors/talons-tacone-156.webp",
+              "width": 2200,
+              "height": 1208
+            }
           ]
         },
         {
@@ -4174,9 +4226,9 @@
               "height": 1265
             },
             {
-              "src": "interiors/talons-tacone-194.webp",
-              "width": 2200,
-              "height": 1265
+              "src": "interiors/talons-render-avi-178.webp",
+              "width": 1920,
+              "height": 1108
             },
             {
               "src": "interiors/talons-tacone-196.webp",
@@ -4205,7 +4257,24 @@
               "title": "Tacón de punta cuadrada",
               "text": ""
             }
-          }
+          },
+          "moreViews": [
+            {
+              "src": "interiors/talons-render-avi-177.webp",
+              "width": 1920,
+              "height": 1108
+            },
+            {
+              "src": "interiors/talons-render-avi-179.webp",
+              "width": 1920,
+              "height": 1108
+            },
+            {
+              "src": "interiors/talons-tacone-194.webp",
+              "width": 2200,
+              "height": 1265
+            }
+          ]
         },
         {
           "title": "Taló de plataforma",
@@ -4217,6 +4286,11 @@
               "height": 700
             },
             {
+              "src": "interiors/talons-render-avi-173.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
               "src": "interiors/talons-plataforma-vista-perfil.webp",
               "width": 1120,
               "height": 700
@@ -4225,11 +4299,6 @@
               "src": "interiors/talons-plataforma-vista-superior.webp",
               "width": 1120,
               "height": 700
-            },
-            {
-              "src": "interiors/talons-tacone-172.webp",
-              "width": 1149,
-              "height": 655
             }
           ],
           "kind": "study-gallery",
@@ -4243,12 +4312,49 @@
               "title": "Tacón de plataforma",
               "text": ""
             }
-          }
+          },
+          "moreViews": [
+            {
+              "src": "interiors/talons-render-avi-166.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-render-avi-167.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-render-avi-168.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-render-avi-169.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-render-avi-170.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-render-avi-171.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-tacone-172.webp",
+              "width": 1149,
+              "height": 655
+            }
+          ]
         },
         {
           "title": "Imatges generades amb IA",
           "text": "",
-          "kind": "editorial-rail",
+          "kind": "fixed-rotation",
           "layout": "heel-ai",
           "autoInterval": 4200,
           "localized": {

@@ -27,7 +27,7 @@ export function renderInterior(data,id,group,api){
  function gallery(s,i){
   if(s.screenSequence?.length)return `<figure class="audi-screen-demo"><div class="frame" data-screen-sequence="${i}">${picture(s.screenSequence[0],s.screenSequence[0].caption,false)}</div><figcaption>${english?'Charging screen · the states change automatically':spanish?'Pantalla de carga · secuencia automática de estados':'Pantalla de càrrega · seqüència automàtica dels estats'}</figcaption></figure><div class="editorial-gallery case-gallery">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div>`;
   if(s.kind==='audi-prototype')return `<div class="audi-prototype-pair"><button type="button" class="frame audi-prototype-sequence" data-prototype-sequence="${i}" aria-label="Amplia les fotos de la pistola impresa en 3D"></button><div class="dossier-reader photo-reader audi-model-reader" data-reader="${i}" tabindex="0" aria-label="${esc(s.title)}"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page>${esc(api.previous)}</button><span aria-live="polite"></span><button type="button" data-next-page>${esc(api.next)}</button></div><p data-reader-caption></p></div></div>`;
-  if(s.kind==='editorial-rail')return `<div class="editorial-rail${s.mockup?' rail-with-mockup':''}">${s.mockup?figure(s.mockup,0,s.title):''}<div class="editorial-gallery rail-track" tabindex="0" aria-label="${esc(s.title)}">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div><div class="reader-controls"><button type="button" data-rail-step="-1">${esc(api.previous||'Anterior')}</button><button type="button" data-rail-step="1">${esc(api.next||'Següent')}</button></div></div>`;
+  if(s.kind==='editorial-rail')return `<div class="editorial-rail${s.mockup?' rail-with-mockup':''}"${s.autoInterval?` data-auto-rail="${esc(s.autoInterval)}"`:''}>${s.mockup?figure(s.mockup,0,s.title):''}<div class="editorial-gallery rail-track" tabindex="0" aria-label="${esc(s.title)}">${s.images.map((p,n)=>figure(p,n,s.title)).join('')}</div><div class="reader-controls"><button type="button" data-rail-step="-1">${esc(api.previous||'Anterior')}</button><button type="button" data-rail-step="1">${esc(api.next||'Següent')}</button></div></div>`;
   if(s.kind==='publication')return `<div class="dossier-reader publication-reader" data-reader="${i}" tabindex="0" aria-label="Catàleg consultable amb les fletxes del teclat"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page>Anterior</button><span aria-live="polite"></span><button type="button" data-next-page>Següent</button></div></div>`;
   if(s.kind==='manual')return `<div class="dossier-reader manual-plans" data-reader="${i}" tabindex="0" aria-label="Carrusel manual de plànols"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page aria-label="Plànol anterior">← Anterior</button><span aria-live="polite"></span><button type="button" data-next-page aria-label="Plànol següent">Següent →</button></div></div>`;
   if(s.kind==='photo-carousel')return `<div class="dossier-reader photo-reader" data-reader="${i}" tabindex="0" aria-label="${esc(s.title)}"><div class="reader-image"></div><div class="reader-controls"><button type="button" data-prev-page>${esc(api.previous)}</button><span aria-live="polite"></span><button type="button" data-next-page>${esc(api.next)}</button></div></div>`;
@@ -70,6 +70,27 @@ export function renderInterior(data,id,group,api){
   rail.querySelectorAll('[data-rail-step]').forEach(button=>{
    button.onclick=()=>track.scrollBy({left:Number(button.dataset.railStep)*track.firstElementChild.offsetWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
   });
+  const autoplay=Number(rail.dataset.autoRail);
+  if(!autoplay||track.children.length<2)return;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  const step=()=>track.children[1].offsetLeft-track.children[0].offsetLeft;
+  const move=(direction)=>track.scrollBy({left:direction*step(),behavior:reduced.matches?'instant':'smooth'});
+  rail.querySelectorAll('[data-rail-step]').forEach(button=>{button.onclick=()=>move(Number(button.dataset.railStep));});
+  track.onkeydown=event=>{
+   if(!['ArrowLeft','ArrowRight'].includes(event.key))return;
+   event.preventDefault();move(event.key==='ArrowRight'?1:-1);
+  };
+  let visible=false;
+  const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;},{threshold:.35});
+  observer.observe(track);
+  const timer=setInterval(()=>{
+   if(!visible||document.hidden||reduced.matches||sessionStorage.getItem('portfolio-paused')==='true'||rail.matches(':hover, :focus-within')||document.querySelector('dialog[open]'))return;
+   const end=track.scrollWidth-track.clientWidth;
+   if(end<2)return;
+   if(track.scrollLeft>=end-2)track.scrollTo({left:0,behavior:'smooth'});
+   else move(1);
+  },autoplay);
+  disposers.push(()=>{clearInterval(timer);observer.disconnect();});
  });
  main.querySelectorAll('[data-archive-slides]').forEach(el=>{const list=page.sections.find(s=>s.kind==='archive').images[+el.dataset.archiveSlides].slides;carousel(el,list,1800,'Esbossos d’Essentials',{ready:true,link:item=>{el.classList.toggle('rotate-sketch',!!item.rotate);el.style.setProperty('--sketch-turn',(item.rotate||0)+'deg');el.onclick=()=>openLightbox(list,list.indexOf(item),'Esbossos');}});});
  main.querySelectorAll('[data-reader]').forEach(reader=>{

@@ -1,5 +1,5 @@
 import {settings,projects,studies,translations} from './content.js?v=quatre-projectes';
-import {renderInterior} from './interiors.js?v=punta-curta';
+import {renderInterior} from './interiors.js?v=processos-plataforma';
 
 const main=document.querySelector('#main');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -194,7 +194,7 @@ addEventListener('popstate',()=>{if(interiors)route();});
 addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
 
 async function loadContent(name){
-  const versions={media:'maquetes-aixetes',interiors:'maquetes-aixetes'};
+  const versions={media:'maquetes-aixetes',interiors:'processos-plataforma'};
   const version=versions[name]??'punta-curta';
   const url=`/assets/${name}.json?v=${version}`;
   const read=async options=>{

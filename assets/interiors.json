@@ -3268,7 +3268,7 @@
         },
         {
           "title": "Fusta · 2024",
-          "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
+          "text": "",
           "images": [
             {
               "src": "interiors/mirall-fusta-estudi-11-0.webp",
@@ -3293,33 +3293,24 @@
               "label": "Procés del mirall · PDF"
             }
           ],
-          "layout": "maqueta-gallery"
+          "layout": "maqueta-gallery",
+          "hideTitle": true,
+          "localized": {
+            "en": {
+              "text": ""
+            },
+            "es": {
+              "text": ""
+            }
+          }
         },
         {
           "title": "Procés",
           "images": [
             {
-              "src": "interiors/dec-f59bd5b95d491e27e8.webp",
-              "width": 908,
-              "height": 1210,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-67d2b2ec93e584ae5e.webp",
-              "width": 908,
-              "height": 1210,
-              "caption": ""
-            },
-            {
               "src": "interiors/dec-50ae6e288ded67fb30.webp",
               "width": 600,
               "height": 800,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-ac8ccb93ee3e69172b.webp",
-              "width": 908,
-              "height": 1210,
               "caption": ""
             },
             {
@@ -3335,14 +3326,42 @@
               "caption": ""
             },
             {
+              "src": "interiors/dec-f59bd5b95d491e27e8.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-67d2b2ec93e584ae5e.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-ac8ccb93ee3e69172b.webp",
+              "width": 908,
+              "height": 1210,
+              "caption": ""
+            },
+            {
               "src": "interiors/dec-405916713ebe044832.webp",
               "width": 908,
               "height": 1210,
               "caption": ""
             }
           ],
-          "kind": "photo-carousel",
-          "layout": "maqueta-process"
+          "kind": "study-gallery",
+          "layout": "maqueta-process-featured",
+          "railAfter": 3,
+          "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
+          "localized": {
+            "en": {
+              "text": "A wooden mirror developed through drawing, cutting, sanding and finishing."
+            },
+            "es": {
+              "text": "Un espejo de madera desarrollado mediante dibujo, corte, lijado y acabado."
+            }
+          }
         },
         {
           "title": "Resina · 2024",
@@ -3572,42 +3591,42 @@
         },
         {
           "title": "Tamboret · 2023",
-          "text": "Maqueta a escala 1:5 del tamboret baix Fjord, dissenyat per Patricia Urquiola per a Moroso. El seient es treballa per sostracció sobre un bloc de poliuretà; les potes es conformen amb vareta i calor. L’exercici se centra a observar i reproduir proporcions, costures i acabats.",
+          "text": "",
           "images": [
             {
-              "src": "interiors/maquetes-tamboret-0344.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-estudi-1.webp",
+              "width": 1091,
+              "height": 1442
             },
             {
-              "src": "interiors/maquetes-tamboret-0348.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-estudi-2.webp",
+              "width": 1168,
+              "height": 1346
             },
             {
-              "src": "interiors/maquetes-tamboret-0353.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-estudi-3.webp",
+              "width": 1086,
+              "height": 1448
             },
             {
-              "src": "interiors/maquetes-tamboret-0354.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-estudi-4.webp",
+              "width": 1085,
+              "height": 1449
             },
             {
-              "src": "interiors/maquetes-tamboret-0347.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-detall-0345.webp",
+              "width": 1086,
+              "height": 1448
             },
             {
-              "src": "interiors/maquetes-tamboret-0355.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-detall-0352.webp",
+              "width": 1086,
+              "height": 1448
             },
             {
-              "src": "interiors/maquetes-tamboret-0346.webp",
-              "width": 1575,
-              "height": 2100
+              "src": "interiors/maquetes-tamboret-detall-0355.webp",
+              "width": 1042,
+              "height": 782
             }
           ],
           "kind": "study-gallery",
@@ -3617,11 +3636,38 @@
               "label": "Maqueta Fjord · PDF"
             }
           ],
-          "layout": "maqueta-gallery"
+          "layout": "stool-finished",
+          "hideTitle": true,
+          "localized": {
+            "en": {
+              "text": ""
+            },
+            "es": {
+              "text": ""
+            }
+          }
         },
         {
           "title": "Procés",
           "images": [
+            {
+              "src": "interiors/dec-1dfefaa2948b05a2b2.webp",
+              "width": 624,
+              "height": 832,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-779c812a7452037bf9.webp",
+              "width": 1248,
+              "height": 936,
+              "caption": ""
+            },
+            {
+              "src": "interiors/dec-01d2019df2e8f296f2.webp",
+              "width": 624,
+              "height": 832,
+              "caption": ""
+            },
             {
               "src": "interiors/dec-001a8d6a6a35b09e01.webp",
               "width": 936,
@@ -3647,27 +3693,9 @@
               "caption": ""
             },
             {
-              "src": "interiors/dec-779c812a7452037bf9.webp",
-              "width": 1248,
-              "height": 936,
-              "caption": ""
-            },
-            {
               "src": "interiors/dec-e7e50dbb69516cff76.webp",
               "width": 832,
               "height": 624,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-01d2019df2e8f296f2.webp",
-              "width": 624,
-              "height": 832,
-              "caption": ""
-            },
-            {
-              "src": "interiors/dec-1dfefaa2948b05a2b2.webp",
-              "width": 624,
-              "height": 832,
               "caption": ""
             },
             {
@@ -3677,8 +3705,18 @@
               "caption": ""
             }
           ],
-          "kind": "photo-carousel",
-          "layout": "maqueta-process"
+          "kind": "study-gallery",
+          "layout": "maqueta-process-featured",
+          "railAfter": 3,
+          "text": "Maqueta a escala 1:5 del tamboret baix Fjord, dissenyat per Patricia Urquiola per a Moroso. El seient es treballa per sostracció sobre un bloc de poliuretà; les potes es conformen amb vareta i calor. L’exercici se centra a observar i reproduir proporcions, costures i acabats.",
+          "localized": {
+            "en": {
+              "text": "A 1:5 scale maquette of Patricia Urquiola’s Fjord stool for Moroso. The seat is carved from a polyurethane block and the legs are made from heat-formed metal rod."
+            },
+            "es": {
+              "text": "Maqueta a escala 1:5 del taburete Fjord de Patricia Urquiola para Moroso. El asiento se talla en un bloque de poliuretano y las patas se forman con varilla y calor."
+            }
+          }
         },
         {
           "title": "Resultat pintat · 2026",
@@ -3715,7 +3753,8 @@
               "caption": ""
             }
           ],
-          "kind": "study-gallery"
+          "kind": "study-gallery",
+          "hideTitle": true
         },
         {
           "title": "Renders digitals",
@@ -3864,8 +3903,8 @@
           "label": "Tamboret",
           "section": 3,
           "sections": [
-            6,
-            7
+            7,
+            6
           ]
         },
         {
@@ -3885,8 +3924,8 @@
           "label": "Fusta",
           "section": 1,
           "sections": [
-            2,
-            3
+            3,
+            2
           ]
         },
         {
@@ -4079,21 +4118,6 @@
               "height": 1208
             },
             {
-              "src": "interiors/talons-tacone-153.webp",
-              "width": 2200,
-              "height": 1208
-            },
-            {
-              "src": "interiors/talons-tacone-147.webp",
-              "width": 2200,
-              "height": 1208
-            },
-            {
-              "src": "interiors/talons-tacone-152.webp",
-              "width": 2200,
-              "height": 1208
-            },
-            {
               "src": "interiors/talons-tacone-155.webp",
               "width": 2200,
               "height": 1208
@@ -4150,27 +4174,12 @@
               "height": 1265
             },
             {
-              "src": "interiors/talons-tacone-191.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
               "src": "interiors/talons-tacone-192.webp",
               "width": 2200,
               "height": 1265
             },
             {
-              "src": "interiors/talons-tacone-193.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
               "src": "interiors/talons-tacone-194.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-195.webp",
               "width": 2200,
               "height": 1265
             },
@@ -4186,11 +4195,6 @@
             },
             {
               "src": "interiors/talons-tacone-198.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-199.webp",
               "width": 2200,
               "height": 1265
             }
@@ -4209,9 +4213,24 @@
           }
         },
         {
-          "title": "Taló calat",
+          "title": "Taló de plataforma",
           "text": "",
           "images": [
+            {
+              "src": "interiors/talons-plataforma-vista-tres-quarts.webp",
+              "width": 1120,
+              "height": 700
+            },
+            {
+              "src": "interiors/talons-plataforma-vista-perfil.webp",
+              "width": 1120,
+              "height": 700
+            },
+            {
+              "src": "interiors/talons-plataforma-vista-superior.webp",
+              "width": 1120,
+              "height": 700
+            },
             {
               "src": "interiors/talons-tacone-172.webp",
               "width": 1149,
@@ -4222,14 +4241,48 @@
           "layout": "heel-renders",
           "localized": {
             "en": {
-              "title": "Cutout heel",
+              "title": "Platform heel",
               "text": ""
             },
             "es": {
-              "title": "Tacón calado",
+              "title": "Tacón de plataforma",
               "text": ""
             }
           }
+        },
+        {
+          "title": "Imatges generades amb IA",
+          "text": "",
+          "kind": "editorial-rail",
+          "layout": "heel-ai",
+          "autoInterval": 4200,
+          "localized": {
+            "en": {
+              "title": "AI-generated images",
+              "text": ""
+            },
+            "es": {
+              "title": "Imágenes generadas con IA",
+              "text": ""
+            }
+          },
+          "images": [
+            {
+              "src": "interiors/talons-ia-1.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-2.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-3.webp",
+              "width": 1122,
+              "height": 1402
+            }
+          ]
         },
         {
           "title": "Preparació de la impressió 3D",

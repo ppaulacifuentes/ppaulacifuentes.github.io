@@ -12,7 +12,14 @@ const copy={ca:{technique:'Tècnica',year:'Any de creació',pendingYear:'Any per
 const t=key=>copy[lang][key];
 const tr=text=>translations[lang]?.[text]||text;
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const picture=(item,alt,lazy=true)=>`<img src="/assets/${esc(item.src)}" alt="${esc(alt)}" ${item.width?`width="${item.width}" height="${item.height}"`:''} ${lazy?'loading="lazy"':'fetchpriority="high"'} decoding="async">`;
+const photoFramingStyle=item=>{
+  const [x,y,zoom,background='#d3d3d3']=item.framing;
+  return `--photo-ratio:${item.width/item.height};--photo-zoom:${zoom*100}%;--photo-x:${(0.5-x)*zoom*100}%;--photo-y:${(0.5-y)*zoom*100}%;--photo-bg:${background}`;
+};
+const picture=(item,alt,lazy=true)=>{
+  const image=`<img src="/assets/${esc(item.src)}" alt="${esc(alt)}" ${item.width?`width="${item.width}" height="${item.height}"`:''} ${lazy?'loading="lazy"':'fetchpriority="high"'} decoding="async">`;
+  return item.framing?`<span class="reframed-photo" style="${esc(photoFramingStyle(item))}">${image}</span>`:image;
+};
 const placeholder=(label=t('photo'))=>`<div class="placeholder"><span>${esc(label)}</span></div>`;
 const frame=(item,alt,extra='')=>`<div class="frame ${extra}">${item?.src?picture(item,alt):placeholder()}</div>`;
 
@@ -136,7 +143,21 @@ reduced.addEventListener('change',updateMotion);
 
 let lightboxPhotos=[],lightboxIndex=0,lightboxName='';
 const lightbox=document.querySelector('#lightbox');
-function lightboxDraw(){const p=lightboxPhotos[lightboxIndex];const image=lightbox.querySelector('img');image.src='/assets/'+p.src;image.classList.toggle('rotated-sketch',!!p.rotate);image.style.setProperty('--sketch-turn',(p.rotate||0)+'deg');image.alt=lightboxName+' — '+(lightboxIndex+1);document.querySelector('#lightbox-title').textContent=lightboxName;lightbox.querySelector('[aria-live]').textContent=`${lightboxIndex+1} / ${lightboxPhotos.length}`;lightbox.querySelector('[data-close]').textContent=t('close')+' ×';lightbox.querySelector('[data-prev]').textContent=t('previous');lightbox.querySelector('[data-next]').textContent=t('next');lightbox.querySelector('[data-prev]').disabled=lightboxPhotos.length<2;lightbox.querySelector('[data-next]').disabled=lightboxPhotos.length<2;}
+function applyLightboxFraming(image,item){
+  let frame=image.closest('.reframed-photo');
+  if(!item.framing){
+    if(frame)frame.replaceWith(image);
+    return;
+  }
+  if(!frame){
+    frame=document.createElement('span');
+    frame.className='reframed-photo';
+    image.before(frame);
+    frame.append(image);
+  }
+  frame.setAttribute('style',photoFramingStyle(item));
+}
+function lightboxDraw(){const p=lightboxPhotos[lightboxIndex];const image=lightbox.querySelector('img');applyLightboxFraming(image,p);image.src='/assets/'+p.src;image.classList.toggle('rotated-sketch',!!p.rotate);image.style.setProperty('--sketch-turn',(p.rotate||0)+'deg');image.alt=lightboxName+' — '+(lightboxIndex+1);document.querySelector('#lightbox-title').textContent=lightboxName;lightbox.querySelector('[aria-live]').textContent=`${lightboxIndex+1} / ${lightboxPhotos.length}`;lightbox.querySelector('[data-close]').textContent=t('close')+' ×';lightbox.querySelector('[data-prev]').textContent=t('previous');lightbox.querySelector('[data-next]').textContent=t('next');lightbox.querySelector('[data-prev]').disabled=lightboxPhotos.length<2;lightbox.querySelector('[data-next]').disabled=lightboxPhotos.length<2;}
 function openLightbox(photos,index,name){lightboxPhotos=photos;lightboxIndex=index;lightboxName=name;lightboxDraw();lightbox.showModal();document.documentElement.style.overflow='hidden';}
 lightbox.querySelector('[data-close]').onclick=()=>lightbox.close();
 lightbox.addEventListener('close',()=>{document.documentElement.style.overflow='';});
@@ -194,7 +215,7 @@ addEventListener('popstate',()=>{if(interiors)route();});
 addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
 
 async function loadContent(name){
-  const versions={media:'maquetes-aixetes',interiors:'talons-impressio',about:'projectes-mobil'};
+  const versions={media:'maquetes-aixetes',interiors:'projectes-plataforma',about:'projectes-mobil'};
   const version=versions[name]??'punta-curta';
   const url=`/assets/${name}.json?v=${version}`;
   const read=async options=>{

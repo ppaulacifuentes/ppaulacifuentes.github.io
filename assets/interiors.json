@@ -3268,7 +3268,7 @@
         },
         {
           "title": "Fusta · 2024",
-          "text": "",
+          "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
           "images": [
             {
               "src": "interiors/mirall-fusta-estudi-11-0.webp",
@@ -3297,10 +3297,10 @@
           "hideTitle": true,
           "localized": {
             "en": {
-              "text": ""
+              "text": "A wooden mirror developed through drawing, cutting, sanding and finishing."
             },
             "es": {
-              "text": ""
+              "text": "Un espejo de madera desarrollado mediante dibujo, corte, lijado y acabado."
             }
           }
         },
@@ -3353,13 +3353,13 @@
           "kind": "study-gallery",
           "layout": "maqueta-process-featured",
           "railAfter": 3,
-          "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
+          "text": "",
           "localized": {
             "en": {
-              "text": "A wooden mirror developed through drawing, cutting, sanding and finishing."
+              "text": ""
             },
             "es": {
-              "text": "Un espejo de madera desarrollado mediante dibujo, corte, lijado y acabado."
+              "text": ""
             }
           }
         },
@@ -3591,7 +3591,7 @@
         },
         {
           "title": "Tamboret · 2023",
-          "text": "",
+          "text": "Maqueta a escala 1:5 del tamboret baix Fjord, dissenyat per Patricia Urquiola per a Moroso. El seient es treballa per sostracció sobre un bloc de poliuretà; les potes es conformen amb vareta i calor. L’exercici se centra a observar i reproduir proporcions, costures i acabats.",
           "images": [
             {
               "src": "interiors/maquetes-tamboret-estudi-1.webp",
@@ -3622,11 +3622,6 @@
               "src": "interiors/maquetes-tamboret-detall-0352.webp",
               "width": 1086,
               "height": 1448
-            },
-            {
-              "src": "interiors/maquetes-tamboret-detall-0355.webp",
-              "width": 1042,
-              "height": 782
             }
           ],
           "kind": "study-gallery",
@@ -3640,10 +3635,10 @@
           "hideTitle": true,
           "localized": {
             "en": {
-              "text": ""
+              "text": "A 1:5 scale maquette of Patricia Urquiola’s Fjord stool for Moroso. The seat is carved from a polyurethane block and the legs are made from heat-formed metal rod."
             },
             "es": {
-              "text": ""
+              "text": "Maqueta a escala 1:5 del taburete Fjord de Patricia Urquiola para Moroso. El asiento se talla en un bloque de poliuretano y las patas se forman con varilla y calor."
             }
           }
         },
@@ -3708,13 +3703,13 @@
           "kind": "study-gallery",
           "layout": "maqueta-process-featured",
           "railAfter": 3,
-          "text": "Maqueta a escala 1:5 del tamboret baix Fjord, dissenyat per Patricia Urquiola per a Moroso. El seient es treballa per sostracció sobre un bloc de poliuretà; les potes es conformen amb vareta i calor. L’exercici se centra a observar i reproduir proporcions, costures i acabats.",
+          "text": "",
           "localized": {
             "en": {
-              "text": "A 1:5 scale maquette of Patricia Urquiola’s Fjord stool for Moroso. The seat is carved from a polyurethane block and the legs are made from heat-formed metal rod."
+              "text": ""
             },
             "es": {
-              "text": "Maqueta a escala 1:5 del taburete Fjord de Patricia Urquiola para Moroso. El asiento se talla en un bloque de poliuretano y las patas se forman con varilla y calor."
+              "text": ""
             }
           }
         },
@@ -3903,8 +3898,8 @@
           "label": "Tamboret",
           "section": 3,
           "sections": [
-            7,
-            6
+            6,
+            7
           ]
         },
         {
@@ -3924,8 +3919,8 @@
           "label": "Fusta",
           "section": 1,
           "sections": [
-            3,
-            2
+            2,
+            3
           ]
         },
         {

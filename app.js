@@ -194,7 +194,7 @@ addEventListener('popstate',()=>{if(interiors)route();});
 addEventListener('hashchange',()=>{if(interiors&&location.hash.startsWith('#/'))route();});
 
 async function loadContent(name){
-  const versions={media:'maquetes-aixetes',interiors:'processos-plataforma'};
+  const versions={media:'maquetes-aixetes',interiors:'resultat-primer'};
   const version=versions[name]??'punta-curta';
   const url=`/assets/${name}.json?v=${version}`;
   const read=async options=>{

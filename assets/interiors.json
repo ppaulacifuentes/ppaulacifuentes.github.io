@@ -1970,7 +1970,8 @@
               "width": 1613,
               "height": 1210
             }
-          ]
+          ],
+          "hideTitle": true
         },
         {
           "title": "Proves de materials",
@@ -3007,7 +3008,8 @@
               "caption": ""
             }
           ],
-          "kind": "strip-vertical"
+          "kind": "strip-vertical",
+          "hideTitle": true
         }
       ],
       "credit": null,
@@ -3060,7 +3062,8 @@
             }
           ],
           "kind": "study-gallery",
-          "layout": "packaging-editorial-grid"
+          "layout": "packaging-editorial-grid",
+          "hideTitle": true
         },
         {
           "title": "Detalls del material",
@@ -3197,7 +3200,8 @@
             }
           ],
           "kind": "study-gallery",
-          "layout": "maqueta-gallery"
+          "layout": "maqueta-gallery",
+          "hideTitle": true
         },
         {
           "title": "Procés",
@@ -3430,7 +3434,8 @@
               "label": "Motlles i procés · PDF"
             }
           ],
-          "layout": "maqueta-gallery"
+          "layout": "maqueta-gallery",
+          "hideTitle": true
         },
         {
           "title": "Procés",
@@ -4281,24 +4286,24 @@
           "text": "",
           "images": [
             {
-              "src": "interiors/talons-plataforma-vista-tres-quarts.webp",
-              "width": 1120,
-              "height": 700
-            },
-            {
-              "src": "interiors/talons-render-avi-173.webp",
+              "src": "interiors/talons-render-avi-167.webp",
               "width": 1920,
               "height": 1094
             },
             {
-              "src": "interiors/talons-plataforma-vista-perfil.webp",
-              "width": 1120,
-              "height": 700
+              "src": "interiors/talons-tacone-172.webp",
+              "width": 1149,
+              "height": 655
             },
             {
-              "src": "interiors/talons-plataforma-vista-superior.webp",
-              "width": 1120,
-              "height": 700
+              "src": "interiors/talons-render-avi-169.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
+              "src": "interiors/talons-tacone-174.webp",
+              "width": 1400,
+              "height": 798
             }
           ],
           "kind": "study-gallery",
@@ -4315,22 +4320,17 @@
           },
           "moreViews": [
             {
+              "src": "interiors/talons-render-avi-173.webp",
+              "width": 1920,
+              "height": 1094
+            },
+            {
               "src": "interiors/talons-render-avi-166.webp",
               "width": 1920,
               "height": 1094
             },
             {
-              "src": "interiors/talons-render-avi-167.webp",
-              "width": 1920,
-              "height": 1094
-            },
-            {
               "src": "interiors/talons-render-avi-168.webp",
-              "width": 1920,
-              "height": 1094
-            },
-            {
-              "src": "interiors/talons-render-avi-169.webp",
               "width": 1920,
               "height": 1094
             },
@@ -4343,11 +4343,6 @@
               "src": "interiors/talons-render-avi-171.webp",
               "width": 1920,
               "height": 1094
-            },
-            {
-              "src": "interiors/talons-tacone-172.webp",
-              "width": 1149,
-              "height": 655
             }
           ]
         },
@@ -4368,6 +4363,101 @@
             }
           },
           "images": [
+            {
+              "src": "interiors/talons-ia-editorial-tres-dissenys-01-punta-blau.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-tres-dissenys-03-obertura-oliva.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-tres-dissenys-05-falca-oliva.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-tres-dissenys-02-punta-crom.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-tres-dissenys-04-obertura-violeta.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-translucids-punta-posats.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-translucids-obertura-posats.webp",
+              "width": 1400,
+              "height": 933
+            },
+            {
+              "src": "interiors/talons-ia-translucids-falca-posats.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-translucids-punta-producte.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-translucids-obertura-producte.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-translucids-falca-producte.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-punta-01-parell-blau.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-punta-02-parell-cromat-posat.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-colors-originals-01-oliva-pas.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-colors-originals-04-rosa-pas.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-colors-originals-02-oliva-banc.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-colors-originals-05-rosa-banc.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-colors-originals-03-oliva-creuat.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "src": "interiors/talons-ia-editorial-colors-originals-06-rosa-asseguda.webp",
+              "width": 1122,
+              "height": 1402
+            },
             {
               "src": "interiors/talons-ia-1.webp",
               "width": 1122,

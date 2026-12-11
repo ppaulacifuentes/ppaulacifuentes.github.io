@@ -84,17 +84,22 @@ export function renderInterior(data,id,group,api){
   const {images,title,autoInterval}=page.sections[+rotation.dataset.fixedRotation];
   const frames=[...rotation.querySelectorAll('.rotation-frame')];
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  const media=images.map(item=>{
-   const img=new Image(item.width,item.height);
-   img.src='/assets/'+item.src;img.alt=title;
-   return img;
-  });
+  const media=frames.map(frame=>frame.querySelector('img'));
+  const imageAt=index=>{
+   if(!media[index]){
+    const item=images[index];
+    const img=new Image(item.width,item.height);
+    img.src='/assets/'+item.src;img.alt=title;
+    media[index]=img;
+   }
+   return media[index];
+  };
   let shown=0,target=0,serial=0,visible=false,pending=false;
   const at=(index,offset)=>(index+offset+images.length)%images.length;
   async function change(step){
    target=at(target,step);
    const index=target,request=++serial;
-   const next=frames.map((_,slot)=>media[at(index,slot)]);
+   const next=frames.map((_,slot)=>imageAt(at(index,slot)));
    pending=true;
    const loaded=await Promise.all(next.map(img=>img.decode().then(()=>true,()=>img.complete&&img.naturalWidth>0)));
    if(request!==serial)return;

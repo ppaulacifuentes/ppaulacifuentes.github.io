@@ -502,13 +502,19 @@ html,body{cursor:url('assets/cursor-dot.png') 24 24,auto}a,button,[role=button],
 .layout-audi-drawings .editorial-photo img{width:100%;height:auto;object-fit:contain}
 .layout-heel-renders .art-gallery{grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
 .layout-heel-renders .art-gallery>figure.editorial-photo:nth-child(n){grid-column:span 2;min-width:0}
-.layout-heel-renders .art-gallery>figure.editorial-photo:is(:nth-child(1),:nth-child(11)){grid-column:1/-1}
+.layout-heel-renders .art-gallery>figure.editorial-photo:first-child{grid-column:1/-1}
 .layout-heel-renders .art-gallery>figure.editorial-video:nth-child(n){grid-column:span 3}
 .layout-heel-renders .editorial-photo img{display:block;width:100%;height:auto;max-height:none;background:transparent}
+@media(min-width:701px){
+  .layout-heel-renders .art-gallery:has(>.editorial-video)>figure.editorial-photo:is(:nth-child(2),:nth-child(3),:nth-child(7),:nth-child(8)){grid-column:span 3}
+}
+.layout-heel-renders .art-gallery:has(>figure.editorial-photo:nth-child(11):last-child)>figure.editorial-photo:nth-child(8){grid-column:1/-1}
 @media(max-width:700px){
   .layout-heel-renders .art-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
   .layout-heel-renders .art-gallery>figure.editorial-photo:nth-child(n){grid-column:auto}
-  .layout-heel-renders .art-gallery>figure.editorial-photo:is(:nth-child(1),:nth-child(11)),
+  .layout-heel-renders .art-gallery>figure.editorial-photo:first-child,
+  .layout-heel-renders .art-gallery:has(>.editorial-video)>figure.editorial-photo:nth-last-child(1 of .editorial-photo:not(.editorial-video)),
+  .layout-heel-renders .art-gallery:has(>figure.editorial-photo:nth-child(11):last-child)>figure.editorial-photo:last-child,
   .layout-heel-renders .art-gallery>figure.editorial-video:nth-child(n){grid-column:1/-1}
   .interior-navigation{flex-wrap:wrap;gap:12px 20px}
 }
@@ -533,18 +539,14 @@ html,body{cursor:url('assets/cursor-dot.png') 24 24,auto}a,button,[role=button],
   [data-case=audi] .layout-audi-opening-triptych .case-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
   [data-case=audi] .layout-audi-opening-triptych .case-gallery>.editorial-photo:first-child{grid-column:1/-1}
 }
-.technique-layout:has(.layout-maqueta-gallery){
-  grid-template-columns:minmax(0,1fr);
-  gap:20px;
+@media(min-width:651px){
+  .technique-layout:has(.layout-maqueta-gallery){
+    grid-template-columns:minmax(0,1fr) clamp(120px,13vw,175px);
+    gap:clamp(20px,3vw,52px);
+  }
+  .technique-layout:has(.layout-maqueta-gallery) .technique-index{grid-column:2;grid-row:1}
+  .technique-layout:has(.layout-maqueta-gallery) .technique-content{grid-column:1;grid-row:1}
 }
-.technique-layout:has(.layout-maqueta-gallery) .technique-index{
-  position:static;
-  flex-direction:row;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:8px 24px;
-}
-.technique-layout:has(.layout-maqueta-gallery) .technique-index>span{margin:0}
 .layout-maqueta-gallery .art-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
 .layout-maqueta-gallery .art-gallery>.editorial-photo:nth-child(n){grid-column:auto}
 .layout-maqueta-gallery .art-gallery:has(>.editorial-photo:last-child:nth-child(odd))>.editorial-photo:first-child{grid-column:1/-1}
@@ -554,11 +556,11 @@ html,body{cursor:url('assets/cursor-dot.png') 24 24,auto}a,button,[role=button],
   max-height:72svh;
 }
 .layout-maqueta-process .photo-reader{width:min(100%,1040px);max-width:none;margin-inline:auto}
-.layout-maqueta-process .reader-image img{height:clamp(320px,64svh,690px);object-fit:contain;background:transparent}
+.layout-maqueta-process .reader-image img{display:block;width:100%;height:auto;max-height:min(82svh,840px);object-fit:contain;background:transparent}
 @media(max-width:650px){
   .technique-layout:has(.layout-maqueta-gallery) .technique-index{flex-wrap:nowrap}
   .layout-maqueta-gallery .art-gallery{grid-template-columns:1fr}
-  .layout-maqueta-process .reader-image img{height:min(105vw,56svh)}
+  .layout-maqueta-process .reader-image img{max-height:min(120vw,73svh)}
 }
 @media(max-width:600px){
   .layout-research-triptych .art-gallery{grid-template-columns:1fr}

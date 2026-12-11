@@ -3271,29 +3271,19 @@
           "text": "Un mirall construït a partir d’un tauler de pi. El procés combina tall, fresatge, poliment, tint i vernís. La forma del marc i les vetes treballen una interpretació del sol: el cercle central i les direccions de la llum, expressades a través del material.",
           "images": [
             {
-              "src": "interiors/maquetes-fusta-11-0.webp",
-              "width": 908,
-              "height": 1210
+              "src": "interiors/mirall-fusta-estudi-11-0.webp",
+              "width": 1040,
+              "height": 1387
             },
             {
-              "src": "interiors/maquetes-fusta-12-0.webp",
-              "width": 908,
-              "height": 1210
+              "src": "interiors/mirall-fusta-estudi-12-1.webp",
+              "width": 1040,
+              "height": 1387
             },
             {
-              "src": "interiors/maquetes-fusta-10-1.webp",
-              "width": 908,
-              "height": 1210
-            },
-            {
-              "src": "interiors/maquetes-fusta-12-1.webp",
-              "width": 908,
-              "height": 1210
-            },
-            {
-              "src": "interiors/maquetes-fusta-11-1.webp",
-              "width": 908,
-              "height": 1210
+              "src": "interiors/mirall-fusta-estudi-10-1.webp",
+              "width": 1040,
+              "height": 1387
             }
           ],
           "kind": "study-gallery",
@@ -4030,10 +4020,10 @@
       "title": "Talons / Heels",
       "year": "2026",
       "category": "Prototipatge digital",
-      "intro": "Col·lecció de talons dissenyats per a impressió 3D. Els renders i l’animació mostren les variants i les vistes de la placa documenten la preparació de la fabricació.",
+      "intro": "Col·lecció de talons dissenyats per a impressió 3D. Els renders i els vídeos mostren les variants i les vistes de la placa documenten la preparació de la fabricació.",
       "sections": [
         {
-          "title": "Renders d’estudi",
+          "title": "Taló de punta",
           "text": "",
           "images": [
             {
@@ -4042,39 +4032,9 @@
               "height": 1208
             },
             {
-              "src": "interiors/talons-tacone-196.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-189.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-197.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-192.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
               "src": "interiors/talons-tacone-151.webp",
               "width": 2200,
               "height": 1208
-            },
-            {
-              "src": "interiors/talons-tacone-198.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-190.webp",
-              "width": 2200,
-              "height": 1265
             },
             {
               "src": "interiors/talons-tacone-154.webp",
@@ -4082,29 +4042,9 @@
               "height": 1208
             },
             {
-              "src": "interiors/talons-tacone-199.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
-              "src": "interiors/talons-tacone-191.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
               "src": "interiors/talons-tacone-153.webp",
               "width": 2200,
               "height": 1208
-            },
-            {
-              "src": "interiors/talons-tacone-172.webp",
-              "width": 1149,
-              "height": 655
-            },
-            {
-              "src": "interiors/talons-tacone-193.webp",
-              "width": 2200,
-              "height": 1265
             },
             {
               "src": "interiors/talons-tacone-147.webp",
@@ -4112,19 +4052,9 @@
               "height": 1208
             },
             {
-              "src": "interiors/talons-tacone-194.webp",
-              "width": 2200,
-              "height": 1265
-            },
-            {
               "src": "interiors/talons-tacone-152.webp",
               "width": 2200,
               "height": 1208
-            },
-            {
-              "src": "interiors/talons-tacone-195.webp",
-              "width": 2200,
-              "height": 1265
             },
             {
               "src": "interiors/talons-tacone-155.webp",
@@ -4139,14 +4069,13 @@
           ],
           "kind": "study-gallery",
           "layout": "heel-renders",
-          "hideTitle": true,
           "localized": {
             "en": {
-              "title": "Studio renders",
+              "title": "Pointed heel",
               "text": ""
             },
             "es": {
-              "title": "Renders de estudio",
+              "title": "Tacón de punta",
               "text": ""
             }
           },
@@ -4168,6 +4097,102 @@
               }
             }
           ]
+        },
+        {
+          "title": "Taló de punta quadrada",
+          "text": "",
+          "images": [
+            {
+              "src": "interiors/talons-tacone-189.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-190.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-191.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-192.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-193.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-194.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-195.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-196.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-197.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-198.webp",
+              "width": 2200,
+              "height": 1265
+            },
+            {
+              "src": "interiors/talons-tacone-199.webp",
+              "width": 2200,
+              "height": 1265
+            }
+          ],
+          "kind": "study-gallery",
+          "layout": "heel-renders",
+          "localized": {
+            "en": {
+              "title": "Square-toe heel",
+              "text": ""
+            },
+            "es": {
+              "title": "Tacón de punta cuadrada",
+              "text": ""
+            }
+          }
+        },
+        {
+          "title": "Taló calat",
+          "text": "",
+          "images": [
+            {
+              "src": "interiors/talons-tacone-172.webp",
+              "width": 1149,
+              "height": 655
+            }
+          ],
+          "kind": "study-gallery",
+          "layout": "heel-renders",
+          "localized": {
+            "en": {
+              "title": "Cutout heel",
+              "text": ""
+            },
+            "es": {
+              "title": "Tacón calado",
+              "text": ""
+            }
+          }
         },
         {
           "title": "Preparació de la impressió 3D",
@@ -4218,8 +4243,8 @@
         }
       ],
       "introTranslations": {
-        "en": "A collection of heels designed for 3D printing. Renders and the animation show the variants, while build-plate views document the preparation for fabrication.",
-        "es": "Colección de tacones diseñados para impresión 3D. Los renders y la animación muestran las variantes y las vistas de la bandeja documentan la preparación de la fabricación."
+        "en": "A collection of heels designed for 3D printing. The renders and videos show the variants. The build plate views document print preparation.",
+        "es": "Colección de tacones diseñados para impresión 3D. Los renders y los vídeos muestran las variantes. Las vistas de la placa documentan la preparación de la fabricación."
       },
       "coverImage": {
         "src": "interiors/talons-tacone-148.webp",
